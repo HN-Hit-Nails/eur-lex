@@ -293,34 +293,33 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32016L0798	ANEXO III	Requisitos e critérios de avaliação aplicáveis às organizações que requerem certificados de ERM ou certificados relativos a funções de manutenção, subcontratada	1323	1381	1476	ue/diretivas/2016/32016L0798.md
 32016L0798	ANEXO IV		1383	1411	222	ue/diretivas/2016/32016L0798.md
 32016L0798	ANEXO V		1413	1482	861	ue/diretivas/2016/32016L0798.md
-32016L0800	Preâmbulo		18	178	10345	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 1.º	Objeto	182	188	86	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 2.º	Âmbito de aplicação	190	210	589	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 3.º	Definições	212	222	181	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 4.º	Direito à informação	224	260	626	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 5.º	Direito do menor a que o titular da responsabilidade parental seja informado	262	276	395	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 6.º	Assistência de advogado	278	330	1306	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 7.º	Direito a uma avaliação individual	332	356	616	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 8.º	Direito a ser examinado por um médico	358	374	291	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 9.º	Registo audiovisual do interrogatório	376	382	212	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 10.º	Limitação da privação de liberdade	384	388	245	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 11.º	Medidas alternativas	390	392	47	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 12.º	Tratamento específico no caso de privação de liberdade	394	426	674	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 13.º	Tratamento célere e diligente dos processos	428	432	142	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 14.º	Direito à proteção da vida privada	434	442	206	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 15.º	Direito do menor a ser acompanhado pelo titular da responsabilidade parental durante as audiências	444	464	506	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 16.º	Direito do menor a comparecer e a intervir no seu julgamento	466	470	142	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 17.º	Processos de execução de mandados de detenção europeus	472	474	108	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 18.º	Direito a assistência judiciária	476	478	60	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 19.º	Vias de recurso	480	482	80	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 20.º	Formação	484	492	447	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 21.º	Recolha de dados	494	496	62	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 22.º	Custos	498	500	70	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 23.º	Cláusula de não regressão	502	504	108	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 24.º	Transposição	506	512	164	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 25.º	Relatório	514	516	88	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 26.º	Entrada em vigor	518	520	38	ue/diretivas/2016/32016L0800.md
-32016L0800	Artigo 27.º	Destinatários	522	558	443	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 1.º	Objeto	28	34	86	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 2.º	Âmbito de aplicação	36	56	589	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 3.º	Definições	58	68	181	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 4.º	Direito à informação	70	106	626	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 5.º	Direito do menor a que o titular da responsabilidade parental seja informado	108	122	395	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 6.º	Assistência de advogado	124	176	1306	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 7.º	Direito a uma avaliação individual	178	202	616	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 8.º	Direito a ser examinado por um médico	204	220	291	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 9.º	Registo audiovisual do interrogatório	222	228	212	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 10.º	Limitação da privação de liberdade	230	234	245	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 11.º	Medidas alternativas	236	238	47	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 12.º	Tratamento específico no caso de privação de liberdade	240	276	676	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 13.º	Tratamento célere e diligente dos processos	278	282	142	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 14.º	Direito à proteção da vida privada	284	292	206	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 15.º	Direito do menor a ser acompanhado pelo titular da responsabilidade parental durante as audiências	294	314	506	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 16.º	Direito do menor a comparecer e a intervir no seu julgamento	316	320	142	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 17.º	Processos de execução de mandados de detenção europeus	322	324	108	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 18.º	Direito a assistência judiciária	326	328	60	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 19.º	Vias de recurso	330	332	80	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 20.º	Formação	334	342	447	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 21.º	Recolha de dados	344	346	62	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 22.º	Custos	348	350	70	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 23.º	Cláusula de não regressão	352	354	108	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 24.º	Transposição	356	362	164	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 25.º	Relatório	364	366	88	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 26.º	Entrada em vigor	368	370	38	ue/diretivas/2016/32016L0800.md
+32016L0800	Artigo 27.º	Destinatários	372	374	30	ue/diretivas/2016/32016L0800.md
 32016L0801	Artigo 1.º	Objeto	38	44	226	ue/diretivas/2016/32016L0801.md
 32016L0801	Artigo 2.º	Âmbito de aplicação	46	68	491	ue/diretivas/2016/32016L0801.md
 32016L0801	Artigo 3.º	Definições	70	120	1724	ue/diretivas/2016/32016L0801.md

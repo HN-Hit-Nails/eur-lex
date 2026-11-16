@@ -1,7 +1,7 @@
 ---
 celex: 31985L0374
 parte: contexto
-obtido_em: '2026-11-09'
+obtido_em: '2026-11-16'
 ---
 
 # Diretiva 31985L0374 — Responsabilidade por produtos defeituosos (antiga) — contexto

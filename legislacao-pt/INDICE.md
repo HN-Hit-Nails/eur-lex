@@ -430,7 +430,7 @@ Estado: 124 original (DRE); 121 consolidado (DRE); 52 excluída; 19 revogado (te
 - [Lei n.º 107/2009](lei-107-2009.md) — consolidado (DRE), consolidado a 2023-05-29 — Aprova o regime processual aplicável às contra-ordenações laborais e de segurança social
 - [Lei n.º 7/2009](lei-7-2009.md) — consolidado (DRE), consolidado a 2025-03-27 — Aprova a revisão do Código do Trabalho
 - [Lei n.º 22/2008](lei-22-2008.md) — original (DRE) — Lei do Sistema Estatístico Nacional
-- [Decreto-Lei n.º 18/2008](decreto-lei-18-2008.md) — consolidado (DRE), consolidado a 2026-09-04 — Aprova o Código dos Contratos Públicos, que estabelece a disciplina aplicável à contratação pública e o regime substantivo dos contratos públicos que revistam a natureza de contrato administrativo
+- [Decreto-Lei n.º 18/2008](decreto-lei-18-2008.md) — consolidado (DRE), consolidado a 2026-11-03 — Aprova o Código dos Contratos Públicos, que estabelece a disciplina aplicável à contratação pública e o regime substantivo dos contratos públicos que revistam a natureza de contrato administrativo
 - [Decreto-Lei n.º 276/2007](decreto-lei-276-2007.md) — consolidado (DRE), consolidado a 2021-12-09 — Aprova o regime jurídico da actividade de inspecção da administração directa e indirecta do Estado
 - [Decreto Regulamentar n.º 20/2001](decreto-regulamentar-20-2001.md) — consolidado (DRE), consolidado a 2005-12-30 — Regulamenta as carreiras de inspector do trabalho do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho (IDICT)
 - [Decreto-Lei n.º 112/2001](decreto-lei-112-2001.md) — original (DRE) — Estabelece o enquadramento e define a estrutura das carreiras de inspecção da Administração Pública

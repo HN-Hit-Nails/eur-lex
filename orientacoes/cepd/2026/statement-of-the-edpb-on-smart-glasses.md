@@ -6,8 +6,8 @@ autor: Comité Europeu para a Proteção de Dados (CEPD / EDPB)
 data: '2026-10-13'
 lingua: inglês
 pagina: https://www.edpb.europa.eu/documents/statement/statement-of-the-edpb-on-smart-glasses_en
-pdf: https://www.edpb.europa.eu/system/files/2026-10/20261013_edpb_statement_smart-glasses_en.pdf
-obtido_em: '2026-11-09'
+pdf: https://www.edpb.europa.eu/system/files/2026-11/20261013_edpb_012026_statement_smart-glasses_en.pdf
+obtido_em: '2026-11-16'
 fonte: © Comité Europeu para a Proteção de Dados — reutilização autorizada com indicação da fonte (edpb.europa.eu/copyright_en)
 ---
 
@@ -19,7 +19,7 @@ fonte: © Comité Europeu para a Proteção de Dados — reutilização autoriza
 ## Texto
 
 ```text
-Statement on Smart glasses
+Statement 01/2026 on Smart Glasses
 
                                           Adopted on 13 October 2026
     The European Data Protection Board has adopted the following statement:
@@ -40,7 +40,7 @@ Statement on Smart glasses
     such as wristbands detecting hand gestures.
 3   Where smart glasses capture, collect, record, adapt, store, or otherwise process any
     information relating to an identified or identifiable natural person, they process personal data,
-    and the processing is therefore subject to the GDPR1.
+    and the processing is therefore subject to the GDPR 1.
 
     2 Use Cases and Specific Risks of Smart Glasses
 4   Functionalities vary between smart glasses on the market. Common use cases include
@@ -64,7 +64,7 @@ Statement on Smart glasses
      functionalities continue to emerge as the technology develops.
 6    However, some of the most common uses of smart glasses, particularly recording, live
      streaming, and the sharing of footage online, may give rise to specific and significant concerns
-     for the protection of personal data3, and also other rights and freedoms4 such as the rights to
+     for the protection of personal data 3, and also other rights and freedoms 4 such as the rights to
      privacy, security, freedom of expression and freedom of movement.
 7    This is due to the way in which smart glasses are worn and operate. Unlike many other
      recording devices, they allow a near invisible or hidden collection, storage, and other forms of
@@ -76,7 +76,7 @@ Statement on Smart glasses
      high risk to the rights and freedoms in public spaces.
 8    Even if the device could be identifiable as smart glasses, individuals may still oppose being
      filmed or recorded, including because they are uncomfortable with the possibility of this taking
-     place5. This could also result in a subtle social effect, where individuals alter their behaviour,
+     place 5. This could also result in a subtle social effect, where individuals alter their behaviour,
      suppress spontaneity, and conform to social norms perceived to be more socially acceptable
      due to their perceived threat of unvetted surveillance.
 9    Users of smart glasses should always ensure that they respect the privacy and dignity of other
@@ -89,8 +89,7 @@ Statement on Smart glasses
      workplace may raise concerns about employee monitoring and the confidentiality of the
      entity’s information (including trade secrets and intellectual property). In such situations,
      recording or audio capture may be inappropriate, or prohibited under national law or local
-     rules6.
-
+     rules 6.
 
 
      2
@@ -119,16 +118,16 @@ Statement on Smart glasses
      the device, or the provider of a linked application or service (including AI systems). In some
      cases, one actor may act as sole controller; in others, two or more actors may qualify as joint
      controllers. The assessment will depend on who determines the purposes and means of the
-     processing7.
+     processing 7.
 12   The qualification of the user under the GDPR depends on their use of the smart glasses.
 13   The user of the smart glasses is not subject to the GDPR, provided that the user’s actions are
      carried out in the course of a purely personal or household activity, outside any professional
-     or commercial context (household exemption8). This is the case, for example, when the user
-     shares a photo or video with a family member or a friend only9, or uses the device for personal
+     or commercial context (household exemption 8). This is the case, for example, when the user
+     shares a photo or video with a family member or a friend only 9, or uses the device for personal
      translation in a private context.
-14   This exemption must, however, be narrowly construed10 and be considered on a case-by-case
+14   This exemption must, however, be narrowly construed 10 and be considered on a case-by-case
      basis in light of the circumstances of the processing. For example, it would not apply if the
-     photo or video is shared to an indefinite number of persons on a public social media account11,
+     photo or video is shared to an indefinite number of persons on a public social media account 11,
      or if smart glasses are used in the course of official, professional, political or other non-
      personal activities. In these situations, the user would qualify as a controller or joint-controller
      and therefore has to comply with all of the obligations foreseen by the GDPR, notably
@@ -170,18 +169,18 @@ Statement on Smart glasses
      be processed when the smart glasses are being used.
 19   Additionally, where they further process personal data for a new purpose, controllers must
      ensure that this new purpose remains compatible with the purpose for which the data was
-     originally collected.13 In assessing compatibility, particular attention should be given to the
+     originally collected. 13 In assessing compatibility, particular attention should be given to the
      context in which the personal data was collected, especially when the data subjects have no
      relationship with the controller.
 
      3.2 Transparency
-20   Compliance with the transparency requirements of the GDPR14 presents a major challenge in
+20   Compliance with the transparency requirements of the GDPR 14 presents a major challenge in
      the context of smart glasses. Transparency is essential to make data subjects, whether they
      are users or bystanders (also referred to as ‘non-users’), aware that their personal data are
      being processed, and to what extent. 15 Such information is a necessary precondition for
      individuals to be able to exercise their rights as data subjects.
 21   The discreet nature of smart glasses means that non-users may be unaware that personal
-     data relating to them is being processed16, by whom it is carried out, and for what purposes.
+     data relating to them is being processed 16, by whom it is carried out, and for what purposes.
      Some functions, such as translation services or use of AI features, may also be particularly
      invisible to bystanders.
 22   The current state of the art with regards to indicators on smart glasses leave many non-users
@@ -195,7 +194,7 @@ Statement on Smart glasses
 24   Given the current state of the art, controllers and producers should consider combining a broad
      range of transparency mechanisms when designing and developing smart glasses, including
      measures that provide by default in-the-moment transparency that processing is taking
-     place17.as well as providing the required information under GDPR18. Measures relevant to
+     place 17.as well as providing the required information under GDPR 18. Measures relevant to
 
 
 
@@ -217,7 +216,7 @@ Statement on Smart glasses
 
      inform non-users that processing is taking place (and that may not necessarily address all
      relevant transparency challenges) may include among others, a combination of:
-          •    Visual or LED indicators – To be effective, such indicator19 should be visible in many
+          •    Visual or LED indicators – To be effective, such indicator 19 should be visible in many
                lighting conditions and sufficiently noticeable to attract the attention of individuals
                within the field of collection. It should be activated long enough to make sure individuals
                understand that the smart glasses are recording or capturing images/video for
@@ -228,7 +227,7 @@ Statement on Smart glasses
           •    Audio indicators – Audio indicators and voice activation requirements (i.e. requiring
                the user to dictate the command out loud) could also increase the awareness of
                bystanders, as used on other photo or video devices (for example: a click sound when
-               a picture is being taken20).
+               a picture is being taken 20).
           •    Smartphone based proximity notification– Several mobile applications detect
                nearby smart glasses by recognising broadcasted Bluetooth identifiers associated to
                glasses manufacturers. Currently this type of signal can only be used to detect nearby
@@ -242,7 +241,7 @@ Statement on Smart glasses
                tracking of the smart glasses’ users.
           •    Design of the smart glasses – In addition to indicators when functionalities of the
                smart glasses are activated, other clues in the design of the glasses could be
-               envisaged to help non-users distinguish smart glasses from regular glasses21.
+               envisaged to help non-users distinguish smart glasses from regular glasses 21.
 25   Whenever compliance with the transparency requirements of the GDPR relies on technical
      measures, it is necessary to ensure that they are effective, impossible or difficult to circumvent,
      and updated whenever necessary.
@@ -254,14 +253,13 @@ Statement on Smart glasses
 
 
 
-     19
-       Producers should also consider that LEDs might be difficult or impossible to notice for individuals who are visually impaired,
+     19 Producers should also consider that LEDs might be difficult or impossible to notice for individuals who are visually impaired,
+
      and that a white LED generally could be mistaken for a reflection or solar glare.
-     20
-        Japan’s Ordinance on the Healthy Development of Juveniles, which was amended in 2015, even bans the muting of shutter
+     20 Japan’s Ordinance on the Healthy Development of Juveniles, which was amended in 2015, even bans the muting of shutter
      sounds on smartphones.
-     21
-        As per Recital 78 GDPR, producers of the smart glasses and providers of linked applications or services are encouraged to
+     21 As per Recital 78 GDPR, producers of the smart glasses and providers of linked applications or services are encouraged to
+
      take into account the right to data protection when developing and designing such products, services and applications and, with
      due regard to the state of the art, make sure that controllers and processors are able to fulfil their data protection obligations.
 
@@ -271,7 +269,7 @@ Statement on Smart glasses
      account the local applicable laws, the specific processing and its context, and any further use
      of the data.
 28   Consent under article 6(1)(a) GDPR may be the legal basis of the processing, where the
-     conditions of Article 7 GDPR are fulfilled23. Some national laws protect the right to one’s image,
+     conditions of Article 7 GDPR are fulfilled 23. Some national laws protect the right to one’s image,
      which requires obtaining consent of a person for the reproduction and public distribution of
      their image: in these situations, consent will likely be the most appropriate legal basis for the
      processing.
@@ -285,10 +283,10 @@ Statement on Smart glasses
      case by case analysis in light of data subjects’ rights, freedoms, and reasonable
      expectations 25. Considering the nature of the data, the context of the processing and the
      current insufficient transparency, which negatively impacts the reasonable expectations of
-     non-users26, sufficient mitigating measures will need to be put in place in order to achieve a
+     non-users 26, sufficient mitigating measures will need to be put in place in order to achieve a
      fair balance between the interests involved. This would be particularly difficult to demonstrate
      for further processing for commercial purposes that go beyond providing the service explicitly
-     requested by the end-user, or for AI training27, which bystanders wouldn’t expect, especially if
+     requested by the end-user, or for AI training 27, which bystanders wouldn’t expect, especially if
      they are not aware of the initial data collection. Even if the conditions of Article 6(1)(f) are met,
      controllers would also need to ensure that all data subjects are able to object 28 at any time,
      which can prove difficult in many cases.
@@ -326,15 +324,15 @@ Statement on Smart glasses
      EU data protection law, depending on the specific functionality, context of use, and type of
      data processed. In this respect, a number of the questions associated with smart glasses also
      arise in relation to other technologies: for example, video doorbells, dash cams, consumer
-     body worn cameras29, and voice assistants (which can be in a home, or embedded on a phone,
-     or on smart watches30). Moreover, like with any video-recording technology, footage can be
-     shared on public social media accounts, and is sometimes used for behavioural analysis and
-     profiling, or for a secondary purpose including AI training31.
+     body worn cameras 29, and voice assistants (which can be in a home, or embedded on a
+     phone, or on smart watches 30). Moreover, like with any video-recording technology, footage
+     can be shared on public social media accounts, and is sometimes used for behavioural
+     analysis and profiling, or for a secondary purpose including AI training 31.
 32   Without addressing these issues in detail, the EDPB recalls in particular that controllers and,
      where applicable, processors must also take account of other relevant obligations, including
-     data protection by design and by default, security of processing32, the processing of special
-     categories of data33, the use of processors and sub-processors34, and transfers of personal
-     data outside the European Union35, and the protection of children. Particular attention should
+     data protection by design and by default, security of processing 32, the processing of special
+     categories of data 33, the use of processors and sub-processors 34, and transfers of personal
+     data outside the European Union 35, and the protection of children. Particular attention should
      be paid to the protection of children, who may be less aware of the presence or implications
      of smart glasses and therefore more vulnerable to covert or intrusive processing of their
      personal data. Additionally, in some circumstances 36 smart glasses may be regarded as
@@ -343,7 +341,7 @@ Statement on Smart glasses
      videos or sound) are embedded in the device, or where the information is by default made
      available to a remote server (e.g. a social network profile or a webpage).
 33   In addition, controllers should help ensure that data subjects can effectively exercise their
-     rights and retain meaningful control over their personal data37. The EDPB encourages the use
+     rights and retain meaningful control over their personal data 37. The EDPB encourages the use
      of additional technical measures that could mitigate risks for data subjects, including:
           •    Data minimisation measures, such as limiting continuous recording, live streaming, or
                retention periods. In particular, a user should not justify their continuous or
@@ -398,8 +396,8 @@ Statement on Smart glasses
           •    Introduction of ‘privacy frictions’ that slow down sharing on social media platforms.
 34   Finally, the use of smart glasses may raise concerns going beyond data protection law alone.
      Users of connected glasses should be mindful of any applicable Union, national or local laws.
-     Depending on the circumstances, some uses might be prohibited under national criminal38,
-     civil, or labour law, as well as other sector-specific rules39. Failure to comply with such rules
+     Depending on the circumstances, some uses might be prohibited under national criminal 38,
+     civil, or labour law, as well as other sector-specific rules 39. Failure to comply with such rules
      may also, depending on the circumstances, call into question the fairness of the processing of
      personal data under Article 5(1)(a) GDPR.
 

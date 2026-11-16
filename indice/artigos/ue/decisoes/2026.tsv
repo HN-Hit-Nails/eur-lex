@@ -868,11 +868,11 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026D0448	Artigo 1.º		58	60	32	ue/decisoes/2026/32026D0448.md
 32026D0448	Artigo 2.º		62	76	168	ue/decisoes/2026/32026D0448.md
 32026D0448	ANEXO	«ANEXO	78	254	10412	ue/decisoes/2026/32026D0448.md
-32026D04517	Preâmbulo		18	44	922	ue/decisoes/2026/32026D04517.md
-32026D04517	Artigo único		48	80	854	ue/decisoes/2026/32026D04517.md
-32026D04517	ANEXO I		82	102	456	ue/decisoes/2026/32026D04517.md
-32026D04517	ANEXO II		104	116	291	ue/decisoes/2026/32026D04517.md
-32026D04517	ANEXO III		118	131	306	ue/decisoes/2026/32026D04517.md
+32026D04517	Preâmbulo		20	46	922	ue/decisoes/2026/32026D04517.md
+32026D04517	Artigo único		50	82	854	ue/decisoes/2026/32026D04517.md
+32026D04517	ANEXO I		84	104	456	ue/decisoes/2026/32026D04517.md
+32026D04517	ANEXO II		106	118	291	ue/decisoes/2026/32026D04517.md
+32026D04517	ANEXO III		120	133	306	ue/decisoes/2026/32026D04517.md
 32026D0452	Preâmbulo		18	38	385	ue/decisoes/2026/32026D0452.md
 32026D0452	Artigo 1.º	Objeto	42	44	32	ue/decisoes/2026/32026D0452.md
 32026D0452	Artigo 2.º	Atribuições	46	52	80	ue/decisoes/2026/32026D0452.md
@@ -1398,22 +1398,25 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026D05943	Preâmbulo		18	34	241	ue/decisoes/2026/32026D05943.md
 32026D05943	Artigo 1.º		38	40	64	ue/decisoes/2026/32026D05943.md
 32026D05943	Artigo 2.º		42	60	128	ue/decisoes/2026/32026D05943.md
-32026D05944	Preâmbulo		20	50	1081	ue/decisoes/2026/32026D05944.md
-32026D05944	Artigo 1.º	Objetivo e princípios	54	58	138	ue/decisoes/2026/32026D05944.md
-32026D05944	Artigo 2.º	Âmbito das decisões individuais automatizadas	60	92	538	ue/decisoes/2026/32026D05944.md
-32026D05944	Artigo 3.º	Natureza da medida	94	98	114	ue/decisoes/2026/32026D05944.md
-32026D05944	Artigo 4.º	Informações aos candidatos	100	118	290	ue/decisoes/2026/32026D05944.md
-32026D05944	Artigo 5.º	Direito de contestação	120	124	108	ue/decisoes/2026/32026D05944.md
-32026D05944	Artigo 6.º	Intervenção humana e reexame	126	134	308	ue/decisoes/2026/32026D05944.md
-32026D05944	Artigo 7.º	Medida corretiva	136	140	104	ue/decisoes/2026/32026D05944.md
-32026D05944	Artigo 8.º	Categorias especiais de dados pessoais	142	144	67	ue/decisoes/2026/32026D05944.md
-32026D05944	Artigo 9.º	Salvaguardas	146	166	386	ue/decisoes/2026/32026D05944.md
-32026D05944	Artigo 10.º	Governação e supervisão	168	172	112	ue/decisoes/2026/32026D05944.md
-32026D05944	Artigo 11.º	Revisão	174	176	48	ue/decisoes/2026/32026D05944.md
-32026D05944	Artigo 12.º	Entrada em vigor	178	196	124	ue/decisoes/2026/32026D05944.md
+32026D05944	Preâmbulo		18	48	1081	ue/decisoes/2026/32026D05944.md
+32026D05944	Artigo 1.º	Objetivo e princípios	52	56	138	ue/decisoes/2026/32026D05944.md
+32026D05944	Artigo 2.º	Âmbito das decisões individuais automatizadas	58	90	538	ue/decisoes/2026/32026D05944.md
+32026D05944	Artigo 3.º	Natureza da medida	92	96	114	ue/decisoes/2026/32026D05944.md
+32026D05944	Artigo 4.º	Informações aos candidatos	98	116	290	ue/decisoes/2026/32026D05944.md
+32026D05944	Artigo 5.º	Direito de contestação	118	122	108	ue/decisoes/2026/32026D05944.md
+32026D05944	Artigo 6.º	Intervenção humana e reexame	124	132	308	ue/decisoes/2026/32026D05944.md
+32026D05944	Artigo 7.º	Medida corretiva	134	138	104	ue/decisoes/2026/32026D05944.md
+32026D05944	Artigo 8.º	Categorias especiais de dados pessoais	140	142	67	ue/decisoes/2026/32026D05944.md
+32026D05944	Artigo 9.º	Salvaguardas	144	164	386	ue/decisoes/2026/32026D05944.md
+32026D05944	Artigo 10.º	Governação e supervisão	166	170	112	ue/decisoes/2026/32026D05944.md
+32026D05944	Artigo 11.º	Revisão	172	174	48	ue/decisoes/2026/32026D05944.md
+32026D05944	Artigo 12.º	Entrada em vigor	176	194	124	ue/decisoes/2026/32026D05944.md
 32026D0599	Preâmbulo		18	80	3990	ue/decisoes/2026/32026D0599.md
 32026D0599	Artigo 1.º		84	86	51	ue/decisoes/2026/32026D0599.md
 32026D0599	Artigo 2.º		88	128	1064	ue/decisoes/2026/32026D0599.md
+32026D06026	Preâmbulo		18	34	206	ue/decisoes/2026/32026D06026.md
+32026D06026	Artigo 1.º		38	40	61	ue/decisoes/2026/32026D06026.md
+32026D06026	Artigo 2.º		42	60	134	ue/decisoes/2026/32026D06026.md
 32026D0603	Preâmbulo		18	44	1301	ue/decisoes/2026/32026D0603.md
 32026D0603	Artigo 1.º		48	50	32	ue/decisoes/2026/32026D0603.md
 32026D0603	Artigo 2.º		52	74	405	ue/decisoes/2026/32026D0603.md
@@ -3218,10 +3221,10 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026D1809	Preâmbulo		18	50	699	ue/decisoes/2026/32026D1809.md
 32026D1809	Artigo 1.º		54	62	150	ue/decisoes/2026/32026D1809.md
 32026D1809	Artigo 2.º		64	94	236	ue/decisoes/2026/32026D1809.md
-32026D1814	Preâmbulo		20	40	500	ue/decisoes/2026/32026D1814.md
-32026D1814	Artigo 1.º		44	46	30	ue/decisoes/2026/32026D1814.md
-32026D1814	Artigo 2.º		48	62	147	ue/decisoes/2026/32026D1814.md
-32026D1814	ANEXO		64	2111	51013	ue/decisoes/2026/32026D1814.md
+32026D1814	Preâmbulo		18	38	500	ue/decisoes/2026/32026D1814.md
+32026D1814	Artigo 1.º		42	44	30	ue/decisoes/2026/32026D1814.md
+32026D1814	Artigo 2.º		46	60	147	ue/decisoes/2026/32026D1814.md
+32026D1814	ANEXO		62	2109	51013	ue/decisoes/2026/32026D1814.md
 32026D1815	Preâmbulo		18	40	718	ue/decisoes/2026/32026D1815.md
 32026D1815	Artigo 1.º	Emissões específicas médias de CO2 por fabricante	44	46	69	ue/decisoes/2026/32026D1815.md
 32026D1815	Artigo 2.º	Fator «com nível nulo ou baixo de emissões» por fabricante	48	50	75	ue/decisoes/2026/32026D1815.md
@@ -4331,12 +4334,12 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026D2304	Preâmbulo		18	40	593	ue/decisoes/2026/32026D2304.md
 32026D2304	Artigo 1.º		44	46	61	ue/decisoes/2026/32026D2304.md
 32026D2304	Artigo 2.º		48	78	598	ue/decisoes/2026/32026D2304.md
-32026D2306	Preâmbulo		20	44	898	ue/decisoes/2026/32026D2306.md
-32026D2306	Artigo 1.º		48	52	70	ue/decisoes/2026/32026D2306.md
-32026D2306	Artigo 2.º		54	76	436	ue/decisoes/2026/32026D2306.md
-32026D2306	ANEXO I		78	80	4	ue/decisoes/2026/32026D2306.md
-32026D2306	ANEXO I	CONTABILIDADE “A” DOS RECURSOS PRÓPRIOS DA UNIÃO EUROPEIA	82	137	1362	ue/decisoes/2026/32026D2306.md
-32026D2306	ANEXO II		139	223	918	ue/decisoes/2026/32026D2306.md
+32026D2306	Preâmbulo		18	42	898	ue/decisoes/2026/32026D2306.md
+32026D2306	Artigo 1.º		46	50	70	ue/decisoes/2026/32026D2306.md
+32026D2306	Artigo 2.º		52	74	436	ue/decisoes/2026/32026D2306.md
+32026D2306	ANEXO I		76	78	4	ue/decisoes/2026/32026D2306.md
+32026D2306	ANEXO I	CONTABILIDADE “A” DOS RECURSOS PRÓPRIOS DA UNIÃO EUROPEIA	80	135	1362	ue/decisoes/2026/32026D2306.md
+32026D2306	ANEXO II		137	221	918	ue/decisoes/2026/32026D2306.md
 32026D2308	Preâmbulo		18	46	900	ue/decisoes/2026/32026D2308.md
 32026D2308	Artigo 1.º		50	52	38	ue/decisoes/2026/32026D2308.md
 32026D2308	Artigo 2.º		54	70	141	ue/decisoes/2026/32026D2308.md
@@ -4403,11 +4406,11 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026D2344	Artigo 3.º		72	76	187	ue/decisoes/2026/32026D2344.md
 32026D2344	Artigo 4.º		78	92	271	ue/decisoes/2026/32026D2344.md
 32026D2344	ANEXO		94	128	666	ue/decisoes/2026/32026D2344.md
-32026D2347	Preâmbulo		19	39	420	ue/decisoes/2026/32026D2347.md
-32026D2347	Artigo 1.º		43	45	31	ue/decisoes/2026/32026D2347.md
-32026D2347	Artigo 2.º		47	61	211	ue/decisoes/2026/32026D2347.md
-32026D2347	ANEXO		63	65	3	ue/decisoes/2026/32026D2347.md
-32026D2347	ANEXO	Lista de países terceiros dotados de um quadro regulamentar aplicável a substâncias ativas exportadas para a União e de medidas de controlo e execução correspon	67	83	218	ue/decisoes/2026/32026D2347.md
+32026D2347	Preâmbulo		20	40	420	ue/decisoes/2026/32026D2347.md
+32026D2347	Artigo 1.º		44	46	31	ue/decisoes/2026/32026D2347.md
+32026D2347	Artigo 2.º		48	62	211	ue/decisoes/2026/32026D2347.md
+32026D2347	ANEXO		64	66	3	ue/decisoes/2026/32026D2347.md
+32026D2347	ANEXO	Lista de países terceiros dotados de um quadro regulamentar aplicável a substâncias ativas exportadas para a União e de medidas de controlo e execução correspon	68	84	218	ue/decisoes/2026/32026D2347.md
 32026D2349	Preâmbulo		18	52	1136	ue/decisoes/2026/32026D2349.md
 32026D2349	Artigo 1.º		56	58	23	ue/decisoes/2026/32026D2349.md
 32026D2349	Artigo 2.º		60	125	1783	ue/decisoes/2026/32026D2349.md
@@ -4584,6 +4587,21 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026D2475	Artigo 2.º		62	80	321	ue/decisoes/2026/32026D2475.md
 32026D2475	Artigo 1.º		82	84	188	ue/decisoes/2026/32026D2475.md
 32026D2475	Artigo 2.º		86	100	242	ue/decisoes/2026/32026D2475.md
+32026D2478	Preâmbulo		18	60	1444	ue/decisoes/2026/32026D2478.md
+32026D2478	Artigo 1.º		64	66	30	ue/decisoes/2026/32026D2478.md
+32026D2478	Artigo 2.º		68	91	271	ue/decisoes/2026/32026D2478.md
+32026D2479	Preâmbulo		18	54	1269	ue/decisoes/2026/32026D2479.md
+32026D2479	Artigo 1.º		58	60	30	ue/decisoes/2026/32026D2479.md
+32026D2479	Artigo 2.º		62	86	500	ue/decisoes/2026/32026D2479.md
+32026D2479	ANEXO		88	116	570	ue/decisoes/2026/32026D2479.md
+32026D2480	Preâmbulo		18	48	970	ue/decisoes/2026/32026D2480.md
+32026D2480	Artigo 1.º		52	54	31	ue/decisoes/2026/32026D2480.md
+32026D2480	Artigo 2.º		56	76	375	ue/decisoes/2026/32026D2480.md
+32026D2480	ANEXO		78	87	82	ue/decisoes/2026/32026D2480.md
+32026D2481	Preâmbulo		18	50	888	ue/decisoes/2026/32026D2481.md
+32026D2481	Artigo 1.º		54	56	30	ue/decisoes/2026/32026D2481.md
+32026D2481	Artigo 2.º		58	80	433	ue/decisoes/2026/32026D2481.md
+32026D2481	ANEXO		82	91	110	ue/decisoes/2026/32026D2481.md
 32026D2482	Preâmbulo		18	54	1185	ue/decisoes/2026/32026D2482.md
 32026D2482	Artigo 1.º		58	64	103	ue/decisoes/2026/32026D2482.md
 32026D2482	Artigo 2.º		66	68	20	ue/decisoes/2026/32026D2482.md
@@ -4599,6 +4617,17 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026D2484	Artigo 3.º		62	64	29	ue/decisoes/2026/32026D2484.md
 32026D2484	Artigo 4.º		66	68	53	ue/decisoes/2026/32026D2484.md
 32026D2484	Artigo 5.º		70	86	140	ue/decisoes/2026/32026D2484.md
+32026D2488	Preâmbulo		19	43	1038	ue/decisoes/2026/32026D2488.md
+32026D2488	Artigo 1.º	Princípios para a identificação, demonstração, quantificação e subtração das contribuições provenientes de fontes naturais	47	63	359	ue/decisoes/2026/32026D2488.md
+32026D2488	Artigo 2.º	Identificação e quantificação das contribuições provenientes de fontes naturais	65	87	944	ue/decisoes/2026/32026D2488.md
+32026D2488	Artigo 3.º	Subtração das contribuições provenientes de fontes naturais	89	101	538	ue/decisoes/2026/32026D2488.md
+32026D2488	Artigo 4.º	Objetivos mínimos em matéria de qualidade dos dados e controlo da qualidade	103	109	229	ue/decisoes/2026/32026D2488.md
+32026D2488	Artigo 5.º	Documentação	111	115	96	ue/decisoes/2026/32026D2488.md
+32026D2488	Artigo 6.º	Entrada em vigor	117	131	144	ue/decisoes/2026/32026D2488.md
+32026D2488	ANEXO	Informações a apresentar em conformidade com o artigo 16.º, n.º 2, da Diretiva (UE) 2024/2881	133	205	1392	ue/decisoes/2026/32026D2488.md
+32026D2492	Preâmbulo		18	62	1342	ue/decisoes/2026/32026D2492.md
+32026D2492	Artigo 1.º		66	68	34	ue/decisoes/2026/32026D2492.md
+32026D2492	Artigo 2.º		70	93	274	ue/decisoes/2026/32026D2492.md
 32026D2493	Preâmbulo		18	42	729	ue/decisoes/2026/32026D2493.md
 32026D2493	Artigo 1.º		46	48	64	ue/decisoes/2026/32026D2493.md
 32026D2493	Artigo 2.º		50	86	468	ue/decisoes/2026/32026D2493.md
@@ -4609,3 +4638,93 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026D2495	Artigo 1.º		56	62	117	ue/decisoes/2026/32026D2495.md
 32026D2495	Artigo 2.º		64	66	20	ue/decisoes/2026/32026D2495.md
 32026D2495	Artigo 3.º		68	86	176	ue/decisoes/2026/32026D2495.md
+32026D2505	Preâmbulo		20	38	424	ue/decisoes/2026/32026D2505.md
+32026D2505	Artigo 1.º	Retificação da Decisão de Execução (UE) 2026/1971	42	46	57	ue/decisoes/2026/32026D2505.md
+32026D2505	Artigo 2.º	Entrada em vigor	48	72	402	ue/decisoes/2026/32026D2505.md
+32026D2507	Preâmbulo		18	36	322	ue/decisoes/2026/32026D2507.md
+32026D2507	Artigo 1.º		40	50	110	ue/decisoes/2026/32026D2507.md
+32026D2507	Artigo 2.º		52	68	82	ue/decisoes/2026/32026D2507.md
+32026D2508	Preâmbulo		18	38	398	ue/decisoes/2026/32026D2508.md
+32026D2508	Artigo 1.º		42	85	898	ue/decisoes/2026/32026D2508.md
+32026D2508	«Artigo 9.º	Estatuto das unidades e do pessoal liderados pela UE	87	118	875	ue/decisoes/2026/32026D2508.md
+32026D2508	Artigo 2.º		120	140	212	ue/decisoes/2026/32026D2508.md
+32026D2510	Preâmbulo		20	38	398	ue/decisoes/2026/32026D2510.md
+32026D2510	Artigo 1.º		42	44	20	ue/decisoes/2026/32026D2510.md
+32026D2510	Artigo 2.º		46	62	100	ue/decisoes/2026/32026D2510.md
+32026D2521	Preâmbulo		20	46	393	ue/decisoes/2026/32026D2521.md
+32026D2521	Artigo 1.º		50	52	88	ue/decisoes/2026/32026D2521.md
+32026D2521	Artigo 2.º		54	66	99	ue/decisoes/2026/32026D2521.md
+32026D2521	ARTIGO 1.º	Definições	68	78	182	ue/decisoes/2026/32026D2521.md
+32026D2521	ARTIGO 2.º	Estabelecimento da delegação da União Europeia	80	86	126	ue/decisoes/2026/32026D2521.md
+32026D2521	ARTIGO 3.º	Personalidade jurídica	88	90	110	ue/decisoes/2026/32026D2521.md
+32026D2521	ARTIGO 4.º	Privilégios e imunidades	92	102	404	ue/decisoes/2026/32026D2521.md
+32026D2521	ARTIGO 5.º	Livre-trânsito	104	106	51	ue/decisoes/2026/32026D2521.md
+32026D2521	ARTIGO 6.º	Resolução de litígios	108	110	45	ue/decisoes/2026/32026D2521.md
+32026D2521	ARTIGO 7.º	Alterações	112	114	42	ue/decisoes/2026/32026D2521.md
+32026D2521	ARTIGO 8.º	Denúncia do Acordo	116	118	72	ue/decisoes/2026/32026D2521.md
+32026D2521	ARTIGO 9.º	Entrada em vigor	120	134	158	ue/decisoes/2026/32026D2521.md
+32026D2522	Preâmbulo		19	103	8298	ue/decisoes/2026/32026D2522.md
+32026D2522	Artigo 1.º		107	109	25	ue/decisoes/2026/32026D2522.md
+32026D2522	Artigo 2.º		111	113	23	ue/decisoes/2026/32026D2522.md
+32026D2522	Artigo 3.º		115	117	29	ue/decisoes/2026/32026D2522.md
+32026D2522	Artigo 4.º		119	127	516	ue/decisoes/2026/32026D2522.md
+32026D2522	Artigo 5.º		129	157	704	ue/decisoes/2026/32026D2522.md
+32026D2522	ANEXO I	Lista dos Estados-Membros sob pressão migratória	159	165	28	ue/decisoes/2026/32026D2522.md
+32026D2522	ANEXO II	Lista dos Estados-Membros em risco de pressão migratória	167	184	68	ue/decisoes/2026/32026D2522.md
+32026D2522	ANEXO III	Lista de Estados-Membros que enfrentam uma situação migratória significativa	186	194	43	ue/decisoes/2026/32026D2522.md
+32026D2528	Preâmbulo		18	58	1587	ue/decisoes/2026/32026D2528.md
+32026D2528	Artigo 1.º		62	64	32	ue/decisoes/2026/32026D2528.md
+32026D2528	Artigo 2.º		66	84	301	ue/decisoes/2026/32026D2528.md
+32026D2528	ANEXO		86	86	2	ue/decisoes/2026/32026D2528.md
+32026D2528	ANEXO		88	202	3732	ue/decisoes/2026/32026D2528.md
+32026D2531	Preâmbulo		18	40	342	ue/decisoes/2026/32026D2531.md
+32026D2531	Artigo 1.º		44	46	76	ue/decisoes/2026/32026D2531.md
+32026D2531	Artigo 2.º		48	66	155	ue/decisoes/2026/32026D2531.md
+32026D2533	Preâmbulo		20	48	1428	ue/decisoes/2026/32026D2533.md
+32026D2533	Artigo 1.º		52	60	96	ue/decisoes/2026/32026D2533.md
+32026D2533	Artigo 2.º		62	84	406	ue/decisoes/2026/32026D2533.md
+32026D2533	ANEXO		86	237	68919	ue/decisoes/2026/32026D2533.md
+32026D2535	Preâmbulo		20	42	515	ue/decisoes/2026/32026D2535.md
+32026D2535	Artigo 1.º		46	48	102	ue/decisoes/2026/32026D2535.md
+32026D2535	Artigo 2.º		50	72	330	ue/decisoes/2026/32026D2535.md
+32026D2536	Preâmbulo		20	38	446	ue/decisoes/2026/32026D2536.md
+32026D2536	Artigo 1.º		42	44	124	ue/decisoes/2026/32026D2536.md
+32026D2536	Artigo 2.º		46	66	223	ue/decisoes/2026/32026D2536.md
+32026D2541	Preâmbulo		20	40	354	ue/decisoes/2026/32026D2541.md
+32026D2541	Artigo 1.º		44	46	105	ue/decisoes/2026/32026D2541.md
+32026D2541	Artigo 2.º		48	66	152	ue/decisoes/2026/32026D2541.md
+32026D2543	Preâmbulo		20	56	743	ue/decisoes/2026/32026D2543.md
+32026D2543	Artigo 1.º		60	62	91	ue/decisoes/2026/32026D2543.md
+32026D2543	Artigo 2.º		64	80	248	ue/decisoes/2026/32026D2543.md
+32026D2543	Artigo 1.º		82	102	291	ue/decisoes/2026/32026D2543.md
+32026D2543	Artigo 2.º		104	109	40	ue/decisoes/2026/32026D2543.md
+32026D2543	Artigo 3.º		111	113	57	ue/decisoes/2026/32026D2543.md
+32026D2543	Artigo 4.º		115	117	41	ue/decisoes/2026/32026D2543.md
+32026D2543	Artigo 5.º		119	135	100	ue/decisoes/2026/32026D2543.md
+32026D2546	Preâmbulo		20	36	245	ue/decisoes/2026/32026D2546.md
+32026D2546	Artigo 1.º		40	42	28	ue/decisoes/2026/32026D2546.md
+32026D2546	Artigo 2.º		44	56	118	ue/decisoes/2026/32026D2546.md
+32026D2546	ANEXO		58	64	487	ue/decisoes/2026/32026D2546.md
+32026D2549	Preâmbulo		20	54	1026	ue/decisoes/2026/32026D2549.md
+32026D2549	Artigo 1.º		58	60	57	ue/decisoes/2026/32026D2549.md
+32026D2549	Artigo 2.º		62	64	16	ue/decisoes/2026/32026D2549.md
+32026D2549	Artigo 3.º		66	68	29	ue/decisoes/2026/32026D2549.md
+32026D2549	Artigo 4.º		70	72	46	ue/decisoes/2026/32026D2549.md
+32026D2549	Artigo 5.º		74	90	122	ue/decisoes/2026/32026D2549.md
+32026D2551	Preâmbulo		20	58	1440	ue/decisoes/2026/32026D2551.md
+32026D2551	Artigo 1.º		62	64	80	ue/decisoes/2026/32026D2551.md
+32026D2551	Artigo 2.º		66	70	151	ue/decisoes/2026/32026D2551.md
+32026D2551	Artigo 3.º		72	74	21	ue/decisoes/2026/32026D2551.md
+32026D2551	Artigo 4.º		76	92	85	ue/decisoes/2026/32026D2551.md
+32026D2556	Preâmbulo		20	40	296	ue/decisoes/2026/32026D2556.md
+32026D2556	Artigo 1.º		44	46	28	ue/decisoes/2026/32026D2556.md
+32026D2556	Artigo 2.º		48	60	109	ue/decisoes/2026/32026D2556.md
+32026D2556	ANEXO		62	105	13339	ue/decisoes/2026/32026D2556.md
+32026D2557	Preâmbulo		20	52	1192	ue/decisoes/2026/32026D2557.md
+32026D2557	Artigo 1.º		56	58	58	ue/decisoes/2026/32026D2557.md
+32026D2557	Artigo 2.º		60	62	36	ue/decisoes/2026/32026D2557.md
+32026D2557	Artigo 3.º		64	94	499	ue/decisoes/2026/32026D2557.md
+32026D2570	Preâmbulo		20	38	266	ue/decisoes/2026/32026D2570.md
+32026D2570	Artigo 1.º		42	52	126	ue/decisoes/2026/32026D2570.md
+32026D2570	Artigo 2.º		54	66	125	ue/decisoes/2026/32026D2570.md
+32026D2570	ANEXO		68	82	335	ue/decisoes/2026/32026D2570.md

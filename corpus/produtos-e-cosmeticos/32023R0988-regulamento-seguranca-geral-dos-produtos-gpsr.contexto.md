@@ -1,7 +1,7 @@
 ---
 celex: 32023R0988
 parte: contexto
-obtido_em: '2026-11-09'
+obtido_em: '2026-11-16'
 ---
 
 # Regulamento 32023R0988 — Regulamento Segurança Geral dos Produtos (GPSR) — contexto

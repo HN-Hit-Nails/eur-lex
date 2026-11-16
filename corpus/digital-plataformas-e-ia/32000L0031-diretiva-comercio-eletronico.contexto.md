@@ -1,7 +1,7 @@
 ---
 celex: 32000L0031
 parte: contexto
-obtido_em: '2026-11-09'
+obtido_em: '2026-11-16'
 ---
 
 # Diretiva 32000L0031 — Diretiva Comércio Eletrónico — contexto

@@ -16,13 +16,14 @@ rectificacoes_nao_incorporadas:
 - 32000L0078R(05)
 - 32000L0078R(06)
 - 32000L0078R(07)
+- 32000L0078R(08)
 eli: http://data.europa.eu/eli/dir/2000/78/oj
 repertorio:
 - 05.20.05.10 Luta contra a discriminação
 url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32000L0078
 lingua: pt
 fonte: cellar:text/html
-obtido_em: '2026-11-09'
+obtido_em: '2026-11-16'
 ---
 
 # Diretiva 32000L0078 — Igualdade de tratamento no emprego
@@ -31,7 +32,7 @@ obtido_em: '2026-11-09'
 
 **Texto:** versão original publicada no Jornal Oficial.
 
-**Nota:** há rectificações publicadas no JO que este texto original não incorpora (32000L0078R(01), 32000L0078R(02), 32000L0078R(03), 32000L0078R(04), 32000L0078R(05), 32000L0078R(06), 32000L0078R(07)). Muitas rectificações dizem respeito só a algumas versões linguísticas; não foi verificado se alguma altera o texto português. Confirmar no EUR-Lex antes de citar um passo decisivo.
+**Nota:** há rectificações publicadas no JO que este texto original não incorpora (32000L0078R(01), 32000L0078R(02), 32000L0078R(03), 32000L0078R(04), 32000L0078R(05), 32000L0078R(06), 32000L0078R(07), 32000L0078R(08)). Muitas rectificações dizem respeito só a algumas versões linguísticas; não foi verificado se alguma altera o texto português. Confirmar no EUR-Lex antes de citar um passo decisivo.
 
 **Considerandos (preâmbulo):** ficheiro `32000L0078-igualdade-de-tratamento-no-emprego.considerandos.md`.
 

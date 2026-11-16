@@ -1,7 +1,7 @@
 ---
 celex: 32006L0112
 parte: contexto
-obtido_em: '2026-11-09'
+obtido_em: '2026-11-16'
 ---
 
 # Diretiva 32006L0112 — Diretiva IVA — contexto
@@ -26,12 +26,10 @@ Diplomas portugueses ligados a este acto por uma fonte citada no próprio fichei
 
 - [Decreto-Lei n.º 28/2019](../../legislacao-pt/decreto-lei-28-2019.md) (consolidado (DRE))
 
-## Jurisprudência do Tribunal de Justiça que interpreta este acto (509)
+## Jurisprudência do Tribunal de Justiça que interpreta este acto (507)
 
 Para obter o texto de uma decisão: `python3 ferramentas/eurlex.py obter <CELEX> --area jurisprudencia`.
 
-- 2026-06-10 — 62025TJ0444 ECLI:EU:T:2026:376 — Acórdão do Tribunal Geral (Segunda Secção, em formação de cinco juízes) de 10 de junho de 2026. — Staatssecretaris van Financiën contra Fiscale Eenheid Stichting X c.s. — Pedido de decisão prejudicial apresentado pelo Hoge Raad der Nederlanden. — Reenvio prejudicial — Sistema comum do IVA — Sujeitos passivos — Agrupamento IVA — Artigo 11.º da Diretiva 2006/112/CE — Isenções em benefício de certas atividades de interesse geral — Artigo 132.º, n.º 1, alíneas b) e g), da Diretiva 2006/112 — Prestações de um agrupamento IVA efetuadas por um membro desse agrupamento que não preenche todas as condições de isenção. — Processo T-444/25.
-- 2026-06-03 — 62025TJ0198 ECLI:EU:T:2026:359 — Acórdão do Tribunal Geral (Segunda Secção, em formação de cinco juízes) de 3 de junho de 2026. — G Kft. contra Nemzeti Adó- és Vámhivatal Fellebbviteli Igazgatósága. — Pedido de decisão prejudicial apresentado pelo Fővárosi Törvényszék. — Reenvio prejudicial — Fiscalidade — Sistema comum do IVA — Diretiva 2006/112/CE — Regularização do IVA indevidamente faturado — Operações abrangidas por um período encerrado por uma inspeção tributária — Legislação nacional que subordina o início de uma nova inspeção a um facto novo revelado pelo contribuinte — Princípio da efetividade — Princípio da neutralidade fiscal — Proporcionalidade. — Processo T-198/25.
 - 2026-04-30 — 62024CJ0544 ECLI:EU:C:2026:356 — Acórdão do Tribunal de Justiça (Primeira Secção) de 30 de abril de 2026. — «Nekilnojamojo turto valdymas» BUAB contra Valstybinė mokesčių inspekcija prie Lietuvos Respublikos finansų ministerijos. — Pedido de decisão prejudicial apresentado pelo Mokestinių ginčų komisija prie Lietuvos Respublikos Vyriausybės. — Reenvio prejudicial — Sistema comum do imposto sobre o valor acrescentado (IVA) — Diretiva 2006/112/CE — Artigo 273.° — Artigo 49.°, n.º 3, da Carta dos Direitos Fundamentais da União Europeia Obrigações consideradas necessárias para garantir a cobrança exata do IVA e para evitar a fraude — Legislação nacional que prevê um regime de juros de mora por dívidas fiscais em matéria de I…
 - 2026-04-22 — 62025TJ0233 ECLI:EU:T:2026:278 — Acórdão do Tribunal Geral (Segunda Secção, em formação de cinco juízes) de 22 de abril de 2026. — Mokoryte SRL contra Direcţia Generală Regională a Finanţelor Publice Cluj-Napoca e o. — Pedido de decisão prejudicial apresentado pela Curtea de Apel Cluj. — Reenvio prejudicial — Fiscalidade — Sistema comum do IVA — Valor tributável — Redução em caso de anulação, rescisão, não pagamento ou redução do preço — Artigo 90.º, n.º 1, da Diretiva 2006/112/CE — Aquisição por um subempreiteiro de um crédito de um empreiteiro sobre o dono da obra — Crédito incobrável — Direito do subempreiteiro de beneficiar da redução do valor tributável. — Processo T-233/25.
 - 2026-03-19 — 62024CJ0513 ECLI:EU:C:2026:214 — Acórdão do Tribunal de Justiça (Segunda Secção) de 19 de março de 2026. — Oblastní nemocnice Kolín, a. s., nemocnice Středočeského kraje contra Odvolací finanční ředitelství. — Pedido de decisão prejudicial apresentado pelo Nejvyšší správní soud. — Reenvio prejudicial — Fiscalidade — Sistema comum do imposto sobre o valor acrescentado (IVA) — Diretiva 2006/112/CE — Direito à dedução do IVA — Artigo 173.º, n.º 1 — Pro rata de dedução — Despesas que fazem parte dos custos gerais de um sujeito passivo — Equipamento técnico e material mínimo dos estabelecimentos de saúde que condiciona a obtenção da autorização para prestar serviços de saúde que não conferem direito à dedução — Serviços neces…

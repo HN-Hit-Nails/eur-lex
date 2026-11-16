@@ -10,6 +10,8 @@ entrada_em_vigor:
 texto: consolidado
 versao_consolidada: 02020L1828-20260802
 versao_aplicavel_desde: '2026-08-02'
+versoes_futuras:
+- 02020L1828-20280920 (2028-09-20)
 eli: http://data.europa.eu/eli/dir/2020/1828/oj
 repertorio:
 - 15.20.20 Informação, educação e representação dos consumidores
@@ -17,7 +19,7 @@ url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32020L1828
 url_versao: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02020L1828-20260802
 lingua: pt
 fonte: cellar:application/xhtml+xml
-obtido_em: '2026-11-09'
+obtido_em: '2026-11-16'
 ---
 
 # Diretiva 32020L1828 — Ações coletivas
@@ -27,6 +29,8 @@ obtido_em: '2026-11-09'
 **Texto:** versão consolidada aplicável desde 2026-08-02 (02020L1828-20260802).
 
 > Aviso oficial dos textos consolidados: são um instrumento de documentação sem efeito jurídico. Fazem fé apenas os textos publicados no Jornal Oficial da União Europeia.
+
+**Atenção:** já existem versões consolidadas com data futura: 02020L1828-20280920 (2028-09-20). Confirmar no EUR-Lex se a pergunta for sobre essas datas.
 
 **Considerandos (preâmbulo):** ficheiro `32020L1828-acoes-coletivas.considerandos.md`.
 

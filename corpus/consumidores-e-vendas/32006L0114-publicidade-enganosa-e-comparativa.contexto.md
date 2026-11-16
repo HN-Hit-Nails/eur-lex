@@ -1,7 +1,7 @@
 ---
 celex: 32006L0114
 parte: contexto
-obtido_em: '2026-11-09'
+obtido_em: '2026-11-16'
 ---
 
 # Diretiva 32006L0114 — Publicidade enganosa e comparativa — contexto

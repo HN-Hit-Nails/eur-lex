@@ -1,7 +1,7 @@
 ---
 celex: 32015L0849
 parte: contexto
-obtido_em: '2026-11-09'
+obtido_em: '2026-11-16'
 ---
 
 # Diretiva 32015L0849 — Branqueamento de capitais (diretiva) — contexto

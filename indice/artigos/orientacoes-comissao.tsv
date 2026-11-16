@@ -36367,3 +36367,75 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 52026XC05558	B Modelo de dados ELAN1L-TCDOC		25	75	1375	orientacoes/comissao/2026/52026XC05558.md
 52026XC05558	C. Como preencher o modelo de dados ELAN1L-TCDOC		76	126	840	orientacoes/comissao/2026/52026XC05558.md
 52026XC05776	Texto		15	43	996	orientacoes/comissao/2026/52026XC05776.md
+52026XC05910	Texto		15	40	935	orientacoes/comissao/2026/52026XC05910.md
+52026XC05910	ORIENTAÇÕES PARA AUMENTAR A SENSIBILIZAÇÃO PARA OS RISCOS E AMEAÇAS (AÇÃO 27)		41	56	554	orientacoes/comissao/2026/52026XC05910.md
+52026XC05910	ORIENTAÇÕES PARA GARANTIR A AUTOSSUFICIÊNCIA DA POPULAÇÃO DURANTE UM PERÍODO MÍNIMO DE 72 HORAS (AÇÃ		57	74	861	orientacoes/comissao/2026/52026XC05910.md
+52026XC05910	ORIENTAÇÕES SOBRE A EDUCAÇÃO PARA A PREPARAÇÃO (AÇÃO 29)		75	78	159	orientacoes/comissao/2026/52026XC05910.md
+52026XC05910	Decisores políticos e funcionários das administrações nacionais e locais		79	92	487	orientacoes/comissao/2026/52026XC05910.md
+52026XC05910	Educadores		93	106	423	orientacoes/comissao/2026/52026XC05910.md
+52026XC05910	ORIENTAÇÕES SOBRE A PREPARAÇÃO INCLUSIVA EM MATÉRIA DE DEFICIÊNCIA (AÇÃO 33)		107	110	218	orientacoes/comissao/2026/52026XC05910.md
+52026XC05910	Autoridades de proteção civil e outras equipas de primeira intervenção		111	124	475	orientacoes/comissao/2026/52026XC05910.md
+52026XC05910	Organizações que representam pessoas com deficiência e pessoas com deficiência		125	138	418	orientacoes/comissao/2026/52026XC05910.md
+52026XC05910	DA PREPARAÇÃO DA POPULAÇÃO A UMA UNIÃO MAIS RESILIENTE		139	165	533	orientacoes/comissao/2026/52026XC05910.md
+52026XC06005	Texto		15	198	1520	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	1. CONTEXTO E OBJETIVOS		199	215	567	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	2. PANORÂMICA DAS OBRIGAÇÕES DE TRANSPARÊNCIA E DOS TEMAS HORIZONTAIS		216	217	19	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	2.1. Panorâmica das obrigações de transparência no artigo 50.º do Regulamento IA		218	228	976	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	2.2. Justificação e objetivos		229	233	366	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	2.3. Intervenientes responsáveis nos termos do artigo 50.º do Regulamento IA		234	259	2769	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	2.4. Exclusões do âmbito de aplicação do Regulamento IA		260	264	118	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	2.4.1. Responsáveis pela implantação que atuam no contexto de uma atividade puramente pessoal de car		265	272	744	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	2.4.2. Investigação e desenvolvimento		273	280	582	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	2.4.3. IA lançada ao abrigo de licenças gratuitas e de código aberto		281	288	345	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	2.5. Interação com as práticas proibidas, os requisitos aplicáveis aos sistemas de IA de risco eleva		289	293	418	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	2.6. Interação com as regras aplicáveis aos modelos e/ou sistemas de IA de finalidade geral		294	301	528	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	3. ARTIGO 50.º, N.º 1, DO REGULAMENTO IA: TRANSPARÊNCIA DOS SISTEMAS DE IA INTERATIVA		302	306	200	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	3.1. Principais componentes e conceitos, e obrigações de transparência conexas		307	311	169	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	3.1.1. Sistemas de IA destinados a interagir diretamente com pessoas singulares		312	319	2144	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	3.1.2. Obrigação de informação nos termos do artigo 50.º, n.º 1, do Regulamento IA		320	348	2695	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	3.2. Exceções à obrigação de informação nos termos do artigo 50.º, n.º 1, do Regulamento IA		349	353	68	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	3.2.1. Exceção para uma interação óbvia com um sistema de IA		354	367	2098	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	3.2.2. Exceção para sistemas de IA legalmente autorizados para efeitos de aplicação da lei		368	381	1309	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	3.3. Interação com outros atos jurídicos da União		382	395	752	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	4. ARTIGO 50.º, N.º 2, DO REGULAMENTO IA: MARCAÇÃO E DETEÇÃO DE CONTEÚDOS GERADOS OU MANIPULADOS POR		396	403	369	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	4.1. Principais componentes e conceitos constantes do artigo 50.º, n.º 2, do Regulamento IA		404	408	224	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	4.1.1. Sistemas de IA que geram ou manipulam conteúdos sintéticos		409	419	567	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	4.1.2. Modalidades de conteúdos sintéticos abrangidas pelo âmbito de aplicação		420	433	1000	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	4.1.3. Conteúdos não abrangidos pelo âmbito de aplicação do artigo 50.º, n.º 2, do Regulamento IA		434	450	1080	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	4.2. Obrigação de marcação e deteção prevista no artigo 50.º, n.º 2, do Regulamento IA		451	458	416	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	4.2.1. Obrigação de marcação		459	472	701	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	4.2.2. Obrigação de deteção		473	486	756	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	4.2.3. Conformidade com os requisitos aplicáveis às soluções técnicas: eficazes, interoperáveis, sól		487	518	1967	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	4.3. Exceções às obrigações previstas no artigo 50.º, n.º 2, do Regulamento IA		519	535	1443	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	4.4. Interação com outros atos jurídicos da União		536	552	1241	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	5. ARTIGO 50.º, N.º 3, DO REGULAMENTO IA: SISTEMAS DE RECONHECIMENTO DE EMOÇÕES E SISTEMAS DE CATEGO		553	560	235	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	5.1. Principais componentes e conceitos, e obrigações de transparência conexas nos termos do artigo 		561	562	34	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	5.1.1. Conceito de «sistema de reconhecimento de emoções»		563	570	270	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	5.1.2. Conceito de «sistema de categorização biométrica»		571	578	299	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	5.1.3. Obrigação de informação nos termos do artigo 50.º, n.º 3, do Regulamento IA		579	592	741	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	5.2. Exceção para efeitos de aplicação da lei		593	597	274	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	5.3. Interação com outros atos jurídicos da União		598	602	242	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	6. ARTIGO 50.º, N.º 4: ROTULAGEM DE FALSIFICAÇÕES PROFUNDAS E DE DETERMINADAS PUBLICAÇÕES DE TEXTO		603	607	204	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	6.1. Principais componentes e conceitos, e obrigações de transparência conexas aplicáveis a falsific		608	612	188	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	6.1.1. Conceito de «falsificação profunda»		613	626	3607	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	6.1.2. Obrigação de divulgação nos termos do artigo 50.º, n.º 4, primeiro parágrafo, do Regulamento 		627	634	482	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	6.1.3. Transparência dos conteúdos de falsificação profunda artísticos, criativos, satíricos, ficcio		635	654	2411	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	6.1.4. Exceção para aplicação da lei		655	659	157	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	6.1.5. Interação com outros atos jurídicos da União		660	673	1611	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	6.2. Principais componentes e conceitos, e obrigações de transparência conexas aplicáveis a texto ge		674	678	233	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	6.2.1. Texto publicado com o objetivo de informar o público sobre questões de interesse público		679	683	1054	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	6.2.2. Obrigação de divulgação nos termos do artigo 50.º, n.º 4, segundo parágrafo, do Regulamento I		684	688	419	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	6.2.3. Exceção à obrigação de transparência para texto objeto de análise humana ou controlo editoria		689	693	188	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	i. Texto objeto de análise humana ou controlo editorial		694	713	1442	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	6.2.4. Exceção para aplicação da lei		714	718	187	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	6.2.5. Interação com outros atos jurídicos da União		719	723	438	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	7. REQUISITOS HORIZONTAIS APLICÁVEIS ÀS INFORMAÇÕES PRESTADAS NOS TERMOS DO ARTIGO 50.º, N.º 5, DO R		724	728	264	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	7.1. Prestação de informações de forma clara e percetível		729	733	351	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	7.2. Primeira interação ou exposição		734	738	710	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	7.3. Conformidade com os requisitos de acessibilidade aplicáveis		739	743	199	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	8. APLICAÇÃO DO ARTIGO 50.º DO REGULAMENTO IA		744	748	135	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	8.1. Efeitos da adesão a um código de práticas considerado adequado		749	765	1138	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	8.2. Autoridades de fiscalização do mercado		766	770	373	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	8.3. Sanções		771	775	380	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	8.4. Entrada em aplicação		776	783	686	orientacoes/comissao/2026/52026XC06005.md
+52026XC06005	9. REVISÃO E ATUALIZAÇÃO DAS ORIENTAÇÕES		784	891	3167	orientacoes/comissao/2026/52026XC06005.md

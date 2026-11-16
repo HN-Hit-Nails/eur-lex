@@ -1,7 +1,7 @@
 ---
 celex: 32014L0035
 parte: contexto
-obtido_em: '2026-11-09'
+obtido_em: '2026-11-16'
 ---
 
 # Diretiva 32014L0035 — Baixa tensão — contexto

@@ -1,7 +1,7 @@
 ---
 celex: 32019L0771
 parte: contexto
-obtido_em: '2026-11-09'
+obtido_em: '2026-11-16'
 ---
 
 # Diretiva 32019L0771 — Venda de bens (garantias) — contexto

@@ -1601,3 +1601,149 @@
 - OK: 774 actos em vigor por confirmar no Cellar: 31962H0623(04), 31992H0241, 31992H0441, 31998H0257, 32001H0483, 32005H0292, 32005H0309, 32005H0601, 32006H0525(01), 32008H0103
 - OK: consolidado_ate do catálogo coincide com as versões consolidadas em todos os actos
 - OK: 15 títulos de regulamentos/diretivas/decisões desde 2015 sem o número do acto (limite 50): 32015D1890, 32019D0485, 32019D1355, 32019D1721, 32019D2174
+
+## 2026-11-16
+
+- 126 actos novos ou com nova versão consolidada
+- 5 ficheiros removidos (actos que deixaram de estar em vigor)
+  - actualizado: 22026D2477
+  - actualizado: 32001D0171
+  - actualizado: 32002L0056
+  - actualizado: 32002R0881
+  - actualizado: 32003R1210
+  - actualizado: 32004L0025
+  - actualizado: 32007R0862
+  - actualizado: 32012R0978
+  - actualizado: 32013R0149
+  - actualizado: 32014L0021
+  - actualizado: 32015R2446
+  - actualizado: 32016L0800
+  - actualizado: 32017R0587
+  - actualizado: 32018R1882
+  - actualizado: 32019D2110
+  - actualizado: 32020L1828
+  - actualizado: 32021D0509
+  - actualizado: 32022D0338
+  - actualizado: 32022D0339
+  - actualizado: 32022D2191
+  - actualizado: 32022O0912
+  - actualizado: 32022R2104
+  - actualizado: 32022R2105
+  - actualizado: 32023R2147
+  - actualizado: 32023R2720
+  - actualizado: 32025D01598
+  - actualizado: 32026D04517
+  - actualizado: 32026D05944
+  - actualizado: 32026D06026
+  - actualizado: 32026D1814
+  - actualizado: 32026D2306
+  - actualizado: 32026D2347
+  - actualizado: 32026D2478
+  - actualizado: 32026D2479
+  - actualizado: 32026D2480
+  - actualizado: 32026D2481
+  - actualizado: 32026D2488
+  - actualizado: 32026D2492
+  - actualizado: 32026D2505
+  - actualizado: 32026D2507
+  - actualizado: 32026D2508
+  - actualizado: 32026D2510
+  - actualizado: 32026D2521
+  - actualizado: 32026D2522
+  - actualizado: 32026D2528
+  - actualizado: 32026D2531
+  - actualizado: 32026D2533
+  - actualizado: 32026D2535
+  - actualizado: 32026D2536
+  - actualizado: 32026D2541
+  - actualizado: 32026D2543
+  - actualizado: 32026D2546
+  - actualizado: 32026D2549
+  - actualizado: 32026D2551
+  - actualizado: 32026D2556
+  - actualizado: 32026D2557
+  - actualizado: 32026D2570
+  - actualizado: 32026D2571
+  - actualizado: 32026D2575
+  - actualizado: 32026M11903
+  - actualizado: 32026M12258
+  - actualizado: 32026M12298
+  - actualizado: 32026M12574
+  - actualizado: 32026M12581
+  - actualizado: 32026M12623
+  - actualizado: 32026M12624
+  - actualizado: 32026M12664
+  - actualizado: 32026M12665
+  - actualizado: 32026R1282
+  - actualizado: 32026R1304
+  - actualizado: 32026R1310
+  - actualizado: 32026R1436
+  - actualizado: 32026R1563
+  - actualizado: 32026R1763
+  - actualizado: 32026R1770
+  - actualizado: 32026R1830
+  - actualizado: 32026R1969
+  - actualizado: 32026R1972
+  - actualizado: 32026R1979
+  - actualizado: 32026R2018
+  - actualizado: 32026R2027
+  - actualizado: 32026R2336
+  - actualizado: 32026R2338
+  - actualizado: 32026R2339
+  - actualizado: 32026R2340
+  - actualizado: 32026R2341
+  - actualizado: 32026R2343
+  - actualizado: 32026R2354
+  - actualizado: 32026R2411
+  - actualizado: 32026R2485
+  - actualizado: 32026R2486
+  - actualizado: 32026R2487
+  - actualizado: 32026R2489
+  - actualizado: 32026R2491
+  - actualizado: 32026R2497
+  - actualizado: 32026R2498
+  - actualizado: 32026R2501
+  - actualizado: 32026R2502
+  - actualizado: 32026R2503
+  - actualizado: 32026R2504
+  - actualizado: 32026R2506
+  - actualizado: 32026R2509
+  - actualizado: 32026R2511
+  - actualizado: 32026R2512
+  - actualizado: 32026R2513
+  - actualizado: 32026R2514
+  - actualizado: 32026R2515
+  - actualizado: 32026R2516
+  - actualizado: 32026R2517
+  - actualizado: 32026R2520
+  - actualizado: 32026R2523
+  - actualizado: 32026R2524
+  - actualizado: 32026R2525
+  - actualizado: 32026R2526
+  - actualizado: 32026R2529
+  - actualizado: 32026R2547
+  - actualizado: 32026R2550
+  - actualizado: 32026R2558
+  - actualizado: 32026R2568
+  - actualizado: 32026R2569
+  - actualizado: 32026R2574
+  - actualizado: 42026X1534
+  - actualizado: 42026X2499
+  - actualizado: 42026X2500
+  - actualizado: 42026X2518
+  - actualizado: 42026X2519
+  - removido: ue/decisoes/2016/32016D2335.md (fim de validade a 2017-12-13)
+  - removido: ue/decisoes/2016/32016D2334.md (fim de validade a 2017-12-13)
+  - removido: ue/decisoes/2016/32016D2328.md (fim de validade a 2017-12-13)
+  - removido: ue/decisoes/2016/32016D2331.md (fim de validade a 2017-12-13)
+  - removido: ue/decisoes/2016/32016D2329.md (fim de validade a 2017-12-13)
+
+### Verificação automática (2026-11-16)
+
+- **Aviso:** 10 actos 'em vigor (por confirmar)' há mais de 30 dias sem o Cellar os marcar: 32026D04517, 32026D2505, 32026L0806, 32026R1282, 32026R1304, 32026R1310, 32026R2498, 42026X1534, 42026X2499, 42026X2519
+- OK: 65364 actos em ue/INDICE.tsv, todos com ficheiro, e nenhum ficheiro sem linha
+- OK: número de actos: 65288 no último commit, 65364 agora
+- OK: 5 actos saem por já não estarem em vigor, todos com prova: 32016D2328 (fim de validade a 2017-12-13); 32016D2329 (fim de validade a 2017-12-13); 32016D2331 (fim de validade a 2017-12-13); 32016D2334 (fim de validade a 2017-12-13); 32016D2335 (fim de validade a 2017-12-13)
+- OK: 802 actos em vigor por confirmar no Cellar: 31962H0623(04), 31992H0241, 31992H0441, 31998H0257, 32001H0483, 32005H0292, 32005H0309, 32005H0601, 32006H0525(01), 32008H0103
+- OK: consolidado_ate do catálogo coincide com as versões consolidadas em todos os actos
+- OK: 15 títulos de regulamentos/diretivas/decisões desde 2015 sem o número do acto (limite 50): 32015D1890, 32019D0485, 32019D1355, 32019D1721, 32019D2174
