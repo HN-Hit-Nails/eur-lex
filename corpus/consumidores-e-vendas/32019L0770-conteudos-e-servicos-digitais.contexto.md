@@ -1,7 +1,7 @@
 ---
 celex: 32019L0770
 parte: contexto
-obtido_em: '2026-11-16'
+obtido_em: '2026-11-23'
 ---
 
 # Diretiva 32019L0770 — Conteúdos e serviços digitais — contexto

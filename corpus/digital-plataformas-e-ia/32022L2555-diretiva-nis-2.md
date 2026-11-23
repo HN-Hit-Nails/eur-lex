@@ -25,7 +25,7 @@ repertorio:
 url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32022L2555
 lingua: pt
 fonte: cellar:application/xhtml+xml
-obtido_em: '2026-11-16'
+obtido_em: '2026-11-23'
 ---
 
 # Diretiva 32022L2555 — Diretiva NIS 2

@@ -2,7 +2,7 @@
 
 Diplomas que Portugal comunicou à Comissão Europeia como transpondo as diretivas do corpus (dados do Cellar), com o texto obtido no Diário da República Eletrónico. Gerado por `python3 ferramentas/dre.py tudo`.
 
-Estado: 124 original (DRE); 121 consolidado (DRE); 52 excluída; 19 revogado (texto não incluído).
+Estado: 123 original (DRE); 122 consolidado (DRE); 52 excluída; 19 revogado (texto não incluído).
 
 ## [31985L0374](../corpus/produtos-e-cosmeticos/) Responsabilidade por produtos defeituosos (antiga)
 
@@ -250,7 +250,7 @@ Estado: 124 original (DRE); 121 consolidado (DRE); 52 excluída; 19 revogado (te
 - [Decreto-Lei n.º 111/2005](decreto-lei-111-2005.md) — consolidado (DRE), consolidado a 2011-03-07 — Cria a «empresa na hora», através de um regime especial de constituição imediata de sociedades, alterando o Código das Sociedades Comerciais, o regime do Registo Nacional das Pessoas Colectivas, o Cód
 - [Decreto-Lei n.º 35/2005](decreto-lei-35-2005.md) — consolidado (DRE), consolidado a 2009-07-13 — Transpõe para a ordem jurídica interna a Directiva n.º 2003/51/CE, do Parlamento Europeu e do Conselho, de 18 de Junho, que altera as Directivas n.os 78/660/CEE, 83/349/CEE, 86/635/CEE e 91/674/CEE, d
 - [Decreto-Lei n.º 2/2005](decreto-lei-2-2005.md) — consolidado (DRE), consolidado a 2006-03-29 — Aprova o Regime Jurídico das Sociedades Anónimas Europeias
-- [Decreto-Lei n.º 199/2004](decreto-lei-199-2004.md) — original (DRE) — Estabelece medidas de carácter extraordinário tendo em vista a regularização da situação jurídica do património imobiliário do Estado e dos institutos públicos
+- [Decreto-Lei n.º 199/2004](decreto-lei-199-2004.md) — consolidado (DRE), consolidado a 2007-08-07 — Estabelece medidas de carácter extraordinário tendo em vista a regularização da situação jurídica do património imobiliário do Estado e dos institutos públicos
 - [Lei n.º 31/2004](lei-31-2004.md) — consolidado (DRE), consolidado a 2019-02-07 — Adapta a legislação penal portuguesa ao Estatuto do Tribunal Penal Internacional, tipificando as condutas que constituem crimes de violação do direito internacional humanitário - 17.ª alteração ao Cód
 - [Lei n.º 11/2004](lei-11-2004.md) — revogado (texto não incluído) — Estabelece o regime de prevenção e repressão do branqueamento de vantagens de proveniência ilícita e procede à 16.ª alteração ao Código Penal e à 11.ª alteração ao Decreto-Lei n.º 15/93, de 22 de Jane
 - [Decreto-Lei n.º 70/2004](decreto-lei-70-2004.md) — original (DRE) — Altera o Decreto-Lei n.º 172/99, de 20 de Maio, que regula a emissão, negociação e comercialização de warrants autónomos

@@ -20,6 +20,7 @@ rectificacoes_nao_incorporadas:
 - 32022R2065R(08)
 - 32022R2065R(09)
 - 32022R2065R(10)
+- 32022R2065R(11)
 eli: http://data.europa.eu/eli/reg/2022/2065/oj
 repertorio:
 - 06.20.20 Atividades de serviços
@@ -27,7 +28,7 @@ repertorio:
 url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32022R2065
 lingua: pt
 fonte: cellar:application/xhtml+xml
-obtido_em: '2026-11-16'
+obtido_em: '2026-11-23'
 ---
 
 # Regulamento 32022R2065 — Regulamento dos Serviços Digitais (DSA)
@@ -36,7 +37,7 @@ obtido_em: '2026-11-16'
 
 **Texto:** versão original publicada no Jornal Oficial.
 
-**Nota:** há rectificações publicadas no JO que este texto original não incorpora (32022R2065R(01), 32022R2065R(02), 32022R2065R(03), 32022R2065R(04), 32022R2065R(05), 32022R2065R(06), 32022R2065R(07), 32022R2065R(08), 32022R2065R(09), 32022R2065R(10)). Muitas rectificações dizem respeito só a algumas versões linguísticas; não foi verificado se alguma altera o texto português. Confirmar no EUR-Lex antes de citar um passo decisivo.
+**Nota:** há rectificações publicadas no JO que este texto original não incorpora (32022R2065R(01), 32022R2065R(02), 32022R2065R(03), 32022R2065R(04), 32022R2065R(05), 32022R2065R(06), 32022R2065R(07), 32022R2065R(08), 32022R2065R(09), 32022R2065R(10), 32022R2065R(11)). Muitas rectificações dizem respeito só a algumas versões linguísticas; não foi verificado se alguma altera o texto português. Confirmar no EUR-Lex antes de citar um passo decisivo.
 
 **Considerandos (preâmbulo):** ficheiro `32022R2065-regulamento-dos-servicos-digitais-dsa.considerandos.md`.
 

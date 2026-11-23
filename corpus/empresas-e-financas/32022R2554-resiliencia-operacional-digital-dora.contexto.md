@@ -1,7 +1,7 @@
 ---
 celex: 32022R2554
 parte: contexto
-obtido_em: '2026-11-16'
+obtido_em: '2026-11-23'
 ---
 
 # Regulamento 32022R2554 — Resiliência operacional digital (DORA) — contexto

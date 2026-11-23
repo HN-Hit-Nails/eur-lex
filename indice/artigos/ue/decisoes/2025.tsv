@@ -1143,11 +1143,6 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32025D0529	Artigo 4.º		82	86	88	ue/decisoes/2025/32025D0529.md
 32025D0529	Artigo 5.º		88	102	172	ue/decisoes/2025/32025D0529.md
 32025D0529	ANEXO		104	194	4760	ue/decisoes/2025/32025D0529.md
-32025D0533	Preâmbulo		18	40	597	ue/decisoes/2025/32025D0533.md
-32025D0533	Artigo 1.º		44	48	128	ue/decisoes/2025/32025D0533.md
-32025D0533	Artigo 2.º		50	70	449	ue/decisoes/2025/32025D0533.md
-32025D0533	ANEXO I		72	76	50	ue/decisoes/2025/32025D0533.md
-32025D0533	ANEXO II		78	82	50	ue/decisoes/2025/32025D0533.md
 32025D0536	Preâmbulo		18	46	630	ue/decisoes/2025/32025D0536.md
 32025D0536	Artigo 1.º		50	56	169	ue/decisoes/2025/32025D0536.md
 32025D0536	Artigo 2.º		58	62	122	ue/decisoes/2025/32025D0536.md
@@ -1263,15 +1258,14 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32025D06073	Preâmbulo		18	34	200	ue/decisoes/2025/32025D06073.md
 32025D06073	Artigo 1.º		38	40	59	ue/decisoes/2025/32025D06073.md
 32025D06073	Artigo 2.º		42	60	130	ue/decisoes/2025/32025D06073.md
-32025D0609	Preâmbulo		18	38	630	ue/decisoes/2025/32025D0609.md
-32025D0609	Artigo 1.º	Criação, objetivos, âmbito de aplicação e duração	42	62	269	ue/decisoes/2025/32025D0609.md
-32025D0609	Artigo 2.º	Disposições financeiras	64	68	88	ue/decisoes/2025/32025D0609.md
-32025D0609	Artigo 3.º	Acordos com o beneficiário	70	84	360	ue/decisoes/2025/32025D0609.md
-32025D0609	Artigo 4.º	Execução	86	90	174	ue/decisoes/2025/32025D0609.md
-32025D0609	Artigo 5.º	Acompanhamento, controlo e avaliação	92	104	377	ue/decisoes/2025/32025D0609.md
-32025D0609	Artigo 6.º	Apresentação de relatórios	106	108	132	ue/decisoes/2025/32025D0609.md
-32025D0609	Artigo 7.º	Suspensão e cessação	110	114	65	ue/decisoes/2025/32025D0609.md
-32025D0609	Artigo 8.º	Entrada em vigor	116	134	188	ue/decisoes/2025/32025D0609.md
+32025D0609	Artigo 1.º	Criação, objetivos, âmbito de aplicação e duração	28	52	272	ue/decisoes/2025/32025D0609.md
+32025D0609	Artigo 2.º	Disposições financeiras	54	62	90	ue/decisoes/2025/32025D0609.md
+32025D0609	Artigo 3.º	Acordos com o beneficiário	64	78	360	ue/decisoes/2025/32025D0609.md
+32025D0609	Artigo 4.º	Execução	80	84	174	ue/decisoes/2025/32025D0609.md
+32025D0609	Artigo 5.º	Acompanhamento, controlo e avaliação	86	98	377	ue/decisoes/2025/32025D0609.md
+32025D0609	Artigo 6.º	Apresentação de relatórios	100	102	132	ue/decisoes/2025/32025D0609.md
+32025D0609	Artigo 7.º	Suspensão e cessação	104	108	65	ue/decisoes/2025/32025D0609.md
+32025D0609	Artigo 8.º	Entrada em vigor	110	112	23	ue/decisoes/2025/32025D0609.md
 32025D06247	Preâmbulo		18	80	2875	ue/decisoes/2025/32025D06247.md
 32025D06247	Artigo único		84	102	398	ue/decisoes/2025/32025D06247.md
 32025D06247	ANEXO I		104	169	1868	ue/decisoes/2025/32025D06247.md

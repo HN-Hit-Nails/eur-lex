@@ -17,6 +17,7 @@ rectificacoes_nao_incorporadas:
 - 32025R0040R(04)
 - 32025R0040R(05)
 - 32025R0040R(06)
+- 32025R0040R(07)
 eli: http://data.europa.eu/eli/reg/2025/40/oj
 repertorio:
 - 13.30.99 Outros setores de aproximação das legislações
@@ -24,7 +25,7 @@ repertorio:
 url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32025R0040
 lingua: pt
 fonte: cellar:application/xhtml+xml
-obtido_em: '2026-11-16'
+obtido_em: '2026-11-23'
 ---
 
 # Regulamento 32025R0040 — Regulamento Embalagens (PPWR)
@@ -33,7 +34,7 @@ obtido_em: '2026-11-16'
 
 **Texto:** versão original publicada no Jornal Oficial.
 
-**Nota:** há rectificações publicadas no JO que este texto original não incorpora (32025R0040R(01), 32025R0040R(02), 32025R0040R(03), 32025R0040R(04), 32025R0040R(05), 32025R0040R(06)). Muitas rectificações dizem respeito só a algumas versões linguísticas; não foi verificado se alguma altera o texto português. Confirmar no EUR-Lex antes de citar um passo decisivo.
+**Nota:** há rectificações publicadas no JO que este texto original não incorpora (32025R0040R(01), 32025R0040R(02), 32025R0040R(03), 32025R0040R(04), 32025R0040R(05), 32025R0040R(06), 32025R0040R(07)). Muitas rectificações dizem respeito só a algumas versões linguísticas; não foi verificado se alguma altera o texto português. Confirmar no EUR-Lex antes de citar um passo decisivo.
 
 **Considerandos (preâmbulo):** ficheiro `32025R0040-regulamento-embalagens-ppwr.considerandos.md`.
 

@@ -1,7 +1,7 @@
 ---
 celex: 32022L2555
 parte: contexto
-obtido_em: '2026-11-16'
+obtido_em: '2026-11-23'
 ---
 
 # Diretiva 32022L2555 — Diretiva NIS 2 — contexto

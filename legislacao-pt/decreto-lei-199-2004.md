@@ -5,13 +5,15 @@ numero: 199/2004
 data_publicacao: '2004-08-18'
 sumario: Estabelece medidas de carácter extraordinário tendo em vista a regularização da situação jurídica do património imobiliário do Estado e dos institutos públicos
 vigencia_dre: VIGENTE
-texto: original (DRE)
+texto: consolidado (DRE)
+versao_consolidada_de: '2007-08-07'
 transpoe:
 - 32015L0849
 url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2004-480709
-eli: https://data.dre.pt/eli/dec-lei/199/2004/08/18/p/dre/pt/html
+url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34510075
+eli: https://data.dre.pt/eli/dec-lei/199/2004/p/cons/20070807/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-16'
+obtido_em: '2026-11-23'
 ---
 
 # Decreto-Lei n.º 199/2004
@@ -20,15 +22,13 @@ obtido_em: '2026-11-16'
 
 **Comunicado à Comissão Europeia como transpondo:** 32015L0849 (Branqueamento de capitais (diretiva)).
 
-**Texto:** versão original publicada no DR (o DRE não tem versão consolidada deste diploma): **alterações posteriores não estão incorporadas** — ver "Modificações" na página do DRE.
+**Texto:** versão consolidada do DRE, última alteração considerada em 2007-08-07. As linhas `> Alterado pelo/a …` indicam a origem de cada redacção.
 
-**DRE:** https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2004-480709
+> Aviso do DRE: a edição eletrónica do Diário da República faz fé plena; o texto consolidado é produzido pela INCM "ainda que sem valor legal". Para efeitos legais, confirmar no ato original e nos diplomas que o alteraram.
+
+**DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34510075
 
 ## Texto
-
-Decreto-Lei n.º 199/2004
-
-de 18 de Agosto
 
 O recenseamento de imóveis da Administração Pública, determinado pela Resolução do Conselho de Ministros n.º 40/2004, de 29 de Março, permitiu confirmar a existência de inúmeros bens imóveis do Estado e de institutos públicos sem situação registral actualizada ou em situação de omissão na respectiva matriz predial.
 
@@ -50,63 +50,41 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-### Artigo 1.º — Titulação de bens imóveis
+### Artigo 1.º — Titulação de bens imóveis (revogado)
 
-1 - Tendo em vista a regularização da situação jurídica do património imobiliário do Estado e dos institutos públicos, pode a Direcção-Geral do Património proceder à elaboração de listas, a homologar por despacho do Ministro das Finanças, com a identificação de vários bens imóveis pertencentes ao domínio privado do Estado ou ao património próprio dos institutos públicos.
+[Revogado.]
 
-2 - Das listas previstas no número anterior devem constar os elementos de identificação dos bens imóveis nos termos exigidos na alínea b) do n.º 1 do artigo 44.º do Código do Registo Predial.
+> Revogado pelo/a Artigo 128.º do/a Decreto-Lei n.º 280/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07, em vigor a partir de 2007-09-07.
 
-3 - Se o bem imóvel for um prédio urbano ou fracção autónoma deve constar na respectiva lista a indicação de a construção e a utilização dos edifícios terem sido isentas de licenciamento ou de autorização administrativa, por as respectivas obras terem sido promovidas pelo Estado ou por instituto público beneficiário de tal isenção, nos termos da legislação aplicável em vigor no momento da edificação.
+### Artigo 2.º — Regularização matricial (revogado)
 
-4 - Os elementos de identificação referidos nos n.os 2 e 3 são obtidos com base em informação recolhida pela Direcção-Geral do Património, designadamente na documentação em sua posse, ou obtida junto dos serviços da administração directa do Estado ou dos institutos públicos, relativamente aos bens imóveis pertencentes ao domínio privado do Estado que lhes estejam afectos ou por eles sejam administrados e ainda, no caso dos institutos públicos, relativamente aos pertencentes ao seu património próprio.
+[Revogado.]
 
-5 - As listas de bens imóveis referidas no n.º 1 são publicadas na 2.ª série do Diário da República e, pelo menos, num jornal diário e num jornal semanal de grande circulação a nível nacional.
+> Revogado pelo/a Artigo 128.º do/a Decreto-Lei n.º 280/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07, em vigor a partir de 2007-09-07.
 
-6 - Sem prejuízo do recurso aos meios comuns de defesa da propriedade, da homologação da lista pelo Ministro das Finanças pode ser apresentada reclamação pelos interessados no prazo de 30 dias a contar da última das publicações a que se refere o número anterior, tendo em vista a exclusão de determinado bem imóvel da lista definitiva a que se refere o número seguinte.
+### Artigo 3.º — Regularização de bens imóveis omissos no registo predial (revogado)
 
-7 - Após o decurso do prazo previsto no número anterior, são publicadas na 2.ª série do Diário da República listas definitivas, elaboradas e homologadas nos termos dos n.os 1 a 4, que constituem título bastante para efeitos de inscrição matricial e registral dos bens imóveis a favor do Estado ou de instituto público, nos termos dos artigos seguintes.
+[Revogado.]
 
-### Artigo 2.º — Regularização matricial
+> Revogado pelo/a Artigo 128.º do/a Decreto-Lei n.º 280/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07, em vigor a partir de 2007-09-07.
 
-1 - Os actos necessários à regularização matricial dos bens imóveis em situação de omissão na matriz predial, constantes das listas definitivas previstas no artigo 1.º, são praticados oficiosamente pelas entidades competentes, mediante simples comunicação, acompanhada de cópia da respectiva lista definitiva publicada no Diário da República, a efectuar pela Direcção-Geral do Património, relativamente aos bens imóveis pertencentes ao domínio privado do Estado, e pelos institutos públicos, relativamente aos bens imóveis pertencentes ao seu património próprio.
+### Artigo 4.º — Regularização de bens imóveis registados (revogado)
 
-2 - Quando a inscrição do bem imóvel na matriz não tiver sido efectuada até ao momento da sua alienação pelo Estado ou por instituto público, os actos necessários à regularização matricial são requeridos pelo adquirente do bem imóvel àquelas entidades, no prazo e termos legais.
+[Revogado.]
 
-3 - Para os efeitos da inscrição matricial prevista nos n.os 1 e 2, o valor patrimonial tributário do bem imóvel é o que resultar de avaliação a realizar nos termos legais.
+> Revogado pelo/a Artigo 128.º do/a Decreto-Lei n.º 280/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07, em vigor a partir de 2007-09-07.
 
-### Artigo 3.º — Regularização de bens imóveis omissos no registo predial
+### Artigo 5.º — Dispensa de apresentação de licença e de autorização administrativa relativas a prédios urbanos do Estado e de institutos públicos (revogado)
 
-1 - Os actos necessários à regularização de bens imóveis em situação de omissão no registo predial, constantes das listas definitivas previstas no artigo 1.º, são praticados oficiosamente pelas entidades competentes, mediante simples comunicação, acompanhada de cópia da respectiva lista definitiva publicada no Diário da República, a efectuar pela Direcção-Geral do Património, relativamente aos bens imóveis pertencentes ao domínio privado do Estado, e pelos institutos públicos, relativamente aos bens imóveis pertencentes ao seu património próprio.
+[Revogado.]
 
-2 - Quando o registo do bem imóvel não tiver sido efectuado, nos termos do número anterior, até ao momento da sua alienação pelo Estado ou por instituto público, os actos necessários à regularização registral são requeridos pelo adquirente do bem imóvel àquelas entidades, com base na respectiva lista definitiva e no documento comprovativo da sua aquisição.
+> Revogado pelo/a Artigo 128.º do/a Decreto-Lei n.º 280/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07, em vigor a partir de 2007-09-07.
 
-3 - Nos casos previstos no número anterior, está dispensada a inscrição prévia a favor do Estado ou do instituto público alienante.
+### Artigo 6.º — Dispensa de apresentação de licença e de autorização administrativa relativas a prédios urbanos do património de empresas privatizadas ou reprivatizadas. (revogado)
 
-### Artigo 4.º — Regularização de bens imóveis registados
+[Revogado.]
 
-1 - No caso de bens imóveis adquiridos pelo Estado ou instituto público a terceiros, relativamente aos quais não tenha sido promovido o correspondente registo até ao momento da alienação, o adquirente do bem imóvel ao Estado ou a instituto público pode requerer o registo a seu favor com dispensa da inscrição prévia a favor daquelas entidades.
-
-2 - A inscrição prévia dispensada é substituída pela menção, no extracto da inscrição a favor do adquirente referido no número anterior, da transmissão intermédia a favor do Estado ou de instituto público, com indicação das causas e da identidade dos respectivos sujeitos.
-
-### Artigo 5.º — Dispensa de apresentação de licença e de autorização administrativa relativas a prédios urbanos do Estado e de institutos públicos
-
-1 - A titulação de actos que envolvam a transmissão da propriedade de prédios urbanos, ou de suas fracções autónomas, com edifícios cuja construção e utilização foram isentas de licenciamento ou de autorização administrativa, por as respectivas obras terem sido promovidas pelo Estado ou por instituto público beneficiário de tal isenção, nos termos da legislação aplicável em vigor no momento da edificação, efectua-se com dispensa da apresentação de licença ou de autorização administrativa, exigida, designadamente, pelo Decreto-Lei n.º 281/99, de 26 de Julho.
-
-2 - O disposto no número anterior é aplicável à transmissão e constituição de outros direitos reais e de outras situações jurídicas relativamente às quais a apresentação de licença ou de autorização administrativa seja legalmente exigida.
-
-3 - Para os efeitos previstos nos números anteriores, a isenção de licenciamento ou de autorização administrativa está sujeita a registo, por averbamento à descrição, o qual é efectuado nos termos do disposto no artigo 3.º ou do número seguinte.
-
-4 - No caso de bens imóveis do Estado e de institutos públicos cuja regularização registral se verifique em termos diversos dos previstos no artigo 3.º, a isenção de licenciamento ou de autorização administrativa é registada a requerimento ou por dependência de pedido de registo apresentado pelo adquirente do bem imóvel ao Estado ou a instituto público, com base em documento emitido pela Direcção-Geral do Património, relativamente aos pertencentes ao domínio privado do Estado e ao património próprio dos institutos públicos, que certifique tal facto.
-
-5 - O disposto nos números anteriores não prejudica a aplicação dos regimes previstos nos Decretos-Leis n.os 555/99, de 16 de Dezembro, e 281/99, de 26 de Julho, e em outras disposições legais que exijam a apresentação de licença ou de autorização administrativa relativamente às edificações e operações urbanísticas promovidas após a aquisição ao Estado ou a instituto público, as quais determinam o cancelamento do registo referido no n.º 3.
-
-### Artigo 6.º
-
-Dispensa de apresentação de licença e de autorização administrativa relativas a prédios urbanos do património de empresas privatizadas ou reprivatizadas.
-
-1 - A titulação de actos que envolvam a transmissão da propriedade de prédios urbanos, e suas fracções autónomas, que, pertencendo ao património de empresas privatizadas ou reprivatizadas, à data da privatização ou reprivatização não dispunham de licenciamento e de autorização administrativa nos termos da legislação aplicável efectua-se com dispensa da apresentação de licença ou de autorização administrativa, exigida, designadamente, pelo Decreto-Lei n.º 281/99, de 26 de Julho.
-
-2 - O disposto no número anterior é aplicável à transmissão e constituição de outros direitos reais e de outras situações jurídicas relativamente às quais a apresentação de licença ou de autorização administrativa seja legalmente exigida.
+> Revogado pelo/a Artigo 128.º do/a Decreto-Lei n.º 280/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07, em vigor a partir de 2007-09-07.
 
 ### Artigo 7.º — Alteração ao Regulamento Emolumentar dos Registos e Notariado, anexo ao Decreto-Lei n.º 322-A/2001, de 14 de Dezembro
 

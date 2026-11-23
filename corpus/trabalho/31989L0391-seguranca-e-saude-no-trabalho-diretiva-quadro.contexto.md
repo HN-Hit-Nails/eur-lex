@@ -1,7 +1,7 @@
 ---
 celex: 31989L0391
 parte: contexto
-obtido_em: '2026-11-16'
+obtido_em: '2026-11-23'
 ---
 
 # Diretiva 31989L0391 — Segurança e saúde no trabalho (diretiva-quadro) — contexto

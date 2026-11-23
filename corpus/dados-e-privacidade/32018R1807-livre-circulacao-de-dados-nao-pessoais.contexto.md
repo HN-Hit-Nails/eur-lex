@@ -1,7 +1,7 @@
 ---
 celex: 32018R1807
 parte: contexto
-obtido_em: '2026-11-16'
+obtido_em: '2026-11-23'
 ---
 
 # Regulamento 32018R1807 — Livre circulação de dados não pessoais — contexto

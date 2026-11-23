@@ -36439,3 +36439,90 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 52026XC06005	8.3. Sanções		771	775	380	orientacoes/comissao/2026/52026XC06005.md
 52026XC06005	8.4. Entrada em aplicação		776	783	686	orientacoes/comissao/2026/52026XC06005.md
 52026XC06005	9. REVISÃO E ATUALIZAÇÃO DAS ORIENTAÇÕES		784	891	3167	orientacoes/comissao/2026/52026XC06005.md
+52026XC06013	Texto		15	210	1330	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	1. INTRODUÇÃO		211	212	5	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	1.1. Regulamento de Ciber-Resiliência		213	223	526	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	1.2. Finalidade das orientações		224	243	880	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	2. ÂMBITO		244	245	4	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	2.1. Colocação no mercado		246	268	1652	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	2.2. Software como produto com elementos digitais		269	285	1437	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	2.3. Código de computador		286	296	712	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	2.4. Combinação de hardware e software que forma um produto com elementos digitais		297	301	654	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	2.5. Conexão de dados		302	312	583	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	2.6. Sistemas complexos		313	326	1535	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	2.7. Produtos com elementos digitais concebidos antes do início da aplicação do Regulamento de Ciber		327	349	2238	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	3. SOFTWARE LIVRE E DE CÓDIGO-FONTE ABERTO		350	372	1510	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	3.1. Determinar se o software livre e de código-fonte aberto está sob a sua responsabilidade		373	383	837	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	3.2. Determinar se o software livre e de código-fonte aberto é colocado no mercado da UE		384	388	88	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	3.2.1. Cobrança de um preço		389	399	450	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	3.2.2. Monetização de outros serviços ou exigência do tratamento de dados pessoais		400	404	538	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	3.2.3. Serviços de apoio		405	421	1105	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	3.2.4. Donativos		422	432	992	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	3.2.5. Financiamento do software livre e de código-fonte aberto		433	443	607	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	3.2.6. Entidades sem fins lucrativos criadas para alcançar objetivos sem fins lucrativos		444	448	264	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	3.2.7. Integração por outros fabricantes		449	456	413	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	3.3. Administradores de software de código-fonte aberto		457	476	838	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	3.3.1. Apoio contínuo e garantia da viabilidade do SL/A		477	508	1796	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	3.4. Contribuintes e utilizações a jusante		509	522	545	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	3.5. Cenários ilustrativos		523	527	1853	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Figura 1:		528	529	4	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Fluxograma estilizado para a cobertura pelo Regulamento de Ciber-Resiliência de software livre e de 		530	533	36	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	4. MODIFICAÇÕES SUBSTANCIAIS E PEÇAS SOBRESSELENTES		534	544	505	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	4.1. Reparações físicas		545	555	816	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	4.2. Peças sobresselentes		556	578	2400	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	4.3. Atualizações de software como modificações substanciais (bloco 1)		579	601	3370	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	4.3. Atualizações de software como modificações substanciais (bloco 2)		602	613	838	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	4.4. Consequências de uma modificação substancial		614	624	599	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	4.4.1. Modificações substanciais efetuadas por outra pessoa que não o fabricante original		625	641	1163	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	4.4.2. Modificações substanciais efetuadas pelo fabricante original		642	652	574	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	5. PERÍODO DE APOIO		653	675	2312	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	5.1. Modificações substanciais e período de apoio		676	689	1544	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	6. PRODUTOS IMPORTANTES E CRÍTICOS COM ELEMENTOS DIGITAIS		690	700	668	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	6.1. Funcionalidade principal		701	708	611	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Figura 2:		709	710	4	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Ilustração da forma como a funcionalidade principal, e não as funcionalidades acessórias, determinam		711	720	848	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Figura 3:		721	722	4	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Ilustração da funcionalidade principal de um produto com elementos digitais que excede substancialme		723	728	185	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Figura 4:		729	730	4	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Ilustração da funcionalidade principal de um produto com elementos digitais que fica substancialment		731	740	398	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Figura 5:		741	742	4	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Ilustração da forma como a funcionalidade principal de um produto com elementos digitais específico 		743	752	623	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	6.2. Avaliação da conformidade para produtos importantes e críticos com elementos digitais		753	769	1148	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Figura 6:		770	771	4	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Ilustração da forma como a utilização de uma norma harmonizada citada que abranja apenas a funcional		772	778	628	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	6.3. Implicações para a presunção de conformidade		779	789	922	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Figura 7:		790	791	4	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	A norma harmonizada concede a presunção de conformidade em relação à funcionalidade principal, uma v		792	797	227	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Figura 8:		798	799	4	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	A norma harmonizada concede a presunção de conformidade em relação à funcionalidade principal e à fu		800	803	71	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	7. AVALIAÇÃO DOS RISCOS DE CIBERSEGURANÇA E INTEGRAÇÃO DE PRODUTOS COM ELEMENTOS DIGITAIS E COMPONEN		804	805	28	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	7.1. Sobre a avaliação e o tratamento dos riscos de cibersegurança		806	831	1609	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	7.2. Sobre a conceção, desenvolvimento e produção de produtos com elementos digitais de modo a garan		832	842	485	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	7.3. Avaliação dos riscos e diligência devida em relação às dependências externas e aos componentes 		843	865	1782	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	7.4. Reutilização de avaliações dos riscos e de documentação de conformidade para famílias de produt		866	879	722	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	8. TRATAMENTO REMOTO DE DADOS		880	899	1386	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	8.1. O que se considera ser uma solução de tratamento remoto de dados para um produto com elementos 		900	904	156	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	8.1.1. O conceito de «à distância»		905	918	602	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	8.1.2. A inexistência desse tratamento de dados impediria o produto com elementos digitais de desemp		919	938	1034	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	8.1.3. O software foi concebido e desenvolvido pelo fabricante ou sob a sua responsabilidade?		939	964	1797	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Figura 9:		965	966	4	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Fluxograma estilizado para determinar se um produto com elementos digitais contém soluções de tratam		967	970	36	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	8.2. Implicações práticas e técnicas das soluções de tratamento remoto de dados e recurso a soluções		971	990	1367	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	8.3. Casos de utilização para soluções de tratamento remoto de dados		991	994	113	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	8.3.1. Aplicação bancária móvel		995	1014	939	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Figura 10:		1015	1016	4	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	Representação estilizada de uma aplicação bancária que recorre a soluções de tratamento remoto de da		1017	1030	467	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	8.3.2. Termóstato inteligente		1031	1038	548	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	8.3.3. Leitor de livros digitais		1039	1044	350	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	8.3.4. Robô industrial		1045	1052	441	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	8.3.5. Rede celular		1053	1060	368	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	9. ELEMENTOS ADICIONAIS		1061	1062	8	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	9.1. Obrigações em matéria de comunicação de informações		1063	1103	2975	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	9.2. Tratamento de vulnerabilidades		1104	1105	10	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	9.2.1. Comunicação de informações a montante e partilha de correções de segurança		1106	1131	1402	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	9.2.2. Vulnerabilidades passíveis de serem exploradas conhecidas		1132	1157	1287	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	9.2.3. Ensaios e análises eficazes e regulares		1158	1168	394	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	9.3. Interação com outros atos legislativos		1169	1170	12	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	9.3.1. Regulamento (UE) 2019/2144 e Regulamento (UE) n.º 168/2013		1171	1190	913	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	9.3.2. Validade dos certificados de exame UE de tipo (artigo 69.º, n.º 1) (bloco 1)		1191	1253	3050	orientacoes/comissao/2026/52026XC06013.md
+52026XC06013	9.3.2. Validade dos certificados de exame UE de tipo (artigo 69.º, n.º 1) (bloco 2)		1254	1290	1804	orientacoes/comissao/2026/52026XC06013.md

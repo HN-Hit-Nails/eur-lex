@@ -1532,7 +1532,7 @@
   "tipo": "Decreto-Lei",
   "numero": "199/2004",
   "data": "2004-08-18",
-  "estado": "original (DRE)",
+  "estado": "consolidado (DRE)",
   "excluida": null,
   "diretivas": [
    "32015L0849"
@@ -1543,7 +1543,7 @@
   "relacionado_com": null,
   "titulo": "Decreto-Lei n.º 199/2004",
   "detalhe": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2004-480709",
-  "consolidada": null
+  "consolidada": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34510075"
  },
  {
   "chave": "decreto-lei-2-2005",

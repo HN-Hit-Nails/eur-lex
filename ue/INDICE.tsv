@@ -13895,7 +13895,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 22020D2251	em vigor	consolidado	2022-02-21		4	ue/acordos-internacionais/2020/22020D2251.md	02020D2251-20220221||em vigor
 22021A0121(01)	em vigor	original (JO)			2	ue/acordos-internacionais/2021/22021A0121(01).md	||em vigor
 22021A0408(01)	em vigor	original (JO)			8	ue/acordos-internacionais/2021/22021A0408(01).md	||em vigor
-22021A0430(01)	em vigor	consolidado	2025-01-04		3061	ue/acordos-internacionais/2021/22021A0430(01).md	02021A0430(01)-20250104||em vigor
+22021A0430(01)	em vigor	consolidado	2025-01-04	2027-01-01	3061	ue/acordos-internacionais/2021/22021A0430(01).md	02021A0430(01)-20250104|02021A0430(01)-20270101|em vigor
 22021A0430(02)	em vigor	original (JO)			21	ue/acordos-internacionais/2021/22021A0430(02).md	||em vigor
 22021A0430(03)	em vigor	original (JO)			43	ue/acordos-internacionais/2021/22021A0430(03).md	||em vigor
 22021A0430(04)	em vigor	original (JO)			55	ue/acordos-internacionais/2021/22021A0430(04).md	||em vigor
@@ -16524,7 +16524,48 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 22026D2014	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2014.md	||em vigor
 22026D2080	em vigor	original (JO)			10	ue/acordos-internacionais/2026/22026D2080.md	||em vigor
 22026D2170	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2170.md	||em vigor
+22026D2414	em vigor	original (JO)			8	ue/acordos-internacionais/2026/22026D2414.md	||em vigor
+22026D2415	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2415.md	||em vigor
+22026D2416	em vigor	original (JO)			3	ue/acordos-internacionais/2026/22026D2416.md	||em vigor
+22026D2417	em vigor	original (JO)			3	ue/acordos-internacionais/2026/22026D2417.md	||em vigor
+22026D2418	em vigor	original (JO)			6	ue/acordos-internacionais/2026/22026D2418.md	||em vigor
+22026D2419	em vigor	original (JO)			7	ue/acordos-internacionais/2026/22026D2419.md	||em vigor
+22026D2420	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2420.md	||em vigor
+22026D2421	em vigor	original (JO)			3	ue/acordos-internacionais/2026/22026D2421.md	||em vigor
+22026D2422	em vigor	original (JO)			3	ue/acordos-internacionais/2026/22026D2422.md	||em vigor
+22026D2423	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2423.md	||em vigor
+22026D2424	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2424.md	||em vigor
+22026D2427	em vigor	original (JO)			4	ue/acordos-internacionais/2026/22026D2427.md	||em vigor
+22026D2429	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2429.md	||em vigor
+22026D2430	em vigor	original (JO)			4	ue/acordos-internacionais/2026/22026D2430.md	||em vigor
+22026D2431	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2431.md	||em vigor
+22026D2432	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2432.md	||em vigor
+22026D2433	em vigor	original (JO)			3	ue/acordos-internacionais/2026/22026D2433.md	||em vigor
+22026D2434	em vigor	original (JO)			4	ue/acordos-internacionais/2026/22026D2434.md	||em vigor
+22026D2435	em vigor	original (JO)			5	ue/acordos-internacionais/2026/22026D2435.md	||em vigor
+22026D2436	em vigor	original (JO)			8	ue/acordos-internacionais/2026/22026D2436.md	||em vigor
+22026D2437	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2437.md	||em vigor
+22026D2438	em vigor	original (JO)			3	ue/acordos-internacionais/2026/22026D2438.md	||em vigor
+22026D2439	em vigor	original (JO)			6	ue/acordos-internacionais/2026/22026D2439.md	||em vigor
+22026D2440	em vigor	original (JO)			5	ue/acordos-internacionais/2026/22026D2440.md	||em vigor
+22026D2441	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2441.md	||em vigor
+22026D2442	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2442.md	||em vigor
+22026D2443	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2443.md	||em vigor
+22026D2444	em vigor	original (JO)			3	ue/acordos-internacionais/2026/22026D2444.md	||em vigor
+22026D2445	em vigor	original (JO)			3	ue/acordos-internacionais/2026/22026D2445.md	||em vigor
+22026D2447	em vigor	original (JO)			5	ue/acordos-internacionais/2026/22026D2447.md	||em vigor
+22026D2452	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2452.md	||em vigor
+22026D2454	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2454.md	||em vigor
+22026D2459	em vigor	original (JO)			3	ue/acordos-internacionais/2026/22026D2459.md	||em vigor
+22026D2460	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2460.md	||em vigor
+22026D2461	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2461.md	||em vigor
+22026D2462	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2462.md	||em vigor
+22026D2463	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2463.md	||em vigor
+22026D2464	em vigor	original (JO)			3	ue/acordos-internacionais/2026/22026D2464.md	||em vigor
+22026D2465	em vigor	original (JO)			2	ue/acordos-internacionais/2026/22026D2465.md	||em vigor
 22026D2477	em vigor	original (JO)			128	ue/acordos-internacionais/2026/22026D2477.md	||em vigor
+22026D2573	em vigor	original (JO)			290	ue/acordos-internacionais/2026/22026D2573.md	||em vigor
+22026D2604	em vigor	original (JO)			5	ue/acordos-internacionais/2026/22026D2604.md	||em vigor
 31952S0004	em vigor	original (JO) — em fra			1	ue/outros/1952/31952S0004.md	||em vigor
 31953D0030	em vigor	consolidado	1981-07-04		9	ue/decisoes/1953/31953D0030.md	01953D0030-19810704||em vigor
 31953D0038	em vigor	original (JO) — em fra			1	ue/decisoes/1953/31953D0038.md	||em vigor
@@ -19022,7 +19063,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 31987R2143	em vigor	original (JO)			2	ue/regulamentos/1987/31987R2143.md	||em vigor
 31987R2151	em vigor	original (JO)			4	ue/regulamentos/1987/31987R2151.md	||em vigor
 31987R2501	em vigor	original (JO)			70	ue/regulamentos/1987/31987R2501.md	||em vigor
-31987R2658	em vigor	consolidado	2026-01-01		2315	ue/regulamentos/1987/31987R2658.md	01987R2658-20260101||em vigor
+31987R2658	em vigor	consolidado	2026-01-01	2027-01-01	2315	ue/regulamentos/1987/31987R2658.md	01987R2658-20260101|01987R2658-20270101|em vigor
 31987R3019	em vigor	original (JO)			20	ue/regulamentos/1987/31987R3019.md	||em vigor
 31987R3158	em vigor	original (JO)			3	ue/regulamentos/1987/31987R3158.md	||em vigor
 31987R3170	em vigor	original (JO)			6	ue/regulamentos/1987/31987R3170.md	||em vigor
@@ -29901,7 +29942,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32006L0106	em vigor	original (JO)			5	ue/diretivas/2006/32006L0106.md	||em vigor
 32006L0107	em vigor	original (JO)			9	ue/diretivas/2006/32006L0107.md	||em vigor
 32006L0111	em vigor	consolidado	2025-08-10		15	ue/diretivas/2006/32006L0111.md	02006L0111-20250810||em vigor
-32006L0112	em vigor	consolidado	2025-04-14		489	ue/diretivas/2006/32006L0112.md	02006L0112-20250414||em vigor
+32006L0112	em vigor	consolidado	2025-04-14	2027-01-01	489	ue/diretivas/2006/32006L0112.md	02006L0112-20250414|02006L0112-20270101|em vigor
 32006L0114	em vigor	original (JO)			23	ue/diretivas/2006/32006L0114.md	||em vigor
 32006L0115	em vigor	original (JO)			24	ue/diretivas/2006/32006L0115.md	02006L0115-20061227||em vigor
 32006L0116	em vigor	consolidado	2011-10-31		28	ue/diretivas/2006/32006L0116.md	02006L0116-20111031||em vigor
@@ -32771,7 +32812,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32008R1330	em vigor	original (JO)			9	ue/regulamentos/2008/32008R1330.md	||em vigor
 32008R1331	em vigor	consolidado	2021-03-27		17	ue/regulamentos/2008/32008R1331.md	02008R1331-20210327||em vigor
 32008R1332	em vigor	consolidado	2012-12-03		39	ue/regulamentos/2008/32008R1332.md	02008R1332-20121203||em vigor
-32008R1333	em vigor	consolidado	2026-08-18		684	ue/regulamentos/2008/32008R1333.md	02008R1333-20260818||em vigor
+32008R1333	em vigor	consolidado	2026-11-08		689	ue/regulamentos/2008/32008R1333.md	02008R1333-20261108||em vigor
 32008R1334	em vigor	consolidado	2026-02-16		297	ue/regulamentos/2008/32008R1334.md	02008R1334-20260216||em vigor
 32008R1336	em vigor	original (JO)			5	ue/regulamentos/2008/32008R1336.md	||em vigor
 32008R1338	em vigor	consolidado	2021-01-01		29	ue/regulamentos/2008/32008R1338.md	02008R1338-20210101||em vigor
@@ -33307,7 +33348,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32009L0090	em vigor	original (JO)			11	ue/diretivas/2009/32009L0090.md	||em vigor
 32009L0097	em vigor	original (JO)			12	ue/diretivas/2009/32009L0097.md	||em vigor
 32009L0100	em vigor	consolidado	2016-10-06		9	ue/diretivas/2009/32009L0100.md	02009L0100-20161006||em vigor
-32009L0102	em vigor	consolidado	2013-07-01		14	ue/diretivas/2009/32009L0102.md	02009L0102-20130701||em vigor
+32009L0102	em vigor	consolidado	2013-07-01	2028-07-31	14	ue/diretivas/2009/32009L0102.md	02009L0102-20130701|02009L0102-20280731|em vigor
 32009L0103	em vigor	consolidado	2023-12-23		91	ue/diretivas/2009/32009L0103.md	02009L0103-20231223||em vigor
 32009L0104	em vigor	original (JO)			50	ue/diretivas/2009/32009L0104.md	||em vigor
 32009L0106	em vigor	original (JO)			7	ue/diretivas/2009/32009L0106.md	||em vigor
@@ -34205,7 +34246,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32010D0558	em vigor	original (JO)			3	ue/decisoes/2010/32010D0558.md	||em vigor
 32010D0566	em vigor	original (JO)			4	ue/decisoes/2010/32010D0566.md	||em vigor
 32010D0569	em vigor	original (JO)			21	ue/decisoes/2010/32010D0569.md	||em vigor
-32010D0573	em vigor	consolidado	2025-10-29		6	ue/decisoes/2010/32010D0573.md	02010D0573-20251029||em vigor
+32010D0573	em vigor	consolidado	2026-10-28		6	ue/decisoes/2010/32010D0573.md	02010D0573-20261028||em vigor
 32010D0577	em vigor	original (JO)			27	ue/decisoes/2010/32010D0577.md	||em vigor
 32010D0579	em vigor	original (JO)			4	ue/decisoes/2010/32010D0579.md	||em vigor
 32010D0580	em vigor	original (JO)			5	ue/decisoes/2010/32010D0580.md	||em vigor
@@ -35647,7 +35688,6 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32011L0083	em vigor	consolidado	2026-09-27		110	ue/diretivas/2011/32011L0083.md	02011L0083-20260927||em vigor
 32011L0085	em vigor	consolidado	2024-04-30		21	ue/diretivas/2011/32011L0085.md	02011L0085-20240430||em vigor
 32011L0089	em vigor	original (JO)			136	ue/diretivas/2011/32011L0089.md	02011L0089-20111208||em vigor
-32011L0090	em vigor	original (JO)			8	ue/diretivas/2011/32011L0090.md	||em vigor
 32011L0091	em vigor	original (JO)			10	ue/diretivas/2011/32011L0091.md	||em vigor
 32011L0092	em vigor	consolidado	2014-05-15		79	ue/diretivas/2011/32011L0092.md	02011L0092-20140515||em vigor
 32011L0093	em vigor	consolidado	2011-12-17		69	ue/diretivas/2011/32011L0093.md	02011L0093-20111217||em vigor
@@ -36787,7 +36827,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32012D0712	em vigor	original (JO)			19	ue/decisoes/2012/32012D0712.md	||em vigor
 32012D0712(01)	em vigor	original (JO)			43	ue/decisoes/2012/32012D0712(01).md	||em vigor
 32012D0714	em vigor	original (JO)			5	ue/decisoes/2012/32012D0714.md	||em vigor
-32012D0715	em vigor	consolidado	2023-11-30		3	ue/decisoes/2012/32012D0715.md	02012D0715-20231130||em vigor
+32012D0715	em vigor	consolidado	2026-11-15		3	ue/decisoes/2012/32012D0715.md	02012D0715-20261115||em vigor
 32012D0718	em vigor	original (JO)			9	ue/decisoes/2012/32012D0718.md	||em vigor
 32012D0719	em vigor	original (JO)			31	ue/decisoes/2012/32012D0719.md	||em vigor
 32012D0724	em vigor	original (JO)			3	ue/decisoes/2012/32012D0724.md	||em vigor
@@ -38033,7 +38073,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32013D0696	em vigor	original (JO)			5	ue/decisoes/2013/32013D0696.md	||em vigor
 32013D0697	em vigor	original (JO)			2	ue/decisoes/2013/32013D0697.md	||em vigor
 32013D0698	em vigor	original (JO)			42	ue/decisoes/2013/32013D0698.md	||em vigor
-32013D0700	em vigor	original (JO)			69	ue/decisoes/2013/32013D0700.md	02013D0700-20131130||em vigor
+32013D0700	em vigor	consolidado	2026-10-01		69	ue/decisoes/2013/32013D0700.md	02013D0700-20261001||em vigor
 32013D0701	em vigor	original (JO)			47	ue/decisoes/2013/32013D0701.md	||em vigor
 32013D0702	em vigor	original (JO)			3	ue/decisoes/2013/32013D0702.md	||em vigor
 32013D0703	em vigor	original (JO)			31	ue/decisoes/2013/32013D0703.md	||em vigor
@@ -38168,7 +38208,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32013H1224(03)	em vigor	original (JO)			16	ue/recomendacoes/2013/32013H1224(03).md	||em vigor
 32013L0001	em vigor	original (JO)			11	ue/diretivas/2013/32013L0001.md	||em vigor
 32013L0010	em vigor	consolidado	2013-04-09		10	ue/diretivas/2013/32013L0010.md	02013L0010-20130409||em vigor
-32013L0011	em vigor	original (JO)			87	ue/diretivas/2013/32013L0011.md	02013L0011-20130618||em vigor
+32013L0011	em vigor	original (JO)		2028-09-20	87	ue/diretivas/2013/32013L0011.md	02013L0011-20130618|02013L0011-20280920|em vigor
 32013L0013	em vigor	original (JO)			6	ue/diretivas/2013/32013L0013.md	||em vigor
 32013L0014	em vigor	consolidado	2019-01-13		7	ue/diretivas/2013/32013L0014.md	02013L0014-20190113||em vigor
 32013L0015	em vigor	original (JO)			26	ue/diretivas/2013/32013L0015.md	||em vigor
@@ -41297,7 +41337,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32015D1793	em vigor	original (JO)			3	ue/decisoes/2015/32015D1793.md	||em vigor
 32015D1795	em vigor	original (JO)			2	ue/decisoes/2015/32015D1795.md	||em vigor
 32015D1796	em vigor	original (JO)			5	ue/decisoes/2015/32015D1796.md	||em vigor
-32015D1814	em vigor	consolidado	2024-01-01		16	ue/decisoes/2015/32015D1814.md	02015D1814-20240101||em vigor
+32015D1814	em vigor	consolidado	2026-11-17		17	ue/decisoes/2015/32015D1814.md	02015D1814-20261117||em vigor
 32015D1817	em vigor	original (JO)			5	ue/decisoes/2015/32015D1817.md	||em vigor
 32015D1824	em vigor	original (JO)			193	ue/decisoes/2015/32015D1824.md	||em vigor
 32015D1825	em vigor	original (JO)			98	ue/decisoes/2015/32015D1825.md	||em vigor
@@ -42871,7 +42911,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32016D1671	em vigor	original (JO)			53	ue/decisoes/2016/32016D1671.md	||em vigor
 32016D1674	em vigor	original (JO)			42	ue/decisoes/2016/32016D1674.md	||em vigor
 32016D1685	em vigor	consolidado	2023-10-17		12	ue/decisoes/2016/32016D1685.md	02016D1685-20231017||em vigor
-32016D1693	em vigor	consolidado	2025-11-24		35	ue/decisoes/2016/32016D1693.md	02016D1693-20251124||em vigor
+32016D1693	em vigor	consolidado	2026-10-28		35	ue/decisoes/2016/32016D1693.md	02016D1693-20261028||em vigor
 32016D1694	em vigor	original (JO)			2	ue/decisoes/2016/32016D1694.md	||em vigor
 32016D1698	em vigor	original (JO)			245	ue/decisoes/2016/32016D1698.md	||em vigor
 32016D1699	em vigor	original (JO)			202	ue/decisoes/2016/32016D1699.md	||em vigor
@@ -45545,7 +45585,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32017R1125	em vigor	original (JO)			7	ue/regulamentos/2017/32017R1125.md	||em vigor
 32017R1126	em vigor	original (JO)			8	ue/regulamentos/2017/32017R1126.md	||em vigor
 32017R1128	em vigor	consolidado	2017-06-30		16	ue/regulamentos/2017/32017R1128.md	02017R1128-20170630||em vigor
-32017R1129	em vigor	consolidado	2026-06-05		289	ue/regulamentos/2017/32017R1129.md	02017R1129-20260605||em vigor
+32017R1129	em vigor	consolidado	2026-06-05	2027-01-30	289	ue/regulamentos/2017/32017R1129.md	02017R1129-20260605|02017R1129-20270130|em vigor
 32017R1130	em vigor	original (JO)			12	ue/regulamentos/2017/32017R1130.md	||em vigor
 32017R1131	em vigor	consolidado	2024-12-24		102	ue/regulamentos/2017/32017R1131.md	02017R1131-20241224||em vigor
 32017R1135	em vigor	original (JO)			53	ue/regulamentos/2017/32017R1135.md	||em vigor
@@ -46314,7 +46354,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32018D1537	em vigor	original (JO)			127	ue/decisoes/2018/32018D1537.md	||em vigor
 32018D1538	em vigor	consolidado	2025-04-01		17	ue/decisoes/2018/32018D1538.md	02018D1538-20250401||em vigor
 32018D1540	em vigor	original (JO)			2	ue/decisoes/2018/32018D1540.md	||em vigor
-32018D1544	em vigor	consolidado	2026-07-03		58	ue/decisoes/2018/32018D1544.md	02018D1544-20260703||em vigor
+32018D1544	em vigor	consolidado	2026-10-14		58	ue/decisoes/2018/32018D1544.md	02018D1544-20261014||em vigor
 32018D1545	em vigor	original (JO)			9	ue/decisoes/2018/32018D1545.md	||em vigor
 32018D1547	em vigor	original (JO)			16	ue/decisoes/2018/32018D1547.md	||em vigor
 32018D1548	em vigor	original (JO)			15	ue/decisoes/2018/32018D1548.md	||em vigor
@@ -49080,7 +49120,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32019R1102	em vigor	original (JO)			9	ue/regulamentos/2019/32019R1102.md	||em vigor
 32019R1103	em vigor	original (JO)			5	ue/regulamentos/2019/32019R1103.md	||em vigor
 32019R1111	em vigor	original (JO)			303	ue/regulamentos/2019/32019R1111.md	02019R1111-20190702||em vigor
-32019R1122	em vigor	consolidado	2026-04-27		300	ue/regulamentos/2019/32019R1122.md	02019R1122-20260427||em vigor
+32019R1122	em vigor	consolidado	2026-04-27	2027-01-01	300	ue/regulamentos/2019/32019R1122.md	02019R1122-20260427|02019R1122-20270101|em vigor
 32019R1123	em vigor	original (JO)			12	ue/regulamentos/2019/32019R1123.md	||em vigor
 32019R1124	em vigor	original (JO)			37	ue/regulamentos/2019/32019R1124.md	||em vigor
 32019R1125	em vigor	original (JO)			7	ue/regulamentos/2019/32019R1125.md	||em vigor
@@ -50784,7 +50824,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32020R1204	em vigor	original (JO)			3	ue/regulamentos/2020/32020R1204.md	||em vigor
 32020R1206	em vigor	original (JO)			4	ue/regulamentos/2020/32020R1206.md	||em vigor
 32020R1207	em vigor	original (JO)			41	ue/regulamentos/2020/32020R1207.md	||em vigor
-32020R1208	em vigor	consolidado	2024-05-14		299	ue/regulamentos/2020/32020R1208.md	02020R1208-20240514||em vigor
+32020R1208	em vigor	consolidado	2024-05-14	2028-01-01	299	ue/regulamentos/2020/32020R1208.md	02020R1208-20240514|02020R1208-20280101|em vigor
 32020R1209	em vigor	original (JO)			12	ue/regulamentos/2020/32020R1209.md	||em vigor
 32020R1212	em vigor	original (JO)			5	ue/regulamentos/2020/32020R1212.md	||em vigor
 32020R1213	em vigor	consolidado	2026-02-12		57	ue/regulamentos/2020/32020R1213.md	02020R1213-20260212||em vigor
@@ -52254,7 +52294,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32021M9981	em vigor	original (JO) — PDF — em eng			80	ue/concentracoes/2021/32021M9981.md	||em vigor
 32021O0565	em vigor	original (JO)			11	ue/orientacoes-bce/2021/32021O0565.md	||em vigor
 32021O0827	em vigor	original (JO)			17	ue/orientacoes-bce/2021/32021O0827.md	||em vigor
-32021O0830	em vigor	consolidado	2026-10-01		165	ue/orientacoes-bce/2021/32021O0830.md	02021O0830-20261001||em vigor
+32021O0830	em vigor	consolidado	2026-10-01	2027-01-01	166	ue/orientacoes-bce/2021/32021O0830.md	02021O0830-20261001|02021O0830-20270101|em vigor
 32021O0831	em vigor	consolidado	2025-12-01		72	ue/orientacoes-bce/2021/32021O0831.md	02021O0831-20251201||em vigor
 32021O0832	em vigor	original (JO)			30	ue/orientacoes-bce/2021/32021O0832.md	||em vigor
 32021O0833	em vigor	consolidado	2025-11-21		346	ue/orientacoes-bce/2021/32021O0833.md	02021O0833-20251121||em vigor
@@ -53685,7 +53725,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32022D1951	em vigor	original (JO)			1	ue/decisoes/2022/32022D1951.md	||em vigor
 32022D1952	em vigor	original (JO)			11	ue/decisoes/2022/32022D1952.md	||em vigor
 32022D1953	em vigor	consolidado	2023-06-29		2	ue/decisoes/2022/32022D1953.md	02022D1953-20230629||em vigor
-32022D1954	em vigor	consolidado	2026-03-13		14	ue/decisoes/2022/32022D1954.md	02022D1954-20260313||em vigor
+32022D1954	em vigor	consolidado	2026-03-13	2027-08-13	14	ue/decisoes/2022/32022D1954.md	02022D1954-20260313|02022D1954-20270813|em vigor
 32022D1956	em vigor	original (JO)			19	ue/decisoes/2022/32022D1956.md	||em vigor
 32022D1958	em vigor	original (JO)			5	ue/decisoes/2022/32022D1958.md	02022D1958-20221018||em vigor
 32022D1962	em vigor	original (JO)			8	ue/decisoes/2022/32022D1962.md	||em vigor
@@ -53758,7 +53798,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32022D2242	em vigor	original (JO)			9	ue/decisoes/2022/32022D2242.md	||em vigor
 32022D2243	em vigor	original (JO)			1	ue/decisoes/2022/32022D2243.md	||em vigor
 32022D2244	em vigor	original (JO)			11	ue/decisoes/2022/32022D2244.md	||em vigor
-32022D2245	em vigor	consolidado	2023-11-27		8	ue/decisoes/2022/32022D2245.md	02022D2245-20231127||em vigor
+32022D2245	em vigor	consolidado	2026-10-26		8	ue/decisoes/2022/32022D2245.md	02022D2245-20261026||em vigor
 32022D2248	em vigor	original (JO)			1	ue/decisoes/2022/32022D2248.md	||em vigor
 32022D2249	em vigor	original (JO)			4	ue/decisoes/2022/32022D2249.md	||em vigor
 32022D2255	em vigor	original (JO)			33	ue/decisoes/2022/32022D2255.md	||em vigor
@@ -55368,7 +55408,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32023D0226	em vigor	original (JO)			6	ue/decisoes/2023/32023D0226.md	||em vigor
 32023D0229	em vigor	original (JO)			6	ue/decisoes/2023/32023D0229.md	||em vigor
 32023D0230	em vigor	original (JO)			7	ue/decisoes/2023/32023D0230.md	||em vigor
-32023D0231	em vigor	consolidado	2023-11-27		8	ue/decisoes/2023/32023D0231.md	02023D0231-20231127||em vigor
+32023D0231	em vigor	consolidado	2026-10-26		8	ue/decisoes/2023/32023D0231.md	02023D0231-20261026||em vigor
 32023D0232	em vigor	original (JO)			225	ue/decisoes/2023/32023D0232.md	||em vigor
 32023D0252	em vigor	original (JO)			20	ue/decisoes/2023/32023D0252.md	||em vigor
 32023D0261	em vigor	original (JO)			2	ue/decisoes/2023/32023D0261.md	||em vigor
@@ -55543,7 +55583,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32023D0925	em vigor	original (JO)			23	ue/decisoes/2023/32023D0925.md	||em vigor
 32023D0926	em vigor	original (JO)			7	ue/decisoes/2023/32023D0926.md	||em vigor
 32023D0926(01)	em vigor	original (JO)			2	ue/decisoes/2023/32023D0926(01).md	||em vigor
-32023D0927	em vigor	original (JO)			18	ue/decisoes/2023/32023D0927.md	||em vigor
+32023D0927	em vigor	consolidado	2026-10-26		10	ue/decisoes/2023/32023D0927.md	02023D0927-20261026||em vigor
 32023D0927(01)	em vigor	original (JO)			23	ue/decisoes/2023/32023D0927(01).md	||em vigor
 32023D0929(01)	em vigor	original (JO)			233	ue/decisoes/2023/32023D0929(01).md	||em vigor
 32023D0933	em vigor	original (JO)			3	ue/decisoes/2023/32023D0933.md	||em vigor
@@ -55824,7 +55864,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32023D2428	em vigor	original (JO)			5	ue/decisoes/2023/32023D2428.md	||em vigor
 32023D2440	em vigor	consolidado	2024-07-18		2	ue/decisoes/2023/32023D2440.md	02023D2440-20240718||em vigor
 32023D2446	em vigor	original (JO)			2	ue/decisoes/2023/32023D2446.md	||em vigor
-32023D2447	em vigor	consolidado	2026-09-28		8	ue/decisoes/2023/32023D2447.md	02023D2447-20260928||em vigor
+32023D2447	em vigor	consolidado	2026-10-26		9	ue/decisoes/2023/32023D2447.md	02023D2447-20261026||em vigor
 32023D2454	em vigor	original (JO)			2	ue/decisoes/2023/32023D2454.md	||em vigor
 32023D2461	em vigor	original (JO)			9	ue/decisoes/2023/32023D2461.md	||em vigor
 32023D2463	em vigor	original (JO)			277	ue/decisoes/2023/32023D2463.md	||em vigor
@@ -55859,7 +55899,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32023D2578	em vigor	original (JO)			19	ue/decisoes/2023/32023D2578.md	||em vigor
 32023D2581	em vigor	original (JO)			3	ue/decisoes/2023/32023D2581.md	||em vigor
 32023D2582	em vigor	original (JO)			26	ue/decisoes/2023/32023D2582.md	||em vigor
-32023D2584	em vigor	consolidado	2026-09-06		45	ue/decisoes/2023/32023D2584.md	02023D2584-20260906||em vigor
+32023D2584	em vigor	consolidado	2026-09-06	2027-10-13	45	ue/decisoes/2023/32023D2584.md	02023D2584-20260906|02023D2584-20271013|em vigor
 32023D2586	em vigor	original (JO)			9	ue/decisoes/2023/32023D2586.md	||em vigor
 32023D2593	em vigor	original (JO)			7	ue/decisoes/2023/32023D2593.md	||em vigor
 32023D2600	em vigor	original (JO)			16	ue/decisoes/2023/32023D2600.md	||em vigor
@@ -55895,7 +55935,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32023D2718	em vigor	original (JO)			5	ue/decisoes/2023/32023D2718.md	||em vigor
 32023D2719	em vigor	original (JO)			5	ue/decisoes/2023/32023D2719.md	||em vigor
 32023D2721	em vigor	original (JO)			22	ue/decisoes/2023/32023D2721.md	||em vigor
-32023D2723	em vigor	consolidado	2026-04-30		141	ue/decisoes/2023/32023D2723.md	02023D2723-20260430||em vigor
+32023D2723	em vigor	consolidado	2026-04-30	2027-01-23	142	ue/decisoes/2023/32023D2723.md	02023D2723-20260430|02023D2723-20270123|em vigor
 32023D2726	em vigor	original (JO)			50	ue/decisoes/2023/32023D2726.md	||em vigor
 32023D2740	em vigor	original (JO)			3	ue/decisoes/2023/32023D2740.md	||em vigor
 32023D2748	em vigor	original (JO)			4	ue/decisoes/2023/32023D2748.md	||em vigor
@@ -57073,7 +57113,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32023R1758	em vigor	consolidado	2025-03-05		140	ue/regulamentos/2023/32023R1758.md	02023R1758-20250305||em vigor
 32023R1761	em vigor	original (JO)			3	ue/regulamentos/2023/32023R1761.md	||em vigor
 32023R1762	em vigor	original (JO)			3	ue/regulamentos/2023/32023R1762.md	||em vigor
-32023R1763	em vigor	consolidado	2024-08-12		31	ue/regulamentos/2023/32023R1763.md	02023R1763-20240812||em vigor
+32023R1763	em vigor	consolidado	2026-10-25		31	ue/regulamentos/2023/32023R1763.md	02023R1763-20261025||em vigor
 32023R1764	em vigor	original (JO)			51	ue/regulamentos/2023/32023R1764.md	||em vigor
 32023R1765	em vigor	original (JO)			245	ue/regulamentos/2023/32023R1765.md	||em vigor
 32023R1768	em vigor	consolidado	2024-06-13		51	ue/regulamentos/2023/32023R1768.md	02023R1768-20240613||em vigor
@@ -57337,7 +57377,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32023R2713	em vigor	consolidado	2026-05-01		5	ue/regulamentos/2023/32023R2713.md	02023R2713-20260501||em vigor
 32023R2714	em vigor	original (JO)			2	ue/regulamentos/2023/32023R2714.md	||em vigor
 32023R2715	em vigor	original (JO)			4	ue/regulamentos/2023/32023R2715.md	||em vigor
-32023R2720	em vigor	consolidado	2023-12-06	2026-11-17	19	ue/regulamentos/2023/32023R2720.md	02023R2720-20231206|02023R2720-20261117|em vigor
+32023R2720	em vigor	consolidado	2026-11-17		20	ue/regulamentos/2023/32023R2720.md	02023R2720-20261117||em vigor
 32023R2722	em vigor	original (JO)			22	ue/regulamentos/2023/32023R2722.md	||em vigor
 32023R2724	em vigor	original (JO)			11	ue/regulamentos/2023/32023R2724.md	||em vigor
 32023R2727	em vigor	original (JO)			34	ue/regulamentos/2023/32023R2727.md	||em vigor
@@ -57949,7 +57989,6 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32024D2386	em vigor	original (JO)			7	ue/decisoes/2024/32024D2386.md	||em vigor
 32024D2387	em vigor	consolidado	2025-10-10		1	ue/decisoes/2024/32024D2387.md	02024D2387-20251010||em vigor
 32024D2396	em vigor	original (JO)			3	ue/decisoes/2024/32024D2396.md	||em vigor
-32024D2397	em vigor	original (JO)			6	ue/decisoes/2024/32024D2397.md	||em vigor
 32024D2402	em vigor	original (JO)			10	ue/decisoes/2024/32024D2402.md	||em vigor
 32024D2408	em vigor	original (JO)			7	ue/decisoes/2024/32024D2408.md	||em vigor
 32024D2411	em vigor	original (JO)			5	ue/decisoes/2024/32024D2411.md	||em vigor
@@ -59463,7 +59502,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32024R2167	em vigor	original (JO)			180	ue/regulamentos/2024/32024R2167.md	||em vigor
 32024R2171	em vigor	original (JO)			24	ue/regulamentos/2024/32024R2171.md	||em vigor
 32024R2174	em vigor	consolidado	2025-01-01		12	ue/regulamentos/2024/32024R2174.md	02024R2174-20250101||em vigor
-32024R2175	em vigor	original (JO)			39	ue/regulamentos/2024/32024R2175.md	||em vigor
+32024R2175	em vigor	consolidado	2026-10-25		35	ue/regulamentos/2024/32024R2175.md	02024R2175-20261025||em vigor
 32024R2177	em vigor	consolidado	2026-02-11		5	ue/regulamentos/2024/32024R2177.md	02024R2177-20260211||em vigor
 32024R2179	em vigor	original (JO)			5	ue/regulamentos/2024/32024R2179.md	||em vigor
 32024R2180	em vigor	original (JO)			10	ue/regulamentos/2024/32024R2180.md	||em vigor
@@ -60030,7 +60069,6 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32025D0526	em vigor	original (JO)			4	ue/decisoes/2025/32025D0526.md	||em vigor
 32025D0528	em vigor	original (JO)			201	ue/decisoes/2025/32025D0528.md	||em vigor
 32025D0529	em vigor	original (JO)			27	ue/decisoes/2025/32025D0529.md	||em vigor
-32025D0533	em vigor	original (JO)			6	ue/decisoes/2025/32025D0533.md	||em vigor
 32025D0536	em vigor	original (JO)			1214	ue/decisoes/2025/32025D0536.md	||em vigor
 32025D0537	em vigor	original (JO)			1038	ue/decisoes/2025/32025D0537.md	||em vigor
 32025D0538	em vigor	original (JO)			7	ue/decisoes/2025/32025D0538.md	||em vigor
@@ -60052,7 +60090,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32025D0607	em vigor	original (JO)			3	ue/decisoes/2025/32025D0607.md	||em vigor
 32025D06072	em vigor	original (JO)			2	ue/decisoes/2025/32025D06072.md	||em vigor
 32025D06073	em vigor	original (JO)			2	ue/decisoes/2025/32025D06073.md	||em vigor
-32025D0609	em vigor	original (JO)			10	ue/decisoes/2025/32025D0609.md	||em vigor
+32025D0609	em vigor	consolidado	2026-10-26		7	ue/decisoes/2025/32025D0609.md	02025D0609-20261026||em vigor
 32025D06247	em vigor	original (JO)			142	ue/decisoes/2025/32025D06247.md	||em vigor
 32025D0628	em vigor	original (JO)			27	ue/decisoes/2025/32025D0628.md	||em vigor
 32025D0632	em vigor	original (JO)			2	ue/decisoes/2025/32025D0632.md	||em vigor
@@ -62513,7 +62551,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026D0443	em vigor	original (JO)			3	ue/decisoes/2026/32026D0443.md	||em vigor
 32026D0444	em vigor	original (JO)			4	ue/decisoes/2026/32026D0444.md	||em vigor
 32026D0448	em vigor	original (JO)			50	ue/decisoes/2026/32026D0448.md	||em vigor
-32026D04517	em vigor (por confirmar)	original (JO)			12	ue/decisoes/2026/32026D04517.md	||em vigor (por confirmar)
+32026D04517	em vigor	original (JO)			12	ue/decisoes/2026/32026D04517.md	||em vigor
 32026D0452	em vigor	original (JO)			11	ue/decisoes/2026/32026D0452.md	||em vigor
 32026D0453	em vigor	original (JO)			129	ue/decisoes/2026/32026D0453.md	||em vigor
 32026D0454	em vigor	original (JO)			5	ue/decisoes/2026/32026D0454.md	||em vigor
@@ -63179,11 +63217,11 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026D2322	em vigor	original (JO)			4	ue/decisoes/2026/32026D2322.md	||em vigor
 32026D2324	em vigor	original (JO)			175	ue/decisoes/2026/32026D2324.md	||em vigor
 32026D2326	futuro	original (JO)			33	ue/decisoes/2026/32026D2326.md	||futuro
-32026D2331	em vigor	original (JO)			2	ue/decisoes/2026/32026D2331.md	||em vigor
+32026D2331	em vigor	consolidado	2026-10-16		1	ue/decisoes/2026/32026D2331.md	02026D2331-20261016||em vigor
 32026D2332	em vigor	original (JO)			17	ue/decisoes/2026/32026D2332.md	||em vigor
 32026D2334	em vigor	original (JO)			10	ue/decisoes/2026/32026D2334.md	||em vigor
 32026D2344	em vigor	original (JO)			14	ue/decisoes/2026/32026D2344.md	||em vigor
-32026D2347	em vigor (por confirmar)	original (JO)			4	ue/decisoes/2026/32026D2347.md	||em vigor (por confirmar)
+32026D2347	em vigor	original (JO)			4	ue/decisoes/2026/32026D2347.md	||em vigor
 32026D2349	em vigor	original (JO)			24	ue/decisoes/2026/32026D2349.md	||em vigor
 32026D2351	em vigor	original (JO)			4	ue/decisoes/2026/32026D2351.md	||em vigor
 32026D2352	em vigor	original (JO)			3	ue/decisoes/2026/32026D2352.md	||em vigor
@@ -63210,10 +63248,10 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026D2392	em vigor	original (JO)			5	ue/decisoes/2026/32026D2392.md	||em vigor
 32026D2395	em vigor	original (JO)			14	ue/decisoes/2026/32026D2395.md	||em vigor
 32026D2397	em vigor	original (JO)			2	ue/decisoes/2026/32026D2397.md	||em vigor
-32026D2402	futuro	original (JO)			13	ue/decisoes/2026/32026D2402.md	||futuro
-32026D2404	futuro	original (JO)			112	ue/decisoes/2026/32026D2404.md	||futuro
+32026D2402	em vigor	original (JO)			13	ue/decisoes/2026/32026D2402.md	||em vigor
+32026D2404	em vigor	original (JO)			112	ue/decisoes/2026/32026D2404.md	||em vigor
 32026D2405	em vigor	original (JO)			7	ue/decisoes/2026/32026D2405.md	||em vigor
-32026D2407	futuro	original (JO)			17	ue/decisoes/2026/32026D2407.md	||futuro
+32026D2407	em vigor	original (JO)			17	ue/decisoes/2026/32026D2407.md	||em vigor
 32026D2410	em vigor	original (JO)			5	ue/decisoes/2026/32026D2410.md	||em vigor
 32026D2413	em vigor	original (JO)			9	ue/decisoes/2026/32026D2413.md	||em vigor
 32026D2448	em vigor	original (JO)			5	ue/decisoes/2026/32026D2448.md	||em vigor
@@ -63240,27 +63278,55 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026D2493	em vigor	original (JO)			6	ue/decisoes/2026/32026D2493.md	||em vigor
 32026D2494	em vigor	original (JO)			5	ue/decisoes/2026/32026D2494.md	||em vigor
 32026D2495	em vigor	original (JO)			6	ue/decisoes/2026/32026D2495.md	||em vigor
-32026D2505	em vigor (por confirmar)	original (JO)			5	ue/decisoes/2026/32026D2505.md	||em vigor (por confirmar)
+32026D2505	em vigor	original (JO)			4	ue/decisoes/2026/32026D2505.md	||em vigor
 32026D2507	em vigor	original (JO)			3	ue/decisoes/2026/32026D2507.md	||em vigor
 32026D2508	em vigor	original (JO)			10	ue/decisoes/2026/32026D2508.md	||em vigor
-32026D2510	em vigor (por confirmar)	original (JO)			3	ue/decisoes/2026/32026D2510.md	||em vigor (por confirmar)
-32026D2521	em vigor (por confirmar)	original (JO)			8	ue/decisoes/2026/32026D2521.md	||em vigor (por confirmar)
+32026D2510	em vigor	original (JO)			3	ue/decisoes/2026/32026D2510.md	||em vigor
+32026D2521	em vigor	original (JO)			8	ue/decisoes/2026/32026D2521.md	||em vigor
 32026D2522	futuro	original (JO)			40	ue/decisoes/2026/32026D2522.md	||futuro
 32026D2528	em vigor	original (JO)			23	ue/decisoes/2026/32026D2528.md	||em vigor
 32026D2531	em vigor	original (JO)			3	ue/decisoes/2026/32026D2531.md	||em vigor
-32026D2533	em vigor (por confirmar)	original (JO)			278	ue/decisoes/2026/32026D2533.md	||em vigor (por confirmar)
-32026D2535	em vigor (por confirmar)	original (JO)			5	ue/decisoes/2026/32026D2535.md	||em vigor (por confirmar)
-32026D2536	em vigor (por confirmar)	original (JO)			4	ue/decisoes/2026/32026D2536.md	||em vigor (por confirmar)
-32026D2541	em vigor (por confirmar)	original (JO)			3	ue/decisoes/2026/32026D2541.md	||em vigor (por confirmar)
-32026D2543	em vigor (por confirmar)	original (JO)			7	ue/decisoes/2026/32026D2543.md	||em vigor (por confirmar)
-32026D2546	em vigor (por confirmar)	original (JO)			4	ue/decisoes/2026/32026D2546.md	||em vigor (por confirmar)
-32026D2549	em vigor (por confirmar)	original (JO)			6	ue/decisoes/2026/32026D2549.md	||em vigor (por confirmar)
-32026D2551	em vigor (por confirmar)	original (JO)			8	ue/decisoes/2026/32026D2551.md	||em vigor (por confirmar)
-32026D2556	em vigor (por confirmar)	original (JO)			57	ue/decisoes/2026/32026D2556.md	||em vigor (por confirmar)
-32026D2557	em vigor (por confirmar)	original (JO)			8	ue/decisoes/2026/32026D2557.md	||em vigor (por confirmar)
-32026D2570	em vigor (por confirmar)	original (JO)			4	ue/decisoes/2026/32026D2570.md	||em vigor (por confirmar)
-32026D2571	em vigor (por confirmar)	sem texto no Cellar (PT, EN, FR, DE; HTML, PDF, Word)			1	ue/decisoes/2026/32026D2571.md	||em vigor (por confirmar)
-32026D2575	em vigor (por confirmar)	sem texto no Cellar (PT, EN, FR, DE; HTML, PDF, Word)			1	ue/decisoes/2026/32026D2575.md	||em vigor (por confirmar)
+32026D2533	em vigor	original (JO)			278	ue/decisoes/2026/32026D2533.md	||em vigor
+32026D2535	em vigor	original (JO)			4	ue/decisoes/2026/32026D2535.md	||em vigor
+32026D2536	em vigor	original (JO)			4	ue/decisoes/2026/32026D2536.md	||em vigor
+32026D2539	em vigor	original (JO)			5	ue/decisoes/2026/32026D2539.md	||em vigor
+32026D2540	em vigor	original (JO)			10	ue/decisoes/2026/32026D2540.md	||em vigor
+32026D2541	em vigor	original (JO)			3	ue/decisoes/2026/32026D2541.md	||em vigor
+32026D2542	em vigor	original (JO)			18	ue/decisoes/2026/32026D2542.md	||em vigor
+32026D2543	em vigor	original (JO)			7	ue/decisoes/2026/32026D2543.md	||em vigor
+32026D2545	em vigor	original (JO)			198	ue/decisoes/2026/32026D2545.md	||em vigor
+32026D2546	em vigor	original (JO)			4	ue/decisoes/2026/32026D2546.md	||em vigor
+32026D2549	em vigor	original (JO)			6	ue/decisoes/2026/32026D2549.md	||em vigor
+32026D2551	em vigor	original (JO)			8	ue/decisoes/2026/32026D2551.md	||em vigor
+32026D2552	em vigor	original (JO)			4	ue/decisoes/2026/32026D2552.md	||em vigor
+32026D2553	em vigor	original (JO)			17	ue/decisoes/2026/32026D2553.md	||em vigor
+32026D2554	em vigor	original (JO)			3	ue/decisoes/2026/32026D2554.md	||em vigor
+32026D2555	em vigor	original (JO)			4	ue/decisoes/2026/32026D2555.md	||em vigor
+32026D2556	em vigor	original (JO)			57	ue/decisoes/2026/32026D2556.md	||em vigor
+32026D2557	em vigor	original (JO)			8	ue/decisoes/2026/32026D2557.md	||em vigor
+32026D2559	futuro	original (JO)			6	ue/decisoes/2026/32026D2559.md	||futuro
+32026D2561	futuro	original (JO)			6	ue/decisoes/2026/32026D2561.md	||futuro
+32026D2564	futuro	original (JO)			5	ue/decisoes/2026/32026D2564.md	||futuro
+32026D2566	futuro	original (JO)			5	ue/decisoes/2026/32026D2566.md	||futuro
+32026D2567	futuro	original (JO)			18	ue/decisoes/2026/32026D2567.md	||futuro
+32026D2570	em vigor	original (JO)			4	ue/decisoes/2026/32026D2570.md	||em vigor
+32026D2571	em vigor	original (JO)			7	ue/decisoes/2026/32026D2571.md	||em vigor
+32026D2572	futuro	original (JO)			12	ue/decisoes/2026/32026D2572.md	||futuro
+32026D2575	em vigor	original (JO)			161	ue/decisoes/2026/32026D2575.md	||em vigor
+32026D2579	futuro	original (JO)			4	ue/decisoes/2026/32026D2579.md	||futuro
+32026D2580	em vigor	original (JO)			26	ue/decisoes/2026/32026D2580.md	||em vigor
+32026D2582	em vigor	original (JO)			30	ue/decisoes/2026/32026D2582.md	||em vigor
+32026D2584	em vigor	original (JO)			63	ue/decisoes/2026/32026D2584.md	||em vigor
+32026D2596	em vigor (por confirmar)	original (JO)			162	ue/decisoes/2026/32026D2596.md	||em vigor (por confirmar)
+32026D2598	em vigor	original (JO)			2	ue/decisoes/2026/32026D2598.md	||em vigor
+32026D2599	em vigor	original (JO)			10	ue/decisoes/2026/32026D2599.md	||em vigor
+32026D2603	em vigor	original (JO)			3	ue/decisoes/2026/32026D2603.md	||em vigor
+32026D2605	em vigor (por confirmar)	original (JO)			2	ue/decisoes/2026/32026D2605.md	||em vigor (por confirmar)
+32026D2606	em vigor (por confirmar)	original (JO)			8	ue/decisoes/2026/32026D2606.md	||em vigor (por confirmar)
+32026D2608	em vigor (por confirmar)	original (JO)			19	ue/decisoes/2026/32026D2608.md	||em vigor (por confirmar)
+32026D2609	em vigor (por confirmar)	original (JO)			2	ue/decisoes/2026/32026D2609.md	||em vigor (por confirmar)
+32026D2618	em vigor (por confirmar)	original (JO)			18	ue/decisoes/2026/32026D2618.md	||em vigor (por confirmar)
+32026D2620	em vigor (por confirmar)	original (JO)			18	ue/decisoes/2026/32026D2620.md	||em vigor (por confirmar)
 32026H00707	em vigor (por confirmar)	original (JO)			1	ue/recomendacoes/2026/32026H00707.md	||em vigor (por confirmar)
 32026H01158	em vigor (por confirmar)	original (JO)			18	ue/recomendacoes/2026/32026H01158.md	||em vigor (por confirmar)
 32026H01687	em vigor (por confirmar)	original (JO)			43	ue/recomendacoes/2026/32026H01687.md	||em vigor (por confirmar)
@@ -63305,6 +63371,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026H05419	em vigor (por confirmar)	original (JO)			16	ue/recomendacoes/2026/32026H05419.md	||em vigor (por confirmar)
 32026H05421	em vigor (por confirmar)	original (JO)			50	ue/recomendacoes/2026/32026H05421.md	||em vigor (por confirmar)
 32026H05593	em vigor (por confirmar)	original (JO)			97	ue/recomendacoes/2026/32026H05593.md	||em vigor (por confirmar)
+32026H06151	em vigor (por confirmar)	original (JO)			23	ue/recomendacoes/2026/32026H06151.md	||em vigor (por confirmar)
 32026H0720	em vigor (por confirmar)	original (JO)			29	ue/recomendacoes/2026/32026H0720.md	||em vigor (por confirmar)
 32026H0839	em vigor (por confirmar)	original (JO)			132	ue/recomendacoes/2026/32026H0839.md	||em vigor (por confirmar)
 32026H0917	em vigor (por confirmar)	original (JO)			43	ue/recomendacoes/2026/32026H0917.md	||em vigor (por confirmar)
@@ -63344,8 +63411,8 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026L1472	em vigor	original (JO)			111	ue/diretivas/2026/32026L1472.md	||em vigor
 32026L2250	em vigor	original (JO)			8	ue/diretivas/2026/32026L2250.md	||em vigor
 32026L2325	em vigor	original (JO)			109	ue/diretivas/2026/32026L2325.md	||em vigor
-32026L2383	futuro	original (JO)			96	ue/diretivas/2026/32026L2383.md	||futuro
-32026L2450	futuro	original (JO)			44	ue/diretivas/2026/32026L2450.md	||futuro
+32026L2383	em vigor	original (JO)			96	ue/diretivas/2026/32026L2383.md	||em vigor
+32026L2450	em vigor	original (JO)			44	ue/diretivas/2026/32026L2450.md	||em vigor
 32026M11295	em vigor	original (JO) — PDF — em eng			67	ue/concentracoes/2026/32026M11295.md	||em vigor
 32026M11903	em vigor	original (JO) — PDF — em eng			38	ue/concentracoes/2026/32026M11903.md	||em vigor
 32026M11942	em vigor	original (JO) — PDF — em eng			106	ue/concentracoes/2026/32026M11942.md	||em vigor
@@ -63553,6 +63620,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026M12438	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12438.md	||em vigor
 32026M12440	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12440.md	||em vigor
 32026M12447	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12447.md	||em vigor
+32026M12449	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12449.md	||em vigor
 32026M12450	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12450.md	||em vigor
 32026M12451	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12451.md	||em vigor
 32026M12452	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12452.md	||em vigor
@@ -63604,6 +63672,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026M12515	em vigor	original (JO) — PDF — em eng			6	ue/concentracoes/2026/32026M12515.md	||em vigor
 32026M12516	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12516.md	||em vigor
 32026M12517	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12517.md	||em vigor
+32026M12520	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12520.md	||em vigor
 32026M12522	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12522.md	||em vigor
 32026M12524	em vigor	original (JO) — PDF — em eng			4	ue/concentracoes/2026/32026M12524.md	||em vigor
 32026M12527	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12527.md	||em vigor
@@ -63616,6 +63685,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026M12536	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12536.md	||em vigor
 32026M12537	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12537.md	||em vigor
 32026M12538	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12538.md	||em vigor
+32026M12540	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12540.md	||em vigor
 32026M12542	em vigor	original (JO) — PDF — em eng			4	ue/concentracoes/2026/32026M12542.md	||em vigor
 32026M12543	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12543.md	||em vigor
 32026M12545	em vigor	original (JO) — PDF — em eng			4	ue/concentracoes/2026/32026M12545.md	||em vigor
@@ -63624,6 +63694,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026M12550	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12550.md	||em vigor
 32026M12551	em vigor	original (JO) — PDF — em eng			4	ue/concentracoes/2026/32026M12551.md	||em vigor
 32026M12553	em vigor	original (JO) — PDF — em eng			4	ue/concentracoes/2026/32026M12553.md	||em vigor
+32026M12554	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12554.md	||em vigor
 32026M12562	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12562.md	||em vigor
 32026M12563	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12563.md	||em vigor
 32026M12565	em vigor	original (JO) — PDF — em eng			6	ue/concentracoes/2026/32026M12565.md	||em vigor
@@ -63633,11 +63704,14 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026M12574	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12574.md	||em vigor
 32026M12575	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12575.md	||em vigor
 32026M12578	em vigor	original (JO) — PDF — em eng			6	ue/concentracoes/2026/32026M12578.md	||em vigor
+32026M12579	em vigor	original (JO) — PDF — em eng			4	ue/concentracoes/2026/32026M12579.md	||em vigor
 32026M12581	em vigor	original (JO) — PDF — em eng			6	ue/concentracoes/2026/32026M12581.md	||em vigor
 32026M12583	em vigor	original (JO) — PDF — em fra			6	ue/concentracoes/2026/32026M12583.md	||em vigor
 32026M12586	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12586.md	||em vigor
+32026M12587	em vigor	original (JO) — PDF — em eng			4	ue/concentracoes/2026/32026M12587.md	||em vigor
 32026M12591	em vigor	original (JO) — PDF — em eng			4	ue/concentracoes/2026/32026M12591.md	||em vigor
 32026M12592	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12592.md	||em vigor
+32026M12594	em vigor	original (JO) — PDF — em eng			6	ue/concentracoes/2026/32026M12594.md	||em vigor
 32026M12595	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12595.md	||em vigor
 32026M12596	em vigor	original (JO) — PDF — em eng			6	ue/concentracoes/2026/32026M12596.md	||em vigor
 32026M12600	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12600.md	||em vigor
@@ -63654,6 +63728,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026M12632	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12632.md	||em vigor
 32026M12633	em vigor	original (JO) — PDF — em eng			6	ue/concentracoes/2026/32026M12633.md	||em vigor
 32026M12635	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12635.md	||em vigor
+32026M12640	em vigor	original (JO) — PDF — em eng			6	ue/concentracoes/2026/32026M12640.md	||em vigor
 32026M12641	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12641.md	||em vigor
 32026M12661	em vigor	original (JO) — PDF — em eng			4	ue/concentracoes/2026/32026M12661.md	||em vigor
 32026M12664	em vigor	original (JO) — PDF — em eng			5	ue/concentracoes/2026/32026M12664.md	||em vigor
@@ -63727,8 +63802,6 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026R0134	em vigor	original (JO)			14	ue/regulamentos/2026/32026R0134.md	||em vigor
 32026R0135	em vigor	original (JO)			18	ue/regulamentos/2026/32026R0135.md	||em vigor
 32026R0136	em vigor	original (JO)			3	ue/regulamentos/2026/32026R0136.md	||em vigor
-32026R0137	em vigor	original (JO)			38	ue/regulamentos/2026/32026R0137.md	02026R0137-20260319||em vigor
-32026R0138	em vigor	original (JO)			35	ue/regulamentos/2026/32026R0138.md	||em vigor
 32026R0140	em vigor	original (JO)			52	ue/regulamentos/2026/32026R0140.md	||em vigor
 32026R0141	em vigor	original (JO)			4	ue/regulamentos/2026/32026R0141.md	||em vigor
 32026R0142	em vigor	original (JO)			6	ue/regulamentos/2026/32026R0142.md	||em vigor
@@ -64031,6 +64104,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026R0807	em vigor	original (JO)			12	ue/regulamentos/2026/32026R0807.md	||em vigor
 32026R0808	em vigor	original (JO)			203	ue/regulamentos/2026/32026R0808.md	||em vigor
 32026R0814	em vigor	original (JO)			19	ue/regulamentos/2026/32026R0814.md	||em vigor
+32026R0817	futuro	original (JO)			27	ue/regulamentos/2026/32026R0817.md	||futuro
 32026R0818	em vigor	original (JO)			18	ue/regulamentos/2026/32026R0818.md	||em vigor
 32026R0819	em vigor	original (JO)			4	ue/regulamentos/2026/32026R0819.md	||em vigor
 32026R0822	em vigor	original (JO)			59	ue/regulamentos/2026/32026R0822.md	||em vigor
@@ -64205,13 +64279,13 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026R1278	em vigor	original (JO)			25	ue/regulamentos/2026/32026R1278.md	||em vigor
 32026R1280	em vigor	original (JO)			6	ue/regulamentos/2026/32026R1280.md	||em vigor
 32026R1281	em vigor	original (JO)			4	ue/regulamentos/2026/32026R1281.md	||em vigor
-32026R1282	em vigor (por confirmar)	original (JO)			29	ue/regulamentos/2026/32026R1282.md	||em vigor (por confirmar)
+32026R1282	em vigor	original (JO)			29	ue/regulamentos/2026/32026R1282.md	||em vigor
 32026R1288	em vigor	original (JO)			52	ue/regulamentos/2026/32026R1288.md	||em vigor
 32026R1291	em vigor	original (JO)			28	ue/regulamentos/2026/32026R1291.md	||em vigor
-32026R1304	em vigor (por confirmar)	original (JO)			16	ue/regulamentos/2026/32026R1304.md	||em vigor (por confirmar)
+32026R1304	em vigor	original (JO)			16	ue/regulamentos/2026/32026R1304.md	||em vigor
 32026R1305	em vigor	original (JO)			18	ue/regulamentos/2026/32026R1305.md	||em vigor
 32026R1306	em vigor	original (JO)			19	ue/regulamentos/2026/32026R1306.md	||em vigor
-32026R1310	em vigor (por confirmar)	original (JO)			46	ue/regulamentos/2026/32026R1310.md	||em vigor (por confirmar)
+32026R1310	em vigor	original (JO)			46	ue/regulamentos/2026/32026R1310.md	||em vigor
 32026R1311	em vigor	original (JO)			47	ue/regulamentos/2026/32026R1311.md	||em vigor
 32026R1314	em vigor	original (JO)			80	ue/regulamentos/2026/32026R1314.md	||em vigor
 32026R1315	em vigor	original (JO)			25	ue/regulamentos/2026/32026R1315.md	||em vigor
@@ -64360,13 +64434,13 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026R1825	em vigor	original (JO)			17	ue/regulamentos/2026/32026R1825.md	||em vigor
 32026R1826	em vigor	original (JO)			69	ue/regulamentos/2026/32026R1826.md	||em vigor
 32026R1828	em vigor	original (JO)			9	ue/regulamentos/2026/32026R1828.md	||em vigor
-32026R1829	futuro	original (JO)			24	ue/regulamentos/2026/32026R1829.md	||futuro
+32026R1829	em vigor	original (JO)			24	ue/regulamentos/2026/32026R1829.md	||em vigor
 32026R1830	futuro	original (JO)			19	ue/regulamentos/2026/32026R1830.md	||futuro
 32026R1832	em vigor	original (JO)			16	ue/regulamentos/2026/32026R1832.md	||em vigor
 32026R1838	em vigor	original (JO)			3	ue/regulamentos/2026/32026R1838.md	||em vigor
 32026R1840	em vigor	original (JO)			22	ue/regulamentos/2026/32026R1840.md	||em vigor
-32026R1841	futuro	original (JO)			39	ue/regulamentos/2026/32026R1841.md	||futuro
-32026R1842	futuro	original (JO)			36	ue/regulamentos/2026/32026R1842.md	||futuro
+32026R1841	em vigor	original (JO)			39	ue/regulamentos/2026/32026R1841.md	||em vigor
+32026R1842	em vigor	original (JO)			36	ue/regulamentos/2026/32026R1842.md	||em vigor
 32026R1843	em vigor	original (JO)			281	ue/regulamentos/2026/32026R1843.md	||em vigor
 32026R1844	em vigor	original (JO)			18	ue/regulamentos/2026/32026R1844.md	||em vigor
 32026R1846	em vigor	original (JO)			21	ue/regulamentos/2026/32026R1846.md	||em vigor
@@ -64431,6 +64505,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026R2016	em vigor	original (JO)			3	ue/regulamentos/2026/32026R2016.md	||em vigor
 32026R2017	em vigor	original (JO)			2	ue/regulamentos/2026/32026R2017.md	||em vigor
 32026R2018	futuro	original (JO)			10	ue/regulamentos/2026/32026R2018.md	||futuro
+32026R2019	em vigor	original (JO)			14	ue/regulamentos/2026/32026R2019.md	||em vigor
 32026R2020	em vigor	original (JO)			8	ue/regulamentos/2026/32026R2020.md	||em vigor
 32026R2022	em vigor	original (JO)			6	ue/regulamentos/2026/32026R2022.md	||em vigor
 32026R2023	em vigor	original (JO)			6	ue/regulamentos/2026/32026R2023.md	||em vigor
@@ -64441,6 +64516,8 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026R2028	em vigor	original (JO)			27	ue/regulamentos/2026/32026R2028.md	||em vigor
 32026R2029	em vigor	original (JO)			5	ue/regulamentos/2026/32026R2029.md	||em vigor
 32026R2031	em vigor	original (JO)			10	ue/regulamentos/2026/32026R2031.md	||em vigor
+32026R2034	em vigor	original (JO)			16	ue/regulamentos/2026/32026R2034.md	||em vigor
+32026R2035	futuro	original (JO)			21	ue/regulamentos/2026/32026R2035.md	||futuro
 32026R2041	em vigor	original (JO)			114	ue/regulamentos/2026/32026R2041.md	||em vigor
 32026R2042	em vigor	original (JO)			30	ue/regulamentos/2026/32026R2042.md	||em vigor
 32026R2044	em vigor	original (JO)			31	ue/regulamentos/2026/32026R2044.md	||em vigor
@@ -64504,7 +64581,7 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026R2158	em vigor	original (JO)			31	ue/regulamentos/2026/32026R2158.md	||em vigor
 32026R2160	em vigor	original (JO)			257	ue/regulamentos/2026/32026R2160.md	||em vigor
 32026R2162	em vigor	original (JO)			7	ue/regulamentos/2026/32026R2162.md	||em vigor
-32026R2163	futuro	original (JO)			2342	ue/regulamentos/2026/32026R2163.md	||futuro
+32026R2163	em vigor	original (JO)			2342	ue/regulamentos/2026/32026R2163.md	||em vigor
 32026R2165	em vigor	original (JO)			5	ue/regulamentos/2026/32026R2165.md	||em vigor
 32026R2167	em vigor	original (JO)			2	ue/regulamentos/2026/32026R2167.md	||em vigor
 32026R2168	em vigor	original (JO)			3	ue/regulamentos/2026/32026R2168.md	||em vigor
@@ -64547,13 +64624,14 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026R2280	em vigor	original (JO)			172	ue/regulamentos/2026/32026R2280.md	||em vigor
 32026R2281	em vigor	original (JO)			1790	ue/regulamentos/2026/32026R2281.md	||em vigor
 32026R2287	em vigor	original (JO)			5	ue/regulamentos/2026/32026R2287.md	||em vigor
+32026R2288	em vigor	original (JO)			758	ue/regulamentos/2026/32026R2288.md	||em vigor
 32026R2289	em vigor	original (JO)			39	ue/regulamentos/2026/32026R2289.md	||em vigor
 32026R2290	em vigor	original (JO)			3	ue/regulamentos/2026/32026R2290.md	||em vigor
 32026R2292	em vigor	original (JO)			113	ue/regulamentos/2026/32026R2292.md	||em vigor
 32026R2293	em vigor	original (JO)			5	ue/regulamentos/2026/32026R2293.md	||em vigor
 32026R2298	em vigor	original (JO)			20	ue/regulamentos/2026/32026R2298.md	||em vigor
 32026R2299	em vigor	original (JO)			32	ue/regulamentos/2026/32026R2299.md	||em vigor
-32026R2300	futuro	original (JO)			458	ue/regulamentos/2026/32026R2300.md	||futuro
+32026R2300	em vigor	original (JO)			458	ue/regulamentos/2026/32026R2300.md	||em vigor
 32026R2301	em vigor	original (JO)			3	ue/regulamentos/2026/32026R2301.md	||em vigor
 32026R2302	em vigor	original (JO)			3	ue/regulamentos/2026/32026R2302.md	||em vigor
 32026R2307	em vigor	original (JO)			2	ue/regulamentos/2026/32026R2307.md	||em vigor
@@ -64583,10 +64661,10 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026R2359	em vigor	original (JO)			191	ue/regulamentos/2026/32026R2359.md	||em vigor
 32026R2371	em vigor	original (JO)			193	ue/regulamentos/2026/32026R2371.md	||em vigor
 32026R2374	em vigor	original (JO)			19	ue/regulamentos/2026/32026R2374.md	||em vigor
-32026R2376	futuro	original (JO)			78	ue/regulamentos/2026/32026R2376.md	||futuro
-32026R2379	futuro	original (JO)			3	ue/regulamentos/2026/32026R2379.md	||futuro
-32026R2380	futuro	original (JO)			3	ue/regulamentos/2026/32026R2380.md	||futuro
-32026R2381	futuro	original (JO)			52	ue/regulamentos/2026/32026R2381.md	||futuro
+32026R2376	em vigor	original (JO)			78	ue/regulamentos/2026/32026R2376.md	||em vigor
+32026R2379	em vigor	original (JO)			3	ue/regulamentos/2026/32026R2379.md	||em vigor
+32026R2380	em vigor	original (JO)			3	ue/regulamentos/2026/32026R2380.md	||em vigor
+32026R2381	em vigor	original (JO)			52	ue/regulamentos/2026/32026R2381.md	||em vigor
 32026R2382	em vigor	original (JO)			40	ue/regulamentos/2026/32026R2382.md	||em vigor
 32026R2384	em vigor	original (JO)			5	ue/regulamentos/2026/32026R2384.md	||em vigor
 32026R2387	em vigor	original (JO)			97	ue/regulamentos/2026/32026R2387.md	||em vigor
@@ -64597,31 +64675,31 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026R2393	em vigor	original (JO)			118	ue/regulamentos/2026/32026R2393.md	||em vigor
 32026R2396	em vigor	original (JO)			6	ue/regulamentos/2026/32026R2396.md	||em vigor
 32026R2398	em vigor	original (JO)			8	ue/regulamentos/2026/32026R2398.md	||em vigor
-32026R2399	futuro	original (JO)			16	ue/regulamentos/2026/32026R2399.md	||futuro
-32026R2400	futuro	original (JO)			5	ue/regulamentos/2026/32026R2400.md	||futuro
+32026R2399	em vigor	original (JO)			16	ue/regulamentos/2026/32026R2399.md	||em vigor
+32026R2400	em vigor	original (JO)			5	ue/regulamentos/2026/32026R2400.md	||em vigor
 32026R2401	futuro	original (JO)			76	ue/regulamentos/2026/32026R2401.md	||futuro
 32026R2403	em vigor	original (JO)			10	ue/regulamentos/2026/32026R2403.md	||em vigor
-32026R2406	futuro	original (JO)			105	ue/regulamentos/2026/32026R2406.md	||futuro
-32026R2408	futuro	original (JO)			18	ue/regulamentos/2026/32026R2408.md	||futuro
+32026R2406	em vigor	original (JO)			105	ue/regulamentos/2026/32026R2406.md	||em vigor
+32026R2408	em vigor	original (JO)			18	ue/regulamentos/2026/32026R2408.md	||em vigor
 32026R2409	em vigor	original (JO)			9	ue/regulamentos/2026/32026R2409.md	||em vigor
 32026R2411	futuro	original (JO)			43	ue/regulamentos/2026/32026R2411.md	||futuro
-32026R2412	futuro	original (JO)			12	ue/regulamentos/2026/32026R2412.md	||futuro
-32026R2446	futuro	original (JO)			3	ue/regulamentos/2026/32026R2446.md	||futuro
+32026R2412	em vigor	original (JO)			12	ue/regulamentos/2026/32026R2412.md	||em vigor
+32026R2446	em vigor	original (JO)			3	ue/regulamentos/2026/32026R2446.md	||em vigor
 32026R2466	em vigor	original (JO)			21	ue/regulamentos/2026/32026R2466.md	||em vigor
 32026R2467	futuro	original (JO)			23	ue/regulamentos/2026/32026R2467.md	||futuro
-32026R2470	futuro	original (JO)			4	ue/regulamentos/2026/32026R2470.md	||futuro
+32026R2470	em vigor	original (JO)			4	ue/regulamentos/2026/32026R2470.md	||em vigor
 32026R2473	futuro	original (JO)			178	ue/regulamentos/2026/32026R2473.md	||futuro
 32026R2474	futuro	original (JO)			13	ue/regulamentos/2026/32026R2474.md	||futuro
 32026R2476	futuro	original (JO)			2	ue/regulamentos/2026/32026R2476.md	||futuro
 32026R2485	futuro	original (JO)			6	ue/regulamentos/2026/32026R2485.md	||futuro
 32026R2486	futuro	original (JO)			8	ue/regulamentos/2026/32026R2486.md	||futuro
 32026R2487	futuro	original (JO)			52	ue/regulamentos/2026/32026R2487.md	||futuro
-32026R2489	em vigor (por confirmar)	original (JO)			9	ue/regulamentos/2026/32026R2489.md	||em vigor (por confirmar)
+32026R2489	em vigor	original (JO)			9	ue/regulamentos/2026/32026R2489.md	||em vigor
 32026R2490	em vigor	original (JO)			9	ue/regulamentos/2026/32026R2490.md	||em vigor
 32026R2491	futuro	original (JO)			5	ue/regulamentos/2026/32026R2491.md	||futuro
 32026R2496	em vigor	original (JO)			185	ue/regulamentos/2026/32026R2496.md	||em vigor
 32026R2497	em vigor	original (JO)			285	ue/regulamentos/2026/32026R2497.md	||em vigor
-32026R2498	em vigor (por confirmar)	original (JO)			203	ue/regulamentos/2026/32026R2498.md	||em vigor (por confirmar)
+32026R2498	em vigor	original (JO)			203	ue/regulamentos/2026/32026R2498.md	||em vigor
 32026R2501	futuro	original (JO)			26	ue/regulamentos/2026/32026R2501.md	||futuro
 32026R2502	futuro	original (JO)			4	ue/regulamentos/2026/32026R2502.md	||futuro
 32026R2503	futuro	original (JO)			7	ue/regulamentos/2026/32026R2503.md	||futuro
@@ -64640,13 +64718,25 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 32026R2524	futuro	original (JO)			2	ue/regulamentos/2026/32026R2524.md	||futuro
 32026R2525	futuro	original (JO)			3	ue/regulamentos/2026/32026R2525.md	||futuro
 32026R2526	futuro	original (JO)			4	ue/regulamentos/2026/32026R2526.md	||futuro
+32026R2527	futuro	original (JO)			9	ue/regulamentos/2026/32026R2527.md	||futuro
 32026R2529	futuro	original (JO)			2	ue/regulamentos/2026/32026R2529.md	||futuro
-32026R2547	futuro	original (JO)			716	ue/regulamentos/2026/32026R2547.md	||futuro
-32026R2550	em vigor (por confirmar)	original (JO)			4	ue/regulamentos/2026/32026R2550.md	||em vigor (por confirmar)
-32026R2558	em vigor (por confirmar)	original (JO)			57	ue/regulamentos/2026/32026R2558.md	||em vigor (por confirmar)
-32026R2568	em vigor (por confirmar)	original (JO)			4	ue/regulamentos/2026/32026R2568.md	||em vigor (por confirmar)
-32026R2569	em vigor (por confirmar)	sem texto no Cellar (PT, EN, FR, DE; HTML, PDF, Word)			1	ue/regulamentos/2026/32026R2569.md	||em vigor (por confirmar)
-32026R2574	em vigor (por confirmar)	sem texto no Cellar (PT, EN, FR, DE; HTML, PDF, Word)			1	ue/regulamentos/2026/32026R2574.md	||em vigor (por confirmar)
+32026R2530	futuro	original (JO)			47	ue/regulamentos/2026/32026R2530.md	||futuro
+32026R2532	em vigor	original (JO)			6	ue/regulamentos/2026/32026R2532.md	||em vigor
+32026R2537	futuro	original (JO)			77	ue/regulamentos/2026/32026R2537.md	||futuro
+32026R2538	em vigor	original (JO)			4	ue/regulamentos/2026/32026R2538.md	||em vigor
+32026R2547	em vigor	original (JO)			716	ue/regulamentos/2026/32026R2547.md	||em vigor
+32026R2550	em vigor	original (JO)			4	ue/regulamentos/2026/32026R2550.md	||em vigor
+32026R2558	em vigor	original (JO)			57	ue/regulamentos/2026/32026R2558.md	||em vigor
+32026R2560	futuro	original (JO)			15	ue/regulamentos/2026/32026R2560.md	||futuro
+32026R2562	futuro	original (JO)			3	ue/regulamentos/2026/32026R2562.md	||futuro
+32026R2563	futuro	original (JO)			4	ue/regulamentos/2026/32026R2563.md	||futuro
+32026R2565	futuro	original (JO)			23	ue/regulamentos/2026/32026R2565.md	||futuro
+32026R2568	em vigor	original (JO)			3	ue/regulamentos/2026/32026R2568.md	||em vigor
+32026R2569	em vigor	original (JO)			7	ue/regulamentos/2026/32026R2569.md	||em vigor
+32026R2574	em vigor	original (JO)			161	ue/regulamentos/2026/32026R2574.md	||em vigor
+32026R2578	futuro	original (JO)			34	ue/regulamentos/2026/32026R2578.md	||futuro
+32026R2597	futuro	original (JO)			5	ue/regulamentos/2026/32026R2597.md	||futuro
+32026R2616	em vigor (por confirmar)	original (JO)			3	ue/regulamentos/2026/32026R2616.md	||em vigor (por confirmar)
 32026Y00496	em vigor	original (JO)			8	ue/outros/2026/32026Y00496.md	||em vigor
 32026Y00497	em vigor	original (JO)			12	ue/outros/2026/32026Y00497.md	||em vigor
 41958A0201(01)	em vigor	original (JO)			7	ue/actos-complementares/1958/41958A0201(01).md	||em vigor
@@ -65356,10 +65446,10 @@ celex	estado	texto	versao	futuro	kb	ficheiro	assinatura
 42026X1075	em vigor	original (JO)			150	ue/actos-complementares/2026/42026X1075.md	||em vigor
 42026X1095	em vigor	original (JO)			167	ue/actos-complementares/2026/42026X1095.md	||em vigor
 42026X1365	em vigor	original (JO)			111	ue/actos-complementares/2026/42026X1365.md	||em vigor
-42026X1534	em vigor (por confirmar)	original (JO)			393	ue/actos-complementares/2026/42026X1534.md	||em vigor (por confirmar)
+42026X1534	em vigor	original (JO)			392	ue/actos-complementares/2026/42026X1534.md	||em vigor
 42026X1695	em vigor	original (JO)			282	ue/actos-complementares/2026/42026X1695.md	||em vigor
 42026X1900	em vigor	original (JO)			43	ue/actos-complementares/2026/42026X1900.md	||em vigor
-42026X2499	em vigor (por confirmar)	original (JO)			63	ue/actos-complementares/2026/42026X2499.md	||em vigor (por confirmar)
+42026X2499	em vigor	original (JO)			63	ue/actos-complementares/2026/42026X2499.md	||em vigor
 42026X2500	futuro	original (JO)			48	ue/actos-complementares/2026/42026X2500.md	||futuro
 42026X2518	futuro	original (JO)			106	ue/actos-complementares/2026/42026X2518.md	||futuro
-42026X2519	em vigor (por confirmar)	original (JO)			83	ue/actos-complementares/2026/42026X2519.md	||em vigor (por confirmar)
+42026X2519	em vigor	original (JO)			82	ue/actos-complementares/2026/42026X2519.md	||em vigor

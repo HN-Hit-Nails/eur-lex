@@ -8,6 +8,8 @@ em_vigor: true
 entrada_em_vigor:
 - '2013-07-08'
 texto: original (JO)
+versoes_futuras:
+- 02013L0011-20280920 (2028-09-20)
 rectificacoes_nao_incorporadas:
 - 32013L0011R(01)
 - 32013L0011R(02)
@@ -17,7 +19,7 @@ repertorio:
 url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32013L0011
 lingua: pt
 fonte: cellar:application/xhtml+xml
-obtido_em: '2026-11-16'
+obtido_em: '2026-11-23'
 ---
 
 # Diretiva 32013L0011 — Resolução alternativa de litígios de consumo
