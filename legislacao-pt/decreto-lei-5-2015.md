@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-108111926
 eli: https://data.dre.pt/eli/dec-lei/5/2015/p/cons/20211231/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Decreto-Lei n.º 5/2015
@@ -29,10 +29,6 @@ obtido_em: '2026-11-23'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-108111926
 
 ## Texto
-
-Decreto-Lei n.º 5/2015
-
-de 8 de janeiro
 
 Mais de 22 anos passados desde a criação da Comissão do Mercado de Valores Mobiliários, doravante designada por CMVM, a relevância da sua missão na regulação e supervisão dos mercados de valores mobiliários e outros instrumentos financeiros, bem como das entidades que neles atuam ganhou especial relevo com a evolução verificada e a atual situação dos mercados financeiros.
 
@@ -138,9 +134,9 @@ Referendado em 26 de dezembro de 2014.
 
 O Primeiro-Ministro, Pedro Passos Coelho.
 
-## Anexo — (a que se refere o artigo 2.º)
+## Anexo — ESTATUTOS DA COMISSÃO DO MERCADO DE VALORES MOBILIÁRIOS
 
-ESTATUTOS DA COMISSÃO DO MERCADO DE VALORES MOBILIÁRIOS
+(a que se refere o artigo 2.º)
 
 ## Capítulo I — Designação, natureza, regime e sede
 

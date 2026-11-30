@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2004-480709
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34510075
 eli: https://data.dre.pt/eli/dec-lei/199/2004/p/cons/20070807/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Decreto-Lei n.º 199/2004

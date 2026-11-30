@@ -17,7 +17,7 @@ url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32014L0024
 url_versao: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02014L0024-20260101
 lingua: pt
 fonte: cellar:application/xhtml+xml
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Diretiva 32014L0024 — Contratos públicos

@@ -1,7 +1,7 @@
 ---
 celex: 32024R1689
 parte: contexto
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Regulamento 32024R1689 — Regulamento IA — contexto

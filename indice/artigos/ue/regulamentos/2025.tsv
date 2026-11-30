@@ -1,11 +1,10 @@
 celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
-32025R0004	Preâmbulo		18	1443	63587	ue/regulamentos/2025/32025R0004.md
-32025R0004	Artigo 1.º		1447	1464	772	ue/regulamentos/2025/32025R0004.md
-32025R0004	Artigo 2.º		1466	1470	112	ue/regulamentos/2025/32025R0004.md
-32025R0004	Artigo 3.º		1472	1476	104	ue/regulamentos/2025/32025R0004.md
-32025R0004	Artigo 4.º		1478	1486	202	ue/regulamentos/2025/32025R0004.md
-32025R0004	Artigo 5.º		1488	1646	3834	ue/regulamentos/2025/32025R0004.md
-32025R0004	ANEXO	Produtores-exportadores da República Popular da China que colaboraram no inquérito, não incluídos na amostra	1648	1674	508	ue/regulamentos/2025/32025R0004.md
+32025R0004	Artigo 1.º		28	56	845	ue/regulamentos/2025/32025R0004.md
+32025R0004	Artigo 2.º		58	62	113	ue/regulamentos/2025/32025R0004.md
+32025R0004	Artigo 3.º		64	68	104	ue/regulamentos/2025/32025R0004.md
+32025R0004	Artigo 4.º		70	78	202	ue/regulamentos/2025/32025R0004.md
+32025R0004	Artigo 5.º		80	84	62	ue/regulamentos/2025/32025R0004.md
+32025R0004	ANEXO	Produtores-exportadores da República Popular da China que colaboraram no inquérito, não incluídos na amostra	86	116	626	ue/regulamentos/2025/32025R0004.md
 32025R0006	Preâmbulo		18	38	438	ue/regulamentos/2025/32025R0006.md
 32025R0006	Artigo 1.º		42	44	43	ue/regulamentos/2025/32025R0006.md
 32025R0006	Artigo 2.º		46	50	45	ue/regulamentos/2025/32025R0006.md
@@ -4025,21 +4024,20 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32025R1271	ANEXO II		1282	1733	10412	ue/regulamentos/2025/32025R1271.md
 32025R1271	ANEXO III		1735	1837	1140	ue/regulamentos/2025/32025R1271.md
 32025R1271	ANEXO IV		1839	1867	781	ue/regulamentos/2025/32025R1271.md
-32025R1272	Preâmbulo		18	56	1607	ue/regulamentos/2025/32025R1272.md
-32025R1272	Artigo 1.º	Objeto	62	80	515	ue/regulamentos/2025/32025R1272.md
-32025R1272	Artigo 2.º	Definições	82	98	404	ue/regulamentos/2025/32025R1272.md
-32025R1272	Artigo 3.º	Formato dos documentos	102	106	123	ue/regulamentos/2025/32025R1272.md
-32025R1272	Artigo 4.º	Emissão de documentos e verificações de validade	108	118	216	ue/regulamentos/2025/32025R1272.md
-32025R1272	Artigo 5.º	Tratamento dos dados pessoais	120	122	44	ue/regulamentos/2025/32025R1272.md
-32025R1272	Artigo 6.º	Período transitório	124	134	440	ue/regulamentos/2025/32025R1272.md
-32025R1272	Artigo 7.º	Informações sobre as operações de manutenção programadas	138	140	60	ue/regulamentos/2025/32025R1272.md
-32025R1272	Artigo 8.º	Documentos elaborados durante uma manutenção ou indisponibilidade imprevista do ELAN	142	160	641	ue/regulamentos/2025/32025R1272.md
-32025R1272	Artigo 9.º	Controlos aduaneiros com recurso a documentos elaborados durante a indisponibilidade do ELAN	162	170	398	ue/regulamentos/2025/32025R1272.md
-32025R1272	Artigo 10.º	Registo no ELAN de documentos elaborados durante a indisponibilidade do ELAN	172	182	228	ue/regulamentos/2025/32025R1272.md
-32025R1272	Artigo 11.º	Controlos aduaneiros durante a indisponibilidade do ELAN com recurso a documentos disponíveis no ELAN	184	200	526	ue/regulamentos/2025/32025R1272.md
-32025R1272	Artigo 12.º	Indisponibilidade temporária do EU CSW-CERTEX	202	204	100	ue/regulamentos/2025/32025R1272.md
-32025R1272	Artigo 13.º	Operações realizadas durante a indisponibilidade do ELAN com recurso a documentos disponíveis no ELAN	206	218	456	ue/regulamentos/2025/32025R1272.md
-32025R1272	Artigo 14.º	Entrada em vigor e aplicação	222	274	1624	ue/regulamentos/2025/32025R1272.md
+32025R1272	Artigo 1.º	Objeto	30	44	302	ue/regulamentos/2025/32025R1272.md
+32025R1272	Artigo 2.º	Definições	46	62	405	ue/regulamentos/2025/32025R1272.md
+32025R1272	Artigo 3.º	Formato dos documentos	66	74	132	ue/regulamentos/2025/32025R1272.md
+32025R1272	Artigo 4.º	Emissão de documentos e verificações de validade	76	86	216	ue/regulamentos/2025/32025R1272.md
+32025R1272	Artigo 5.º	Tratamento dos dados pessoais	88	90	44	ue/regulamentos/2025/32025R1272.md
+32025R1272	Artigo 6.º	Período transitório	92	108	592	ue/regulamentos/2025/32025R1272.md
+32025R1272	Artigo 7.º	Informações sobre as operações de manutenção programadas	112	114	60	ue/regulamentos/2025/32025R1272.md
+32025R1272	Artigo 8.º	Documentos elaborados durante uma manutenção ou indisponibilidade imprevista do ELAN	116	134	641	ue/regulamentos/2025/32025R1272.md
+32025R1272	Artigo 9.º	Controlos aduaneiros com recurso a documentos elaborados durante a indisponibilidade do ELAN	136	148	402	ue/regulamentos/2025/32025R1272.md
+32025R1272	Artigo 10.º	Registo no ELAN de documentos elaborados durante a indisponibilidade do ELAN	150	160	228	ue/regulamentos/2025/32025R1272.md
+32025R1272	Artigo 11.º	Controlos aduaneiros durante a indisponibilidade do ELAN com recurso a documentos disponíveis no ELAN	162	178	526	ue/regulamentos/2025/32025R1272.md
+32025R1272	Artigo 12.º	Indisponibilidade temporária do EU CSW-CERTEX	180	182	100	ue/regulamentos/2025/32025R1272.md
+32025R1272	Artigo 13.º	Operações realizadas durante a indisponibilidade do ELAN com recurso a documentos disponíveis no ELAN	184	196	456	ue/regulamentos/2025/32025R1272.md
+32025R1272	Artigo 14.º	Entrada em vigor e aplicação	200	220	420	ue/regulamentos/2025/32025R1272.md
 32025R1275	Preâmbulo		18	40	682	ue/regulamentos/2025/32025R1275.md
 32025R1275	Artigo 1.º		44	74	524	ue/regulamentos/2025/32025R1275.md
 32025R1275	Artigo 2.º		76	96	283	ue/regulamentos/2025/32025R1275.md

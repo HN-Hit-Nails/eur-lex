@@ -1,7 +1,7 @@
 ---
 celex: 32010R0904
 parte: contexto
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Regulamento 32010R0904 — Cooperação administrativa IVA (OSS) — contexto

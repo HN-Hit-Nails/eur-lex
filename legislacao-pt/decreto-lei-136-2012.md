@@ -6,14 +6,14 @@ data_publicacao: '2012-07-02'
 sumario: Aprova a orgânica do Instituto Nacional de Estatística, I. P.
 vigencia_dre: VIGENTE
 texto: consolidado (DRE)
-versao_consolidada_de: '2026-07-28'
+versao_consolidada_de: '2026-11-26'
 transpoe:
 - 32022L2041
 url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2012-178531
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-960670621
-eli: https://data.dre.pt/eli/dec-lei/136/2012/p/cons/20260728/pt/html
+eli: https://data.dre.pt/eli/dec-lei/136/2012/p/cons/20261126/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Decreto-Lei n.º 136/2012
@@ -22,7 +22,7 @@ obtido_em: '2026-11-23'
 
 **Comunicado à Comissão Europeia como transpondo:** 32022L2041 (Salários mínimos adequados).
 
-**Texto:** versão consolidada do DRE, última alteração considerada em 2026-07-28. As linhas `> Alterado pelo/a …` indicam a origem de cada redacção.
+**Texto:** versão consolidada do DRE, última alteração considerada em 2026-11-26. As linhas `> Alterado pelo/a …` indicam a origem de cada redacção.
 
 > Aviso do DRE: a edição eletrónica do Diário da República faz fé plena; o texto consolidado é produzido pela INCM "ainda que sem valor legal". Para efeitos legais, confirmar no ato original e nos diplomas que o alteraram.
 
@@ -78,9 +78,13 @@ Ao abrigo do disposto no n.º 1 do artigo 16.º da Lei n.º 3/2004, de 15 de jan
 
 ### Artigo 4.º — Missão e atribuições
 
-1 - O INE, I. P., tem por missão a produção e divulgação de informação estatística oficial, promovendo a coordenação, o desenvolvimento e a divulgação da atividade estatística nacional. 2 - O INE, I. P., é o órgão central de produção e difusão de estatísticas oficiais, responsável pela coordenação de todas as atividades de produção e difusão da informação estatística oficial da sua esfera de competências, sendo o interlocutor nacional junto da Comissão Europeia (Eurostat) para fins estatísticos no âmbito do Sistema Estatístico Europeu. 3 - São atribuições do INE, I. P.: a) Produzir informação estatística oficial, com o objetivo de apoiar a tomada de decisão pública, privada, individual e coletiva, bem como a investigação científica; b) Elaborar as Contas Nacionais Portuguesas, em articulação com as demais entidades competentes, assegurando o cumprimento das obrigações nacionais no quadro do Sistema Estatístico Europeu, designadamente no que se refere ao Procedimento dos Défices Excessivos; c) Assegurar a recolha e tratamento de dados necessários à produção e difusão das estatísticas oficiais no sector cooperativo e da economia social e assegurar a coordenação e manutenção da conta satélite da economia social, a que se refere o n.º 2 do artigo 6.º da Lei n.º 30/2013, de 8 de maio; d) Elabora e divulgar estudos, análises estatísticas e indicadores sobre o sector cooperativo e da economia social; e) Divulgar, de forma acessível, a informação estatística produzida; f) Coordenar e exercer a supervisão técnico-científica e metodológica das estatísticas oficiais produzidas pelas entidades com delegação de competências e pelos Serviços Regionais de Estatística das Regiões Autónomas; g) Cooperar com as entidades nacionais e de outros Estados, da União Europeia e das organizações internacionais, na área da informação estatística. 4 - Sem prejuízo do disposto nos números anteriores, o INE, I. P., pode produzir e difundir outra informação de natureza estatística que permita satisfazer as necessidades dos utilizadores, públicos ou privados. 5 - O INE, I. P., no exercício da sua atividade na qualidade de autoridade estatística nacional, pode exigir a prestação de informações, com caráter obrigatório e gratuito, nos termos da Lei do Sistema Estatístico Nacional.
+1 - O INE, I. P., tem por missão a produção e divulgação de informação estatística oficial, promovendo a coordenação, o desenvolvimento e a divulgação da atividade estatística nacional. 2 - O INE, I. P., é o órgão central de produção e difusão de estatísticas oficiais, responsável pela coordenação de todas as atividades de produção e difusão da informação estatística oficial da sua esfera de competências, sendo o interlocutor nacional junto da Comissão Europeia (Eurostat) para fins estatísticos no âmbito do Sistema Estatístico Europeu. 3 - São atribuições do INE, I. P.: a) Produzir informação estatística oficial, com o objetivo de apoiar a tomada de decisão pública, privada, individual e coletiva, bem como a investigação científica; b) Elaborar as Contas Nacionais Portuguesas, em articulação com as demais entidades competentes, assegurando o cumprimento das obrigações nacionais no quadro do Sistema Estatístico Europeu, designadamente no que se refere ao Procedimento dos Défices Excessivos; c) Assegurar a recolha e tratamento de dados necessários à produção e difusão das estatísticas oficiais no sector cooperativo e da economia social e assegurar a coordenação e manutenção da conta satélite da economia social, a que se refere o n.º 2 do artigo 6.º da Lei n.º 30/2013, de 8 de maio; d) Elabora e divulgar estudos, análises estatísticas e indicadores sobre o sector cooperativo e da economia social; e) Divulgar, de forma acessível, a informação estatística produzida; f) Coordenar e exercer a supervisão técnico-científica e metodológica das estatísticas oficiais produzidas pelas entidades com delegação de competências e pelos Serviços Regionais de Estatística das Regiões Autónomas; g) Cooperar com as entidades nacionais e de outros Estados, da União Europeia e das organizações internacionais, na área da informação estatística; h) Intervir na conceção, desenvolvimento e melhoria das bases de dados necessárias às operações estatísticas; i) Facultar o acesso às bases de dados de difusão existentes da sua responsabilidade, atentas as normas em vigor em matéria de respeito do princípio do segredo estatístico; j) Assegurar a articulação com as áreas governativas setoriais e respetivas entidades relevantes nos domínios abrangidos pela atividade estatística oficial, designadamente com as áreas governativas da educação, ciência e inovação, da energia e geologia, do emprego e formação profissional, das pescas e aquicultura e da justiça. 4 - Sem prejuízo do disposto nos números anteriores, o INE, I. P., pode produzir e difundir outra informação de natureza estatística que permita satisfazer as necessidades dos utilizadores, públicos ou privados. 5 - O INE, I. P., no exercício da sua atividade na qualidade de autoridade estatística nacional, pode exigir a prestação de informações, com caráter obrigatório e gratuito, nos termos da Lei do Sistema Estatístico Nacional.
+
+> Alterado pelo/a Artigo 34.º do/a Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26, em vigor a partir de 2026-12-01.
 
 > Alterado pelo/a Artigo 3.º do/a Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28, em vigor a partir de 2026-07-29.
+
+> Nota: Artigo 41.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26 As alíneas h) a j) do n.º 3 do presente artigo, com a redação conferida pelo Decreto-Lei n.º 218/2026, de 26 de novembro, aplicam-se a partir da primeira data de início de transição referida no anexo II do Decreto-Lei n.º 218/2026, de 26 de novembro.
 
 > Nota: Artigo 17.º, Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28 As alterações ao presente artigo, produzidas pelo Decreto-Lei n.º 150/2026, de 28 de julho, produzem efeitos à data em que opere a exoneração da participação do Estado na Cooperativa António Sérgio para a Economia Social (CASES), nos termos no n.º 3 da Resolução do Conselho de Ministros n.º 16/2026, de 3 de fevereiro.
 
@@ -142,7 +146,9 @@ s) Estabelecer relações de cooperação, no âmbito das suas atribuições, co
 
 ### Artigo 8.º — Organização interna
 
-A organização interna do INE, I. P., é definida nos respetivos Estatutos.
+1 - A organização interna do INE, I. P., é definida nos respetivos Estatutos. 2 - O INE, I. P., designa um interlocutor para a promoção e acompanhamento das diligências necessárias ao cumprimento das obrigações decorrentes das atribuições previstas nas alíneas h), i) e j) do n.º 3 do artigo 4.º
+
+> Alterado pelo/a Artigo 34.º do/a Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26, em vigor a partir de 2026-12-01.
 
 ### Artigo 9.º — Estatuto dos membros do conselho diretivo
 
@@ -190,21 +196,9 @@ Constituem despesas do INE, I. P., as que resultem dos encargos e responsabilida
 
 ### Artigo 13.º — Cargos dirigentes intermédios
 
-1 - São cargos de direção intermédia de 1.º grau do INE, I. P., os diretores de departamento e os diretores adjuntos.
+1 - São cargos de direção intermédia de 1.º grau do INE, I. P., os diretores de departamento e os diretores adjuntos. 2 - São cargos de direção intermédia de 2.º grau do INE, I. P., os diretores de serviços e os diretores de núcleo. 3 - A remuneração base dos cargos de direção intermédia identificados nos números anteriores é determinada em percentagem da remuneração base do vogal do conselho diretivo do INE, I. P., nas seguintes proporções: a) Diretor de departamento, 75 %; b) Diretor adjunto, 65 %; c) Diretor de serviços, 55 %; d) Diretor de núcleo, 50 %. 4 - As despesas de representação dos cargos de direção intermédia de 1.º e 2.º graus do INE, I. P., são determinadas em percentagem das despesas de representação do vogal do conselho diretivo do INE, I. P., nos termos do número anterior. 5 - O secretário do Conselho Superior de Estatística, nomeado em comissão de serviço com a duração de três anos, renovável, tem uma remuneração equiparada a dirigente intermédio de 2.º grau do INE, I. P. - diretor de serviços, determinada nos termos dos n.os 2, 3 e 4 anteriores.
 
-2 - São cargos de direção intermédia de 2.º grau do INE, I. P., os diretores de serviços e os diretores de núcleo.
-
-3 - A remuneração base dos cargos de direção intermédia identificados nos números anteriores é determinada em percentagem da remuneração base do vogal do conselho diretivo do INE, I. P., nas seguintes proporções:
-
-a) Diretor de departamento, 75 %;
-
-b) Diretor adjunto, 65 %;
-
-c) Diretor de serviços, 55 %;
-
-d) Diretor de núcleo, 50 %.
-
-4 - As despesas de representação dos cargos de direção intermédia de 1.º e 2.º graus do INE, I. P., são determinadas em percentagem das despesas de representação do vogal do conselho diretivo do INE, I. P., nos termos do número anterior.
+> Alterado pelo/a Artigo 34.º do/a Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26, em vigor a partir de 2026-12-01.
 
 ### Artigo 14.º — Norma transitória
 

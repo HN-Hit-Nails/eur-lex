@@ -17,7 +17,7 @@ url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:31998L0006
 url_versao: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:01998L0006-20220528
 lingua: pt
 fonte: cellar:application/xhtml+xml
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Diretiva 31998L0006 — Indicação dos preços

@@ -6,16 +6,16 @@ relacionado_com: []
 url: https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820
 fonte: Agencia Estatal Boletín Oficial del Estado — API de dados abertos
 lingua: es
-consolidado_ate: '2026-11-18'
+consolidado_ate: '2026-11-25'
 versoes_futuras: ['2027-01-01']
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Real Decreto 439/2007, de 30 de marzo, por el que se aprueba el Reglamento del Impuesto sobre la Renta de las Personas Físicas y se modifica el Reglamento de Planes y Fondos de Pensiones, aprobado por Real Decreto 304/2004, de 20 de febrero.
 
 **Nota:** Reglamento del IRPF (art. 30.º: as amortizações na estimação directa simplificada; os artigos do regulamento vêm depois de `## Anexo`).
 
-**Texto:** versão consolidada do BOE (em espanhol), bloco a bloco, na última redacção já aplicável; as linhas `> Se modifica …` indicam o diploma que deu a redacção. Não tem valor jurídico: faz fé o publicado no BOE. Consolidado pelo BOE até 2026-11-18. 170 artigos e disposições. Há redacções que só se aplicam em: 2027-01-01 (não incluídas).
+**Texto:** versão consolidada do BOE (em espanhol), bloco a bloco, na última redacção já aplicável; as linhas `> Se modifica …` indicam o diploma que deu a redacção. Não tem valor jurídico: faz fé o publicado no BOE. Consolidado pelo BOE até 2026-11-25. 170 artigos e disposições. Há redacções que só se aplicam em: 2027-01-01 (não incluídas).
 
 **Fonte:** https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820
 
@@ -1079,6 +1079,8 @@ En caso de inicio de actividad, se entenderá efectuada la renuncia cuando se ef
 Si en el año inmediato anterior a aquel en que la renuncia al método de estimación objetiva deba surtir efecto, se superaran los límites que determinan su ámbito de aplicación, dicha renuncia se tendrá por no presentada.
 
 4. La renuncia a que se refiere el apartado 1.a) así como la revocación, cualquiera que fuese la forma de renuncia, se efectuarán de conformidad con lo previsto en el Real Decreto 1041/2003, de 1 de agosto, por el que se aprueba el Reglamento por el que se regulan determinados censos tributarios y se modifican otras normas relacionadas con la gestión del Impuesto sobre Actividades Económicas.
+
+> Véase, en cuanto al plazo de renuncias y la revocación de las mismas del apartado 1.a), que deben surtir efectos para el año 2027, la disposición transitoria única del Real Decreto-ley 43/2026, de 24 de noviembre. Ref. BOE-A-2026-24701
 
 > Se deja sin efecto, en cuanto al plazo de renuncias y la revocación de las mismas del apartado 1.a), que deberían surtir efectos para el año 2026, el art. 11 del Real Decreto-ley 2/2026, de 3 de febrero, que ha sido derogado por Acuerdo del Congreso de los Diputados, publicado por Resolución de 26 de febrero de 2026. Ref. BOE-A-2026-4667
 

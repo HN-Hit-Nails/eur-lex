@@ -1,7 +1,7 @@
 ---
 celex: 32006R1896
 parte: contexto
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Regulamento 32006R1896 — Procedimento europeu de injunção de pagamento — contexto

@@ -1,7 +1,7 @@
 ---
 celex: 31998L0006
 parte: contexto
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Diretiva 31998L0006 — Indicação dos preços — contexto

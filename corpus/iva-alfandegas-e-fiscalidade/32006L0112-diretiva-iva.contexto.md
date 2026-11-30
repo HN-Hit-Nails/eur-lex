@@ -1,7 +1,7 @@
 ---
 celex: 32006L0112
 parte: contexto
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Diretiva 32006L0112 — Diretiva IVA — contexto

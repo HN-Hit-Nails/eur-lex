@@ -425,7 +425,7 @@ Estado: 123 original (DRE); 122 consolidado (DRE); 52 excluída; 19 revogado (te
 - [Lei n.º 35/2014](lei-35-2014.md) — consolidado (DRE), consolidado a 2024-01-10 — Lei Geral do Trabalho em Funções Públicas
 - [Lei n.º 41/2013](lei-41-2013.md) — consolidado (DRE), consolidado a 2026-08-06 — Aprova o Código de Processo Civil
 - [Decreto Regulamentar n.º 47/2012](decreto-regulamentar-47-2012.md) — consolidado (DRE), consolidado a 2026-02-13 — Aprova a orgânica da Autoridade para as Condições do Trabalho
-- [Decreto-Lei n.º 136/2012](decreto-lei-136-2012.md) — consolidado (DRE), consolidado a 2026-07-28 — Aprova a orgânica do Instituto Nacional de Estatística, I. P.
+- [Decreto-Lei n.º 136/2012](decreto-lei-136-2012.md) — consolidado (DRE), consolidado a 2026-11-26 — Aprova a orgânica do Instituto Nacional de Estatística, I. P.
 - [Decreto-Lei n.º 96/2012](decreto-lei-96-2012.md) — original (DRE) — Aprova a orgânica da Inspeção-Geral de Finanças
 - [Lei n.º 107/2009](lei-107-2009.md) — consolidado (DRE), consolidado a 2023-05-29 — Aprova o regime processual aplicável às contra-ordenações laborais e de segurança social
 - [Lei n.º 7/2009](lei-7-2009.md) — consolidado (DRE), consolidado a 2025-03-27 — Aprova a revisão do Código do Trabalho

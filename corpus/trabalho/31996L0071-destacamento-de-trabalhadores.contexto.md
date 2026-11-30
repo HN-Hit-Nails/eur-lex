@@ -1,7 +1,7 @@
 ---
 celex: 31996L0071
 parte: contexto
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Diretiva 31996L0071 — Destacamento de trabalhadores — contexto

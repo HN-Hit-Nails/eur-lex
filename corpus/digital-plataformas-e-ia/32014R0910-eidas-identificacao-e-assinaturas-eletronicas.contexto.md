@@ -1,7 +1,7 @@
 ---
 celex: 32014R0910
 parte: contexto
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Regulamento 32014R0910 — eIDAS (identificação e assinaturas eletrónicas) — contexto

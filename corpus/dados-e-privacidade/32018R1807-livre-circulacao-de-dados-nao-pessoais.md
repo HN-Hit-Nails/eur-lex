@@ -15,7 +15,7 @@ repertorio:
 url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32018R1807
 lingua: pt
 fonte: cellar:application/xhtml+xml
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Regulamento 32018R1807 — Livre circulação de dados não pessoais

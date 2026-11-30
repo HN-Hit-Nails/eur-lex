@@ -1,7 +1,7 @@
 ---
 celex: 32013R0952
 parte: contexto
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Regulamento 32013R0952 — Código Aduaneiro da União — contexto

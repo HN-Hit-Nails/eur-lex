@@ -7,7 +7,7 @@ data: '2019-06-04'
 lingua: inglês
 pagina: https://www.edpb.europa.eu/documents/guideline/guidelines-12018-on-certification-and-identifying-certification-criteria-in_en
 pdf: https://www.edpb.europa.eu/system/files/consultation/edpb_guidelines_1_2018_certification_en.pdf
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 fonte: © Comité Europeu para a Proteção de Dados — reutilização autorizada com indicação da fonte (edpb.europa.eu/copyright_en)
 ---
 

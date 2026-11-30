@@ -11,7 +11,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1998-191558
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-34438775
 eli: https://data.dre.pt/eli/dec-lei/398/1998/p/cons/20250327/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 ---
 
 # Decreto-Lei n.º 398/98
@@ -46,23 +46,23 @@ Tratam-se de exemplos, entre bastantes outros possíveis, de que a presente lei 
 
 No uso da autorização legislativa concedida pelo artigo 1.º da Lei n.º 41/98, de 4 de Agosto, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º e do n.º 5 do artigo 112.º da Constituição, o Governo decreta o seguinte:
 
-> Rectificado pelo/a Declaração de Rectificação n.º 7-B/99 - Diário da República n.º 49/1999, Suplemento n.º 2, Série I-A de 1999-02-27, em vigor a partir de 1999-01-01
-
-> Alterado pelo/a Lei n.º 100/99 - Diário da República n.º 172/1999, Série I-A de 1999-07-26, em vigor a partir de 1999-07-31
-
-> Alterado pelo/a Artigo 103.º do/a Lei n.º 3-B/2000 - Diário da República n.º 80/2000, Suplemento n.º 2, Série I-A de 2000-04-04, em vigor a partir de 2000-01-01
-
-> Alterado pelo/a Artigo 21.º do/a Lei n.º 30-G/2000 - Diário da República n.º 299/2000, Suplemento n.º 3, Série I-A de 2000-12-29, em vigor a partir de 2001-01-01
-
-> Alterado pelo/a Declaração de Rectificação n.º 8/2001 - Diário da República n.º 61/2001, Série I-A de 2001-03-13, em vigor a partir de 2001-01-01
-
-> Alterado pelo/a Artigo 14.º do/a Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05, em vigor a partir de 2001-07-05
-
-> Alterado pelo/a Lei n.º 16-A/2002 - Diário da República n.º 125/2002, Suplemento n.º 1, Série I-A de 2002-05-31, em vigor a partir de 2002-06-05
+> Alterado pelo/a Artigo 76.º do/a Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30, em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Decreto-Lei n.º 229/2002 - Diário da República n.º 252/2002, Série I-A de 2002-10-31, em vigor a partir de 2002-11-05
 
-> Alterado pelo/a Artigo 76.º do/a Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30, em vigor a partir de 2003-01-01
+> Alterado pelo/a Lei n.º 16-A/2002 - Diário da República n.º 125/2002, Suplemento n.º 1, Série I-A de 2002-05-31, em vigor a partir de 2002-06-05
+
+> Alterado pelo/a Artigo 14.º do/a Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05, em vigor a partir de 2001-07-05
+
+> Alterado pelo/a Declaração de Rectificação n.º 8/2001 - Diário da República n.º 61/2001, Série I-A de 2001-03-13, em vigor a partir de 2001-01-01
+
+> Alterado pelo/a Artigo 21.º do/a Lei n.º 30-G/2000 - Diário da República n.º 299/2000, Suplemento n.º 3, Série I-A de 2000-12-29, em vigor a partir de 2001-01-01
+
+> Alterado pelo/a Artigo 103.º do/a Lei n.º 3-B/2000 - Diário da República n.º 80/2000, Suplemento n.º 2, Série I-A de 2000-04-04, em vigor a partir de 2000-01-01
+
+> Alterado pelo/a Lei n.º 100/99 - Diário da República n.º 172/1999, Série I-A de 1999-07-26, em vigor a partir de 1999-07-31
+
+> Rectificado pelo/a Declaração de Rectificação n.º 7-B/99 - Diário da República n.º 49/1999, Suplemento n.º 2, Série I-A de 1999-02-27, em vigor a partir de 1999-01-01
 
 ### Artigo 1.º — Aprovação da lei geral tributária
 

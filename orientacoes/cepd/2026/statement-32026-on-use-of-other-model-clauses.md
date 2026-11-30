@@ -7,7 +7,7 @@ data: '2026-11-10'
 lingua: inglês
 pagina: https://www.edpb.europa.eu/documents/statement/statement-32026-on-use-of-other-model-clauses_en
 pdf: https://www.edpb.europa.eu/system/files/2026-11/edpb_statement_202603_useofothermodelclauses_en.pdf
-obtido_em: '2026-11-23'
+obtido_em: '2026-11-30'
 fonte: © Comité Europeu para a Proteção de Dados — reutilização autorizada com indicação da fonte (edpb.europa.eu/copyright_en)
 ---
 
