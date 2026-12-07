@@ -1,7 +1,7 @@
 ---
 celex: 32022L2041
 parte: contexto
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Diretiva 32022L2041 — Salários mínimos adequados — contexto

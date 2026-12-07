@@ -11,7 +11,7 @@ transpoe:
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1988-885806229
 eli: https://data.dre.pt/eli/dec-lei/352-a/1988/p/cons/20170821/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 352-A/88
@@ -27,10 +27,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1988-885806229
 
 ## Texto
-
-Decreto-Lei n.º 352-A/88
-
-de 3 de Outubro
 
 A legislação que criou a Zona Franca da Madeira autorizou, no seu âmbito institucional, o exercício de actividades industriais, comerciais e financeiras por parte das entidades que venham a ser licenciadas para aí operar nos termos regulamentados.
 

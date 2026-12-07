@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2018-117514514
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2018-117514568
 eli: https://data.dre.pt/eli/dec-lei/123/2018/p/cons/20200407/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 123/2018
@@ -29,10 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2018-117514568
 
 ## Texto
-
-Decreto-Lei n.º 123/2018
-
-de 28 de dezembro
 
 O Decreto-Lei n.º 111-B/2017, de 31 de agosto, alterou o Código dos Contratos Públicos (CCP), procedendo à transposição da Diretiva 2014/55/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa à faturação eletrónica nos contratos públicos.
 

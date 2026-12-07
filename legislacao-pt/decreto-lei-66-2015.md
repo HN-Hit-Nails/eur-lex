@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-67110669
 eli: https://data.dre.pt/eli/dec-lei/66/2015/p/cons/20200331/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 66/2015
@@ -29,10 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-67110669
 
 ## Texto
-
-Decreto-Lei n.º 66/2015
-
-de 29 de abril
 
 A publicação do Decreto n.º 14.463, de 3 de dezembro de 1927, veio pôr termo, em Portugal, a uma tradição já secular de proibição do jogo. Com efeito, dispunha o Código Civil de 1867, que «o contracto de jogo não é permitido como meio de adquirir». Ademais, também o Código Penal de 1886 criminalizava a atividade de exploração de jogo, a profissão de jogador e o jogo ocasional.
 

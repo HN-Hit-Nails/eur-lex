@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2005-235906
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34448575
 eli: https://data.dre.pt/eli/dec-lei/111/2005/p/cons/20110307/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 111/2005
@@ -50,17 +50,17 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-> Alterado pelo/a Artigo 64.º do/a Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29, em vigor a partir de 2006-06-30
-
-> Alterado pelo/a Artigo 23.º do/a Decreto-Lei n.º 125/2006 - Diário da República n.º 124/2006, Série I-A de 2006-06-29, em vigor a partir de 2006-07-14
-
-> Alterado pelo/a Artigo 21.º do/a Decreto-Lei n.º 318/2007 - Diário da República n.º 186/2007, Série I de 2007-09-26, em vigor a partir de 2007-09-27
-
-> Alterado pelo/a Artigo 48.º do/a Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, Suplemento n.º 1, Série I de 2008-12-30, em vigor a partir de 2008-12-31
+> Alterado pelo/a Artigo 7.º do/a Decreto-Lei n.º 33/2011 - Diário da República n.º 46/2011, Série I de 2011-03-07, em vigor a partir de 2011-04-06
 
 > Alterado pelo/a Artigo 7.º do/a Decreto-Lei n.º 99/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02, em vigor a partir de 2010-10-01
 
-> Alterado pelo/a Artigo 7.º do/a Decreto-Lei n.º 33/2011 - Diário da República n.º 46/2011, Série I de 2011-03-07, em vigor a partir de 2011-04-06
+> Alterado pelo/a Artigo 48.º do/a Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, Suplemento n.º 1, Série I de 2008-12-30, em vigor a partir de 2008-12-31
+
+> Alterado pelo/a Artigo 21.º do/a Decreto-Lei n.º 318/2007 - Diário da República n.º 186/2007, Série I de 2007-09-26, em vigor a partir de 2007-09-27
+
+> Alterado pelo/a Artigo 23.º do/a Decreto-Lei n.º 125/2006 - Diário da República n.º 124/2006, Série I-A de 2006-06-29, em vigor a partir de 2006-07-14
+
+> Alterado pelo/a Artigo 64.º do/a Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29, em vigor a partir de 2006-06-30
 
 ## Capítulo I — Regime especial de constituição imediata de sociedades
 

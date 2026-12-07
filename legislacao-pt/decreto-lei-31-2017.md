@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2017-106642830
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2017-156691473
 eli: https://data.dre.pt/eli/dec-lei/31/2017/p/cons/20210129/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 31/2017
@@ -29,10 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2017-156691473
 
 ## Texto
-
-Decreto-Lei n.º 31/2017
-
-de 22 de março
 
 O Decreto-Lei n.º 325/2007, de 28 de setembro, alterado pelo Decreto-Lei n.º 20/2009, de 19 de janeiro, estabelece as regras, em matéria de compatibilidade eletromagnética, relativas à colocação no mercado e entrada em serviço de equipamentos, incluindo aparelhos e instalações fixas, transpondo para a ordem jurídica interna a Diretiva n.º 2004/108/CE, do Parlamento Europeu e do Conselho, de 15 de dezembro, relativa à aproximação das legislações dos Estados-Membros respeitantes à compatibilidade eletromagnética, e que revoga a Diretiva n.º 89/336/CEE, do Conselho, de 3 de maio de 1989.
 

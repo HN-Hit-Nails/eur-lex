@@ -1,7 +1,7 @@
 ---
 celex: 32023R2831
 parte: contexto
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Regulamento 32023R2831 — Auxílios de minimis — contexto

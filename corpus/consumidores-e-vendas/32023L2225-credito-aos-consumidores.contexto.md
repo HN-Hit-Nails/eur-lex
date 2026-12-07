@@ -1,7 +1,7 @@
 ---
 celex: 32023L2225
 parte: contexto
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Diretiva 32023L2225 — Crédito aos consumidores — contexto

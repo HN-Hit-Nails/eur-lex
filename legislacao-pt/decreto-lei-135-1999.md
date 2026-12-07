@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1999-534640
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-107547988
 eli: https://data.dre.pt/eli/dec-lei/135/1999/p/cons/20240207/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 135/99
@@ -29,10 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-107547988
 
 ## Texto
-
-Decreto-Lei n.º 135/99
-
-de 22 de Abril
 
 As exigências das sociedades modernas e a afirmação de novos valores sociais têm conduzido, um pouco por todo o mundo, ao aprofundamento da complexidade das funções do Estado e à correspondente preocupação de defesa dos direitos dos cidadãos e respeito pelas suas necessidades face à Administração Pública.
 

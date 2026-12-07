@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2015-66041391
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-66756775
 eli: https://data.dre.pt/eli/dec-lei/1/2015/p/cons/20180802/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 1/2015
@@ -29,10 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-66756775
 
 ## Texto
-
-Decreto-Lei n.º 1/2015
-
-de 6 de janeiro
 
 Da entrada em vigor da Lei n.º 67/2013, de 28 de agosto, que aprova a lei-quadro das entidades administrativas independentes com funções de regulação da atividade económica dos setores privado, público e cooperativo, doravante designada por lei-quadro das entidades reguladoras, resulta que os estatutos das entidades reguladoras existentes sejam adaptados por decreto-lei ao disposto na referida lei-quadro.
 

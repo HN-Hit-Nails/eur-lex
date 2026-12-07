@@ -7,8 +7,6 @@ sumario: No uso da autorização legislativa concedida pela Lei n.º 26/2007, de
 vigencia_dre: VIGENTE
 texto: consolidado (DRE)
 versao_consolidada_de: '2026-08-06'
-versoes_futuras:
-- '2026-12-01'
 transpoe:
 - 32015L0849
 - 32020L1828
@@ -16,7 +14,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2008-247448
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34454975
 eli: https://data.dre.pt/eli/dec-lei/34/2008/p/cons/20260806/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 34/2008
@@ -28,8 +26,6 @@ obtido_em: '2026-11-30'
 **Texto:** versão consolidada do DRE, última alteração considerada em 2026-08-06. As linhas `> Alterado pelo/a …` indicam a origem de cada redacção.
 
 > Aviso do DRE: a edição eletrónica do Diário da República faz fé plena; o texto consolidado é produzido pela INCM "ainda que sem valor legal". Para efeitos legais, confirmar no ato original e nos diplomas que o alteraram.
-
-**Atenção:** há redacções com entrada em vigor futura (2026-12-01).
 
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34454975
 

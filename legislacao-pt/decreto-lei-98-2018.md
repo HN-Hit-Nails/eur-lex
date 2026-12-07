@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2018-117128624
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2018-117133383
 eli: https://data.dre.pt/eli/dec-lei/98/2018/p/cons/20190124/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 98/2018
@@ -29,10 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2018-117133383
 
 ## Texto
-
-Decreto-Lei n.º 98/2018
-
-de 27 de novembro
 
 O XXI Governo Constitucional reconhece que as autarquias locais são a estrutura fundamental para a gestão de serviços públicos numa dimensão de proximidade. Assim, pretende reforçar as competências dos municípios, numa lógica de descentralização e de subsidiariedade, tendo consagrado no respetivo Programa do Governo o alargamento da sua participação nos diversos domínios de atuação do Estado.
 

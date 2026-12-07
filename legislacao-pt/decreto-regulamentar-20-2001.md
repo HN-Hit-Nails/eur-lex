@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/20-2001-53
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2001-107689240
 eli: https://data.dre.pt/eli/decregul/20/2001/p/cons/20051230/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto Regulamentar n.º 20/2001
@@ -29,10 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2001-107689240
 
 ## Texto
-
-Decreto Regulamentar n.º 20/2001
-
-de 22 de Dezembro
 
 As carreiras de inspecção superior e de inspecção do grupo de pessoal técnico de inspecção do quadro do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho (IDICT) regem-se actualmente pelo Decreto-Lei n.º 219/93, de 16 de Junho, e pelo Decreto Regulamentar n.º 3/2000, de 21 de Março.
 

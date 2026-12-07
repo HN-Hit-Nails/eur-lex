@@ -1,7 +1,7 @@
 ---
 celex: 32014L0030
 parte: contexto
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Diretiva 32014L0030 — Compatibilidade eletromagnética — contexto

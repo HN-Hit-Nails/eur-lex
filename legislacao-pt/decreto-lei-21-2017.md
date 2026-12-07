@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2017-106499601
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2017-156691427
 eli: https://data.dre.pt/eli/dec-lei/21/2017/p/cons/20210129/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 21/2017
@@ -29,10 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2017-156691427
 
 ## Texto
-
-Decreto-Lei n.º 21/2017
-
-de 21 de fevereiro
 
 O presente decreto-lei estabelece as regras aplicáveis à disponibilização no mercado de material elétrico destinado a ser utilizado dentro de certos limites de tensão, procedendo à transposição para a ordem jurídica interna da Diretiva n.º 2014/35/UE, do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014.
 

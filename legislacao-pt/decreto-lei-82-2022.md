@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2022-204379872
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-206867079
 eli: https://data.dre.pt/eli/dec-lei/82/2022/p/cons/20230202/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 82/2022
@@ -29,12 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-206867079
 
 ## Texto
-
-Decreto-Lei n.º 82/2022
-
-de 6 de dezembro
-
-Sumário: Transpõe a Diretiva (UE) 2019/882, relativa aos requisitos de acessibilidade de produtos e serviços.
 
 A Convenção sobre os Direitos das Pessoas com Deficiência, adotada na Assembleia Geral das Nações Unidas, em Nova Iorque, no dia 30 de março de 2007, aprovada pela Resolução da Assembleia da República n.º 56/2009, de 30 de julho, e ratificada pelo Decreto do Presidente da República n.º 71/2009, de 30 de julho, exige dos Estados subscritores um compromisso com políticas públicas que garantam medidas apropriadas para assegurar que pessoas com deficiência tenham acesso, em condições de igualdade com os demais, ao ambiente físico, aos transportes, à informação e às comunicações, incluindo as tecnologias e os sistemas de informação e comunicação, e a outras instalações e serviços abertos ou prestados ao público, tanto nas áreas urbanas como nas áreas rurais.
 

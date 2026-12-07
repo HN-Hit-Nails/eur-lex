@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-74116268
 eli: https://data.dre.pt/eli/dec-lei/201/2015/p/cons/20250310/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 201/2015
@@ -29,10 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-74116268
 
 ## Texto
-
-Decreto-Lei n.º 201/2015
-
-de 17 de setembro
 
 Com a publicação do Decreto-Lei n.º 191/99, de 5 de junho, alterado pelas Leis n.os 3-B/2000, de 4 de abril, e 107-B/2003, de 31 de dezembro, foi aprovado o Regime da Tesouraria do Estado (RTE) com o objetivo de centralizar os fundos públicos na tesouraria do Estado e otimizar a gestão global e integrada dos mesmos, sendo condição necessária para assegurar elevados níveis de economicidade na sua utilização.
 

@@ -11,7 +11,7 @@ transpoe:
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1989-137808769
 eli: https://data.dre.pt/eli/dec-lei/383/1989/p/cons/20010424/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 383/89
@@ -27,10 +27,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1989-137808769
 
 ## Texto
-
-Decreto-Lei n.º 383/89
-
-de 6 de Novembro
 
 O presente diploma transpõe para a ordem jurídica interna a Directiva n.º 85/374/CEE, do Conselho, de 25 de Julho de 1985, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados membros em matéria da responsabilidade decorrente de produtos defeituosos.
 

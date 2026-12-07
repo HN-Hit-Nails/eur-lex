@@ -14,7 +14,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-119662485
 eli: https://data.dre.pt/eli/dec-lei/28/2019/p/cons/20250327/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 28/2019
@@ -30,10 +30,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-119662485
 
 ## Texto
-
-Decreto-Lei n.º 28/2019
-
-de 15 de fevereiro
 
 O presente decreto-lei tem como objetivos essenciais promover a simplificação legislativa e conferir uma maior segurança jurídica aos contribuintes, consolidando e atualizando legislação dispersa relativa ao processamento de faturas e de outros documentos fiscalmente relevantes, bem como harmonizando regras divergentes em matéria de conservação de documentos para efeitos de imposto sobre o valor acrescentado (IVA), de imposto sobre o rendimento das pessoas coletivas (IRC) e de imposto sobre o rendimento das pessoas singulares (IRS).
 

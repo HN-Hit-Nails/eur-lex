@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-1994-269401
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1994-915234353
 eli: https://data.dre.pt/eli/dec-lei/149/1994/p/cons/20170821/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 149/94
@@ -29,10 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1994-915234353
 
 ## Texto
-
-Decreto-Lei n.º 149/94
-
-de 25 de Maio
 
 O Decreto-Lei n.º 352-A/88, de 3 de Outubro, instituiu, no âmbito da Zona Franca da Madeira, a figura do trust apenas destinado a actividades off-shore.
 

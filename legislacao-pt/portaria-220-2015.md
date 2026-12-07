@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/portaria/220-2015-69866634
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-70481425
 eli: https://data.dre.pt/eli/port/220/2015/p/cons/20250217/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Portaria n.º 220/2015
@@ -29,10 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-70481425
 
 ## Texto
-
-Portaria n.º 220/2015
-
-de 24 de julho
 
 Na sequência da publicação do Decreto-Lei n.º 98/2015, de 2 de junho, que transpôs a Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, os Decretos-Leis n.os 158/2009, de 13 de julho, e 36-A/2011, de 9 de março, foram objeto de alterações substanciais, implicando a revisão dos modelos de demonstrações financeiras neles previstos.
 

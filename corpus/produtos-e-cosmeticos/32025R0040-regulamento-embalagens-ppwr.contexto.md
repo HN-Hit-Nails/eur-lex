@@ -1,7 +1,7 @@
 ---
 celex: 32025R0040
 parte: contexto
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Regulamento 32025R0040 — Regulamento Embalagens (PPWR) — contexto

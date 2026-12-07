@@ -1,7 +1,7 @@
 ---
 celex: 32023R1542
 parte: contexto
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Regulamento 32023R1542 — Regulamento Baterias — contexto

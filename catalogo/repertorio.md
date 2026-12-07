@@ -6,12 +6,12 @@ Classificação oficial do EUR-Lex ("Repertório da legislação em vigor"), tr�
 awk -F'\t' '$5 ~ /(^| )13\.30\.16/' catalogo/legislacao-em-vigor.tsv | cut -f1,2,6
 ```
 
-- `01` Questões gerais, institucionais e financeiras — 2849 actos
+- `01` Questões gerais, institucionais e financeiras — 2851 actos
   - `01.07` Estatísticas — 129 actos
   - `01.10` Princípios, objetivos e competências consagrados nos tratados — 152 actos
   - `01.20` Disposições gerais — 54 actos
   - `01.30` Âmbito dos tratados — 20 actos
-  - `01.40` Disposições institucionais — 1621 actos
+  - `01.40` Disposições institucionais — 1622 actos
     - `01.40.10` Questões gerais — 149 actos
     - `01.40.20` Parlamento — 62 actos
     - `01.40.30` Conselho — 63 actos
@@ -20,13 +20,13 @@ awk -F'\t' '$5 ~ /(^| )13\.30\.16/' catalogo/legislacao-em-vigor.tsv | cut -f1,2
     - `01.40.60` Tribunal de Contas — 26 actos
     - `01.40.65` Comité das Regiões Europeu — 63 actos
     - `01.40.70` Comité Económico e Social — 17 actos
-    - `01.40.75` Banco Central Europeu — 179 actos
+    - `01.40.75` Banco Central Europeu — 180 actos
     - `01.40.80` Banco Europeu de Investimento — 36 actos
     - `01.40.85` Instituto Monetário Europeu — 7 actos
     - `01.40.90` Comité Consultivo CECA — 16 actos
     - `01.40.95` Sistema Europeu de Bancos Centrais — 137 actos
   - `01.50` Administração e estatuto do pessoal — 267 actos
-  - `01.60` Disposições financeiras e orçamentais — 721 actos
+  - `01.60` Disposições financeiras e orçamentais — 722 actos
     - `01.60.10` Unidade de conta — 1 acto
     - `01.60.20` Orçamento — 284 actos
     - `01.60.30` Recursos próprios — 117 actos
@@ -65,7 +65,7 @@ awk -F'\t' '$5 ~ /(^| )13\.30\.16/' catalogo/legislacao-em-vigor.tsv | cut -f1,2
     - `02.60.10` Resolução de litígios — 0 actos
     - `02.60.20` Prevenção das infrações ao direito comunitário — 29 actos
   - `02.70` Cooperação aduaneira internacional — 114 actos
-- `03` Agricultura — 8322 actos
+- `03` Agricultura — 8312 actos
   - `03.05` Questões gerais — 405 actos
   - `03.07` Estatísticas — 115 actos
   - `03.10` Disposições de base — 197 actos
@@ -87,10 +87,10 @@ awk -F'\t' '$5 ~ /(^| )13\.30\.16/' catalogo/legislacao-em-vigor.tsv | cut -f1,2
   - `03.40` Medidas monetárias — 110 actos
     - `03.40.10` Fixação de montantes compensatórios — 10 actos
     - `03.40.20` Outras medidas monetárias — 94 actos
-  - `03.50` Aproximação das legislações e medidas sanitárias — 5151 actos
-    - `03.50.10` Alimentos para animais — 1134 actos
-    - `03.50.20` Fitossanidade — 1743 actos
-    - `03.50.30` Saúde animal e zootecnia — 2059 actos
+  - `03.50` Aproximação das legislações e medidas sanitárias — 5141 actos
+    - `03.50.10` Alimentos para animais — 1120 actos
+    - `03.50.20` Fitossanidade — 1744 actos
+    - `03.50.30` Saúde animal e zootecnia — 2062 actos
     - `03.50.40` Sementes e propágulos — 275 actos
   - `03.60` Produtos objeto de uma organização de mercado — 1692 actos
     - `03.60.05` Disposições que abrangem várias organizações de mercado — 178 actos
@@ -122,24 +122,24 @@ awk -F'\t' '$5 ~ /(^| )13\.30\.16/' catalogo/legislacao-em-vigor.tsv | cut -f1,2
     - `03.70.60` Algodão — 11 actos
     - `03.70.70` Outros produtos agrícolas — 1 acto
   - `03.80` Acordos com países terceiros — 165 actos
-- `04` Pescas — 1226 actos
+- `04` Pescas — 1227 actos
   - `04.05` Questões gerais, abastecimento e investigação — 24 actos
   - `04.07` Estatísticas — 9 actos
-  - `04.10` Política comum das pescas — 774 actos
+  - `04.10` Política comum das pescas — 775 actos
     - `04.10.10` Ações estruturais — 65 actos
     - `04.10.20` Organização de mercado — 94 actos
-    - `04.10.30` Conservação dos recursos — 551 actos
+    - `04.10.30` Conservação dos recursos — 552 actos
     - `04.10.40` Auxílios estatais — 14 actos
   - `04.20` Relações externas — 445 actos
     - `04.20.10` Relações multilaterais — 83 actos
     - `04.20.20` Acordos com países terceiros — 346 actos
-- `05` Livre circulação dos trabalhadores e política social — 1162 actos
+- `05` Livre circulação dos trabalhadores e política social — 1165 actos
   - `05.07` Estatísticas — 123 actos
   - `05.10` Livre de circulação dos trabalhadores — 56 actos
-  - `05.20` Política social — 1026 actos
+  - `05.20` Política social — 1029 actos
     - `05.20.05` Disposições sociais gerais — 158 actos
     - `05.20.10` Fundo Social Europeu (FSE) — 25 actos
-    - `05.20.20` Condições de trabalho — 226 actos
+    - `05.20.20` Condições de trabalho — 228 actos
     - `05.20.30` Emprego e desemprego — 409 actos
     - `05.20.40` Segurança social — 194 actos
     - `05.20.50` Aproximação de certas disposições sociais — 37 actos
@@ -159,7 +159,7 @@ awk -F'\t' '$5 ~ /(^| )13\.30\.16/' catalogo/legislacao-em-vigor.tsv | cut -f1,2
     - `06.30.30` contratos públicos de fornecimento — 9 actos
     - `06.30.40` Contratos públicos de serviços — 8 actos
     - `06.30.50` Outros contratos públicos — 13 actos
-- `07` Política dos transportes — 1778 actos
+- `07` Política dos transportes — 1777 actos
   - `07.05` Questões gerais — 45 actos
   - `07.07` Estatísticas — 21 actos
   - `07.10` Infraestrutura de transportes — 89 actos
@@ -179,84 +179,84 @@ awk -F'\t' '$5 ~ /(^| )13\.30\.16/' catalogo/legislacao-em-vigor.tsv | cut -f1,2
     - `07.30.30` Segurança no mar — 138 actos
     - `07.30.40` Harmonização estrutural — 52 actos
     - `07.30.50` Relações internacionais — 45 actos
-  - `07.40` Transportes aéreos — 785 actos
+  - `07.40` Transportes aéreos — 784 actos
     - `07.40.10` Regras de concorrência — 18 actos
-    - `07.40.20` Funcionamento do mercado — 236 actos
-    - `07.40.30` Segurança aérea — 327 actos
+    - `07.40.20` Funcionamento do mercado — 234 actos
+    - `07.40.30` Segurança aérea — 328 actos
     - `07.40.40` Harmonização estrutural — 8 actos
     - `07.40.50` Relações internacionais — 243 actos
-- `08` Política da concorrência — 11672 actos
+- `08` Política da concorrência — 11680 actos
   - `08.10` Princípios de concorrência — 57 actos
   - `08.20` Práticas restritivas — 328 actos
     - `08.20.10` Acordos proibidos — 202 actos
     - `08.20.20` Acordos autorizados, isenções e certificados negativos — 84 actos
     - `08.20.30` Procedimentos de controlo — 27 actos
   - `08.30` Posições dominantes — 72 actos
-  - `08.40` Concentrações — 9717 actos
+  - `08.40` Concentrações — 9725 actos
   - `08.50` Aplicação das regras de concorrência às empresas públicas — 20 actos
   - `08.60` Auxílios estatais e outras subvenções — 1495 actos
   - `08.70` Práticas de dumping intracomunitário — 3 actos
   - `08.80` Obrigações das empresas — 7 actos
   - `08.90` Monopólios nacionais de caráter comercial — 8 actos
-- `09` Fiscalidade — 510 actos
+- `09` Fiscalidade — 509 actos
   - `09.10` Questões gerais — 16 actos
   - `09.20` Impostos diretos — 62 actos
     - `09.20.10` Imposto sobre o rendimento — 4 actos
     - `09.20.20` Imposto sobre as sociedades — 15 actos
     - `09.20.30` Eliminação da dupla tributação — 50 actos
-  - `09.30` Impostos indiretos — 378 actos
+  - `09.30` Impostos indiretos — 377 actos
     - `09.30.10` Imposto sobre o volume de negócios/IVA — 283 actos
-    - `09.30.20` Impostos especiais de consumo — 87 actos
+    - `09.30.20` Impostos especiais de consumo — 86 actos
     - `09.30.30` Impostos sobre o capital e a transações de títulos — 1 acto
     - `09.30.40` Isenções fiscais aplicáveis aos particulares — 6 actos
   - `09.40` Outros impostos — 13 actos
   - `09.50` Luta contra a fraude e a evasão fiscal — 71 actos
-- `10` Política económica e monetária e livre circulação de capitais — 1345 actos
+- `10` Política económica e monetária e livre circulação de capitais — 1347 actos
   - `10.07` Estatísticas — 74 actos
   - `10.10` Questões gerais — 7 actos
-  - `10.20` Política monetária — 261 actos
+  - `10.20` Política monetária — 263 actos
     - `10.20.10` Disposições institucionais monetárias — 66 actos
     - `10.20.20` Instrumentos diretos da política monetária — 52 actos
     - `10.20.30` Instrumentos indiretos da política monetária — 54 actos
-  - `10.30` Política económica — 968 actos
+  - `10.30` Política económica — 970 actos
     - `10.30.10` Disposições institucionais económicas — 59 actos
     - `10.30.20` Instrumentos de política económica — 214 actos
-    - `10.30.30` União económica e monetária — 608 actos
+    - `10.30.30` União económica e monetária — 610 actos
   - `10.40` Livre circulação de capitais — 142 actos
-- `11` Relações externas — 14929 actos
+- `11` Relações externas — 14938 actos
   - `11.10` Questões gerais — 17 actos
   - `11.20` Cooperação política europeia — 12 actos
-  - `11.30` Relações multilaterais — 1566 actos
+  - `11.30` Relações multilaterais — 1569 actos
     - `11.30.10` Relações no âmbito do Acordo Geral sobre Pautas Aduaneiras e Comércio (GATT) — 292 actos
     - `11.30.20` Acordos internacionais sobre produtos de base — 103 actos
     - `11.30.30` Cooperação aduaneira multilateral — 71 actos
-    - `11.30.40` Cooperação com organizações internacionais e com organizações não governamentais — 529 actos
+    - `11.30.40` Cooperação com organizações internacionais e com organizações não governamentais — 531 actos
     - `11.30.50` Cooperação multilateral no domínio dos transportes — 142 actos
-    - `11.30.60` Cooperação multilateral para a proteção do ambiente, da fauna e da flora selvagens e dos recursos naturais — 291 actos
+    - `11.30.60` Cooperação multilateral para a proteção do ambiente, da fauna e da flora selvagens e dos recursos naturais — 292 actos
     - `11.30.70` Outros domínios de cooperação multilateral — 188 actos
-  - `11.40` Acordos bilaterais com países terceiros — 11538 actos
+  - `11.40` Acordos bilaterais com países terceiros — 11540 actos
     - `11.40.10` Países europeus — 9515 actos
     - `11.40.20` Próximo e Médio Oriente — 201 actos
     - `11.40.30` Grupo de Estados de África, das Caraíbas e do Pacífico (ACP) — 513 actos
     - `11.40.40` América do Norte — 331 actos
-    - `11.40.50` América Central e América Latina — 343 actos
+    - `11.40.50` América Central e América Latina — 344 actos
     - `11.40.60` Países da Ásia — 531 actos
-    - `11.40.70` Países da Oceânia — 116 actos
+    - `11.40.70` Países da Oceânia — 117 actos
   - `11.50` Ações a favor dos países em transição — 266 actos
     - `11.50.10` Banco Europeu para a Reconstrução e Desenvolvimento — 10 actos
     - `11.50.20` Assistência financeira e económica — 151 actos
     - `11.50.30` Medidas de ajuda específicas — 60 actos
-  - `11.60` Política comercial — 1649 actos
+  - `11.60` Política comercial — 1654 actos
     - `11.60.10` Questões gerais — 42 actos
     - `11.60.20` Prorrogação ou renovação de acordos com países de comércio de Estado — 2 actos
-    - `11.60.30` Regimes de trocas comerciais — 566 actos
-    - `11.60.40` Defesa comercial — 943 actos
+    - `11.60.30` Regimes de trocas comerciais — 570 actos
+    - `11.60.40` Defesa comercial — 944 actos
     - `11.60.50` Outras medidas de política comercial — 89 actos
     - `11.60.60` Estatísticas do comércio externo (Nimexe) — 0 actos
-  - `11.70` Política de desenvolvimento — 376 actos
+  - `11.70` Política de desenvolvimento — 378 actos
     - `11.70.10` Questões gerais — 41 actos
     - `11.70.20` Ajuda aos países em desenvolvimento — 229 actos
-    - `11.70.30` Sistema de preferências generalizadas — 53 actos
+    - `11.70.30` Sistema de preferências generalizadas — 55 actos
     - `11.70.40` Associações — 72 actos
 - `12` Energia — 708 actos
   - `12.07` Estatísticas — 19 actos
@@ -280,11 +280,11 @@ awk -F'\t' '$5 ~ /(^| )13\.30\.16/' catalogo/legislacao-em-vigor.tsv | cut -f1,2
     - `12.50.20` Comércio intracomunitário — 1 acto
     - `12.50.30` Outras medidas relativas ao petróleo ou ao gás — 27 actos
   - `12.60` Outras fontes de energia — 49 actos
-- `13` Política industrial e mercado interno — 4561 actos
-  - `13.10` Política industrial: aspetos gerais, programas, estatísticas e investigação — 277 actos
+- `13` Política industrial e mercado interno — 4552 actos
+  - `13.10` Política industrial: aspetos gerais, programas, estatísticas e investigação — 278 actos
     - `13.10.10` Questões gerais — 33 actos
     - `13.10.20` Programas e estatísticas — 89 actos
-    - `13.10.30` Investigação e desenvolvimento tecnológico — 153 actos
+    - `13.10.30` Investigação e desenvolvimento tecnológico — 154 actos
   - `13.20` Política industrial: intervenções setoriais — 719 actos
     - `13.20.10` Indústria siderúrgica — 72 actos
     - `13.20.20` Construção naval — 12 actos
@@ -293,19 +293,19 @@ awk -F'\t' '$5 ~ /(^| )13\.30\.16/' catalogo/legislacao-em-vigor.tsv | cut -f1,2
     - `13.20.50` Couro, peles, calçado — 0 actos
     - `13.20.60` Tecnologias da informação, telecomunicações e processamento de dados — 558 actos
     - `13.20.70` Outros setores industriais — 41 actos
-  - `13.30` Mercado interno: aproximação das legislações — 3490 actos
+  - `13.30` Mercado interno: aproximação das legislações — 3480 actos
     - `13.30.05` Questões gerais, programas — 54 actos
     - `13.30.10` Veículos a motor — 363 actos
     - `13.30.11` Tratores agrícolas e florestais — 24 actos
     - `13.30.12` Metrologia — 19 actos
     - `13.30.13` Material elétrico — 36 actos
-    - `13.30.14` Produtos alimentares — 1274 actos
+    - `13.30.14` Produtos alimentares — 1260 actos
     - `13.30.15` Especialidades farmacêuticas — 116 actos
     - `13.30.16` Cosméticos — 70 actos
     - `13.30.17` Têxteis — 7 actos
-    - `13.30.18` Substâncias perigosas — 179 actos
+    - `13.30.18` Substâncias perigosas — 181 actos
     - `13.30.19` Fertilizantes — 32 actos
-    - `13.30.99` Outros setores de aproximação das legislações — 1326 actos
+    - `13.30.99` Outros setores de aproximação das legislações — 1328 actos
   - `13.40` Mercado interno: política das empresas — 60 actos
   - `13.50` Diversos — 0 actos
   - `13.60` Redes transeuropeias — 87 actos
@@ -320,27 +320,27 @@ awk -F'\t' '$5 ~ /(^| )13\.30\.16/' catalogo/legislacao-em-vigor.tsv | cut -f1,2
     - `14.40.30` Empréstimos comunitários — 0 actos
   - `14.50` Coordenação dos instrumentos estruturais — 389 actos
   - `14.60` Fundo de Coesão Económica e Social — 11 actos
-- `15` Ambiente, consumidores e proteção da saúde — 5645 actos
+- `15` Ambiente, consumidores e proteção da saúde — 5647 actos
   - `15.07` Estatísticas — 40 actos
-  - `15.10` Ambiente — 1883 actos
+  - `15.10` Ambiente — 1891 actos
     - `15.10.10` Princípios gerais e programas — 193 actos
-    - `15.10.20` Poluição e efeitos nocivos — 1238 actos
+    - `15.10.20` Poluição e efeitos nocivos — 1246 actos
     - `15.10.30` Espaço, ambiente e recursos naturais — 326 actos
     - `15.10.40` Cooperação internacional — 192 actos
-  - `15.20` Consumidores — 3406 actos
+  - `15.20` Consumidores — 3400 actos
     - `15.20.10` Questões gerais — 15 actos
-    - `15.20.20` Informação, educação e representação dos consumidores — 2424 actos
-    - `15.20.30` Proteção da saúde e da segurança — 862 actos
+    - `15.20.20` Informação, educação e representação dos consumidores — 2432 actos
+    - `15.20.30` Proteção da saúde e da segurança — 848 actos
     - `15.20.40` Proteção dos interesses económicos — 112 actos
   - `15.30` Proteção da saúde — 432 actos
   - `15.40` Proteção dos animais — 52 actos
-- `16` Ciência, Informação, Educação e Cultura — 769 actos
+- `16` Ciência, Informação, Educação e Cultura — 770 actos
   - `16.01` Questões gerais — 2 actos
   - `16.07` Estatísticas — 12 actos
   - `16.10` Ciência — 165 actos
     - `16.10.10` Princípios gerais — 33 actos
     - `16.10.20` Áreas de investigação — 124 actos
-  - `16.20` Divulgação da informação — 272 actos
+  - `16.20` Divulgação da informação — 273 actos
   - `16.30` Educação e formação — 238 actos
   - `16.40` Cultura — 124 actos
 - `17` Legislação aplicável às empresas — 223 actos
@@ -350,13 +350,13 @@ awk -F'\t' '$5 ~ /(^| )13\.30\.16/' catalogo/legislacao-em-vigor.tsv | cut -f1,2
   - `17.30` Direito económico e comercial — 18 actos
     - `17.30.10` Procedimentos comerciais — 1 acto
     - `17.30.20` Outras disposições económicas e comerciais — 16 actos
-- `18` Política Externa e de Segurança Comum — 3950 actos
-- `19` Espaço de liberdade, segurança e justiça — 1463 actos
+- `18` Política Externa e de Segurança Comum — 3956 actos
+- `19` Espaço de liberdade, segurança e justiça — 1464 actos
   - `19.01` Questões gerais — 31 actos
-  - `19.10` Livre circulação das pessoas — 755 actos
+  - `19.10` Livre circulação das pessoas — 756 actos
     - `19.10.10` Supressão dos controlos nas fronteiras internas — 92 actos
     - `19.10.20` Passagem das fronteiras externas — 381 actos
-    - `19.10.30` Política de asilo — 128 actos
+    - `19.10.30` Política de asilo — 129 actos
     - `19.10.40` Imigração e direitos dos cidadãos de países terceiros — 103 actos
   - `19.20` Cooperação judiciária em matéria civil — 158 actos
   - `19.30` Cooperação policial e judiciária em matéria penal e aduaneira — 492 actos

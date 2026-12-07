@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2011-279439
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-67114221
 eli: https://data.dre.pt/eli/dec-lei/31/2011/p/cons/20150429/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 31/2011
@@ -29,8 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-67114221
 
 ## Texto
-
-Decreto-Lei n.º 31/2011
 
 de 4 de Março
 

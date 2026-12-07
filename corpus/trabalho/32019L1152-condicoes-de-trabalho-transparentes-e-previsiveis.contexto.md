@@ -1,7 +1,7 @@
 ---
 celex: 32019L1152
 parte: contexto
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Diretiva 32019L1152 — Condições de trabalho transparentes e previsíveis — contexto

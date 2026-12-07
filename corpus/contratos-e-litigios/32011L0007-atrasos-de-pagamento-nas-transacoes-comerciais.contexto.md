@@ -1,7 +1,7 @@
 ---
 celex: 32011L0007
 parte: contexto
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Diretiva 32011L0007 — Atrasos de pagamento nas transações comerciais — contexto

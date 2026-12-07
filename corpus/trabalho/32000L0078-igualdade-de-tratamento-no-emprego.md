@@ -23,7 +23,7 @@ repertorio:
 url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32000L0078
 lingua: pt
 fonte: cellar:text/html
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Diretiva 32000L0078 — Igualdade de tratamento no emprego

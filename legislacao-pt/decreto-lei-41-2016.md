@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2016-105703328
 eli: https://data.dre.pt/eli/dec-lei/41/2016/p/cons/20170818/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 41/2016
@@ -29,10 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2016-105703328
 
 ## Texto
-
-Decreto-Lei n.º 41/2016
-
-de 1 de agosto
 
 A Lei n.º 7-A/2016, de 30 de março, que aprovou o Orçamento do Estado para 2016 (Lei do Orçamento do Estado), acautelou a possibilidade de se proceder a um conjunto de alterações de natureza tributária por via de decreto-lei.
 

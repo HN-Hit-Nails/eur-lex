@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-1992-522994
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1992-114658345
 eli: https://data.dre.pt/eli/dec-lei/90/1992/p/cons/20190514/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 90/92
@@ -29,10 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1992-114658345
 
 ## Texto
-
-Decreto-Lei n.º 90/92
-
-de 21 de Maio
 
 Em cumprimento da estatuição contida no artigo 95.º da Constituição, foi publicada a Lei n.º 108/91, de 17 de Agosto, onde se determinou a natureza e as competências do Conselho Económico e Social.
 

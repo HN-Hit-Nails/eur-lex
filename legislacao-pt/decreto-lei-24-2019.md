@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2019-118950630
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-118894370
 eli: https://data.dre.pt/eli/dec-lei/24/2019/p/cons/20240403/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 24/2019
@@ -29,10 +29,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-118894370
 
 ## Texto
-
-Decreto-Lei n.º 24/2019
-
-de 1 de fevereiro
 
 O presente decreto-lei procede à segunda fase de transposição para a ordem jurídica interna da Diretiva n.º 2012/17/UE, do Parlamento Europeu e do Conselho, de 13 de junho de 2012, que alterou a Diretiva n.º 89/666/CEE, do Conselho, e as Diretivas n.os 2005/56/CE e 2009/101/CE, do Parlamento Europeu e do Conselho, no que respeita à interconexão dos registos centrais, dos registos comerciais e dos registos das sociedades, cujas disposições foram codificadas na Diretiva n.º 2017/1132, do Parlamento Europeu e do Conselho, de 14 de junho, relativa a determinados aspetos do direito das sociedades. Neste sentido, altera-se o Código do Registo Comercial, aprovado pelo Decreto-Lei n.º 403/86, de 3 de dezembro, e legislação conexa.
 

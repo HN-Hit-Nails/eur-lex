@@ -1,7 +1,7 @@
 ---
 celex: 32012L0019
 parte: contexto
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Diretiva 32012L0019 — REEE (resíduos de equipamentos elétricos) — contexto

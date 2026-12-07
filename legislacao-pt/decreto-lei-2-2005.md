@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2005-457217
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34504775
 eli: https://data.dre.pt/eli/dec-lei/2/2005/p/cons/20060329/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 2/2005
@@ -72,9 +72,9 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-> Alterado pelo/a Declaração de Rectificação n.º 6/2005 - Diário da República n.º 34/2005, Série I-A de 2005-02-17, em vigor a partir de 2005-01-05
-
 > Alterado pelo/a Artigo 64.º do/a Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29, em vigor a partir de 2006-06-30
+
+> Alterado pelo/a Declaração de Rectificação n.º 6/2005 - Diário da República n.º 34/2005, Série I-A de 2005-02-17, em vigor a partir de 2005-01-05
 
 ### Artigo 1.º — Aprovação do regime aplicável às sociedades anónimas europeias
 

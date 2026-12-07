@@ -1,7 +1,7 @@
 ---
 celex: 32018R0302
 parte: contexto
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Regulamento 32018R0302 — Regulamento Bloqueio Geográfico — contexto

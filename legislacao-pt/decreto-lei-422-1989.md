@@ -11,7 +11,7 @@ transpoe:
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1989-67109378
 eli: https://data.dre.pt/eli/dec-lei/422/1989/p/cons/20210129/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-11-30'
+obtido_em: '2026-12-07'
 ---
 
 # Decreto-Lei n.º 422/89
@@ -27,10 +27,6 @@ obtido_em: '2026-11-30'
 **DRE:** https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1989-67109378
 
 ## Texto
-
-Decreto-Lei n.º 422/89
-
-de 2 de Dezembro
 
 A disciplina actual do jogo consagra algumas soluções que carecem ser adaptadas às alterações de natureza sócio-económica verificadas nos últimos anos e, fundamentalmente, à função turística que o jogo é chamado a desempenhar, designadamente como factor favorável à criação e ao desenvolvimento de áreas turísticas.
 
