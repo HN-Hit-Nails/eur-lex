@@ -1,7 +1,7 @@
 ---
 celex: 32024R1781
 parte: contexto
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Regulamento 32024R1781 — Regulamento Conceção Ecológica (ESPR) — contexto

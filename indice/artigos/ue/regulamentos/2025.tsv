@@ -2186,11 +2186,10 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32025R0523	Artigo 1.º		48	50	34	ue/regulamentos/2025/32025R0523.md
 32025R0523	Artigo 2.º		52	72	366	ue/regulamentos/2025/32025R0523.md
 32025R0523	ANEXO	Resumo das características do produto para uma família de produtos biocidas (SPC BPF)	74	1538	20062	ue/regulamentos/2025/32025R0523.md
-32025R0524	Preâmbulo		18	52	1479	ue/regulamentos/2025/32025R0524.md
-32025R0524	Artigo 1.º		56	60	135	ue/regulamentos/2025/32025R0524.md
-32025R0524	Artigo 2.º		62	80	272	ue/regulamentos/2025/32025R0524.md
-32025R0524	ANEXO I	TERMOS E CONDIÇÕES (EU-0029289-0000)	82	86	122	ue/regulamentos/2025/32025R0524.md
-32025R0524	ANEXO II	RESUMO DAS CARACTERÍSTICAS DO PRODUTO PARA UMA FAMÍLIA DE PRODUTOS BIOCIDAS (SPC BPF)	88	2047	29457	ue/regulamentos/2025/32025R0524.md
+32025R0524	Artigo 1.º		28	32	135	ue/regulamentos/2025/32025R0524.md
+32025R0524	Artigo 2.º		34	38	64	ue/regulamentos/2025/32025R0524.md
+32025R0524	ANEXO I	TERMOS E CONDIÇÕES (EU-0029289-0000)	40	46	123	ue/regulamentos/2025/32025R0524.md
+32025R0524	ANEXO II	RESUMO DAS CARACTERÍSTICAS DO PRODUTO PARA UMA FAMÍLIA DE PRODUTOS BIOCIDAS (SPC BPF)	48	2120	32745	ue/regulamentos/2025/32025R0524.md
 32025R0527	Preâmbulo		18	36	281	ue/regulamentos/2025/32025R0527.md
 32025R0527	Artigo 1.º		42	44	31	ue/regulamentos/2025/32025R0527.md
 32025R0527	Artigo 2.º		46	62	153	ue/regulamentos/2025/32025R0527.md
@@ -2806,19 +2805,19 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32025R0846	Artigo 4.º	Obrigações dos utilizadores caso o processo de correspondência de identidade não seja bem-sucedido	112	134	611	ue/regulamentos/2025/32025R0846.md
 32025R0846	Artigo 5.º	Obrigações dos utilizadores após a conclusão do processo de correspondência de identidade	136	150	409	ue/regulamentos/2025/32025R0846.md
 32025R0846	Artigo 6.º	Entrada em vigor	152	186	801	ue/regulamentos/2025/32025R0846.md
-32025R0847	Preâmbulo		18	56	2646	ue/regulamentos/2025/32025R0847.md
-32025R0847	Artigo 1.º	Objeto	60	62	78	ue/regulamentos/2025/32025R0847.md
-32025R0847	Artigo 2.º	Definições	64	86	568	ue/regulamentos/2025/32025R0847.md
-32025R0847	Artigo 3.º	Determinação da existência de uma violação ou comprometimento da segurança	88	96	444	ue/regulamentos/2025/32025R0847.md
-32025R0847	Artigo 4.º	Suspensão do fornecimento e da utilização de carteiras e outras medidas corretivas	98	106	336	ue/regulamentos/2025/32025R0847.md
-32025R0847	Artigo 5.º	Informações sobre suspensões e medidas corretivas	108	144	646	ue/regulamentos/2025/32025R0847.md
-32025R0847	Artigo 6.º	Restabelecimento do fornecimento e da utilização de carteiras	146	154	271	ue/regulamentos/2025/32025R0847.md
-32025R0847	Artigo 7.º	Informações sobre o restabelecimento	156	170	283	ue/regulamentos/2025/32025R0847.md
-32025R0847	Artigo 8.º	Retirada de carteiras	172	186	410	ue/regulamentos/2025/32025R0847.md
-32025R0847	Artigo 9.º	Informações sobre a retirada	188	224	686	ue/regulamentos/2025/32025R0847.md
-32025R0847	Artigo 10.º	Sistema de informação	226	228	96	ue/regulamentos/2025/32025R0847.md
-32025R0847	Artigo 11.º	Entrada em vigor	230	260	860	ue/regulamentos/2025/32025R0847.md
-32025R0847	ANEXO		262	314	1976	ue/regulamentos/2025/32025R0847.md
+32025R0847	Preâmbulo		22	60	2646	ue/regulamentos/2025/32025R0847.md
+32025R0847	Artigo 1.º	Objeto	64	66	78	ue/regulamentos/2025/32025R0847.md
+32025R0847	Artigo 2.º	Definições	68	90	568	ue/regulamentos/2025/32025R0847.md
+32025R0847	Artigo 3.º	Determinação da existência de uma violação ou comprometimento da segurança	92	100	444	ue/regulamentos/2025/32025R0847.md
+32025R0847	Artigo 4.º	Suspensão do fornecimento e da utilização de carteiras e outras medidas corretivas	102	110	336	ue/regulamentos/2025/32025R0847.md
+32025R0847	Artigo 5.º	Informações sobre suspensões e medidas corretivas	112	148	646	ue/regulamentos/2025/32025R0847.md
+32025R0847	Artigo 6.º	Restabelecimento do fornecimento e da utilização de carteiras	150	158	271	ue/regulamentos/2025/32025R0847.md
+32025R0847	Artigo 7.º	Informações sobre o restabelecimento	160	174	283	ue/regulamentos/2025/32025R0847.md
+32025R0847	Artigo 8.º	Retirada de carteiras	176	190	410	ue/regulamentos/2025/32025R0847.md
+32025R0847	Artigo 9.º	Informações sobre a retirada	192	228	686	ue/regulamentos/2025/32025R0847.md
+32025R0847	Artigo 10.º	Sistema de informação	230	232	96	ue/regulamentos/2025/32025R0847.md
+32025R0847	Artigo 11.º	Entrada em vigor	234	264	860	ue/regulamentos/2025/32025R0847.md
+32025R0847	ANEXO		266	318	1976	ue/regulamentos/2025/32025R0847.md
 32025R0848	Artigo 1.º	Objeto e âmbito de aplicação	28	30	35	ue/regulamentos/2025/32025R0848.md
 32025R0848	Artigo 2.º	Definições	32	66	980	ue/regulamentos/2025/32025R0848.md
 32025R0848	Artigo 3.º	Registos nacionais	68	82	353	ue/regulamentos/2025/32025R0848.md
@@ -3435,10 +3434,9 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32025R1126	Artigo 3.º	Entrada em vigor	66	84	316	ue/regulamentos/2025/32025R1126.md
 32025R1126	ANEXO I	Formulário normalizado para a apresentação de um pedido de autorização para oferecer ao público criptofichas referenciadas a ativos e para solicitar a sua admis	86	154	1089	ue/regulamentos/2025/32025R1126.md
 32025R1126	ANEXO II	Modelo de pedido de autorização para oferecer ao público criptofichas referenciadas a ativos e para solicitar a sua admissão à negociação	156	227	6642	ue/regulamentos/2025/32025R1126.md
-32025R1127	Preâmbulo		18	42	954	ue/regulamentos/2025/32025R1127.md
-32025R1127	Artigo 1.º		46	48	44	ue/regulamentos/2025/32025R1127.md
-32025R1127	Artigo 2.º		50	68	265	ue/regulamentos/2025/32025R1127.md
-32025R1127	ANEXO		70	77	58	ue/regulamentos/2025/32025R1127.md
+32025R1127	Artigo 1.º		28	30	44	ue/regulamentos/2025/32025R1127.md
+32025R1127	Artigo 2.º		32	38	65	ue/regulamentos/2025/32025R1127.md
+32025R1127	ANEXO	Portos vizinhos de transbordo de contentores a que se refere o artigo 2.º, n.º 2, do Regulamento (UE) 2023/1805	40	47	71	ue/regulamentos/2025/32025R1127.md
 32025R1128	Preâmbulo		18	34	364	ue/regulamentos/2025/32025R1128.md
 32025R1128	Artigo 1.º		38	40	46	ue/regulamentos/2025/32025R1128.md
 32025R1128	Artigo 2.º		42	64	219	ue/regulamentos/2025/32025R1128.md

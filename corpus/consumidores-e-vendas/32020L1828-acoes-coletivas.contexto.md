@@ -1,7 +1,7 @@
 ---
 celex: 32020L1828
 parte: contexto
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Diretiva 32020L1828 — Ações coletivas — contexto

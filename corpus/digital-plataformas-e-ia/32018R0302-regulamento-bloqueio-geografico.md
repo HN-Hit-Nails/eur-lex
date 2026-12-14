@@ -18,7 +18,7 @@ repertorio:
 url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32018R0302
 lingua: pt
 fonte: cellar:application/xhtml+xml
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Regulamento 32018R0302 — Regulamento Bloqueio Geográfico

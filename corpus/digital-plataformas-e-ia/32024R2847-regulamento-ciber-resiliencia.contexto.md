@@ -1,7 +1,7 @@
 ---
 celex: 32024R2847
 parte: contexto
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Regulamento 32024R2847 — Regulamento Ciber-Resiliência — contexto

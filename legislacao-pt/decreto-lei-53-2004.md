@@ -6,14 +6,14 @@ data_publicacao: '2004-03-18'
 sumario: No uso da autorização legislativa concedida pela Lei n.º 39/2003, de 22 de Agosto, aprova o Código da Insolvência e da Recuperação de Empresas
 vigencia_dre: VIGENTE
 texto: consolidado (DRE)
-versao_consolidada_de: '2024-11-07'
+versao_consolidada_de: '2026-12-09'
 transpoe:
 - 32015L0849
 url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2004-538423
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34529075
-eli: https://data.dre.pt/eli/dec-lei/53/2004/p/cons/20241107/pt/html
+eli: https://data.dre.pt/eli/dec-lei/53/2004/p/cons/20261209/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Decreto-Lei n.º 53/2004
@@ -22,7 +22,7 @@ obtido_em: '2026-12-07'
 
 **Comunicado à Comissão Europeia como transpondo:** 32015L0849 (Branqueamento de capitais (diretiva)).
 
-**Texto:** versão consolidada do DRE, última alteração considerada em 2024-11-07. As linhas `> Alterado pelo/a …` indicam a origem de cada redacção.
+**Texto:** versão consolidada do DRE, última alteração considerada em 2026-12-09. As linhas `> Alterado pelo/a …` indicam a origem de cada redacção.
 
 > Aviso do DRE: a edição eletrónica do Diário da República faz fé plena; o texto consolidado é produzido pela INCM "ainda que sem valor legal". Para efeitos legais, confirmar no ato original e nos diplomas que o alteraram.
 
@@ -3288,17 +3288,9 @@ A violação do disposto nos dois artigos anteriores não prejudica a eficácia 
 
 ### Artigo 164.º — Modalidades da alienação
 
-1 - O administrador da insolvência procede à alienação dos bens preferencialmente através de venda em leilão eletrónico, podendo, de forma justificada, optar por qualquer das modalidades admitidas em processo executivo ou por alguma outra que tenha por mais conveniente.
+1 - O administrador da insolvência procede à alienação dos bens através de venda em leilão eletrónico, nos termos do disposto nos artigos 837.º e 837.º-A do Código de Processo Civil, e da respetiva portaria que o regulamenta. 2 - O credor com garantia real sobre o bem a alienar é informado do valor base fixado ou do preço da alienação projetada a entidade determinada. 3 - Se, no prazo de uma semana, ou posteriormente mas em tempo útil, o credor garantido propuser a aquisição do bem, por si ou por terceiro, por preço superior ao da alienação projectada ou ao valor base fixado, o administrador da insolvência, se não aceitar a proposta, fica obrigado a colocar o credor na situação que decorreria da alienação a esse preço, caso ela venha a ocorrer por preço inferior. 4 - A proposta prevista no número anterior só é eficaz se for acompanhada, como caução, de um cheque visado à ordem da massa insolvente, no valor de 10 % do montante da proposta, aplicando-se, com as devidas adaptações, o disposto nos artigos 824.º e 825.º do Código de Processo Civil. 5 - Se o bem tiver sido dado em garantia de dívida de terceiro ainda não exigível pela qual o insolvente não responda pessoalmente, a alienação pode ter lugar com essa oneração, excepto se tal prejudicar a satisfação de crédito, com garantia prevalecente, já exigível ou relativamente ao qual se verifique aquela responsabilidade pessoal. 6 - À venda de imóvel, ou de fração de imóvel, em que tenha sido feita, ou esteja em curso de edificação, uma construção urbana, é aplicável o disposto no n.º 6 do artigo 833.º do Código de Processo Civil, não só quando tenha lugar por negociação particular como quando assuma a forma de venda direta. 7 - Sem prejuízo do disposto nos n.os 2 a 5 do artigo 158.º, no artigo 161.º e no artigo 162.º, o administrador da insolvência pode recorrer a qualquer das outras modalidades de venda admitidas em processo executivo, nos casos previstos no artigo 837.º, com as necessárias adaptações, ou a alguma outra que tenha por mais conveniente, desde que devidamente autorizada pelo juiz.
 
-2 - O credor com garantia real sobre o bem a alienar é sempre ouvido sobre a modalidade da alienação, e informado do valor base fixado ou do preço da alienação projectada a entidade determinada.
-
-3 - Se, no prazo de uma semana, ou posteriormente mas em tempo útil, o credor garantido propuser a aquisição do bem, por si ou por terceiro, por preço superior ao da alienação projectada ou ao valor base fixado, o administrador da insolvência, se não aceitar a proposta, fica obrigado a colocar o credor na situação que decorreria da alienação a esse preço, caso ela venha a ocorrer por preço inferior.
-
-4 - A proposta prevista no número anterior só é eficaz se for acompanhada, como caução, de um cheque visado à ordem da massa insolvente, no valor de 10 % do montante da proposta, aplicando-se, com as devidas adaptações, o disposto nos artigos 824.º e 825.º do Código de Processo Civil.
-
-5 - Se o bem tiver sido dado em garantia de dívida de terceiro ainda não exigível pela qual o insolvente não responda pessoalmente, a alienação pode ter lugar com essa oneração, excepto se tal prejudicar a satisfação de crédito, com garantia prevalecente, já exigível ou relativamente ao qual se verifique aquela responsabilidade pessoal.
-
-6 - À venda de imóvel, ou de fração de imóvel, em que tenha sido feita, ou esteja em curso de edificação, uma construção urbana, é aplicável o disposto no n.º 6 do artigo 833.º do Código de Processo Civil, não só quando tenha lugar por negociação particular como quando assuma a forma de venda direta.
+> Alterado pelo/a Artigo 4.º do/a Decreto-Lei n.º 222/2026 - Diário da República n.º 237/2026, Série I de 2026-12-09, em vigor a partir de 2026-06-09.
 
 > Alterado pelo/a Artigo 2.º do/a Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11, em vigor a partir de 2022-04-11
 

@@ -1,7 +1,7 @@
 ---
 celex: 32000L0078
 parte: contexto
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Diretiva 32000L0078 — Igualdade de tratamento no emprego — contexto

@@ -10,6 +10,8 @@ entrada_em_vigor:
 texto: consolidado
 versao_consolidada: 02011L0016-20260101
 versao_aplicavel_desde: '2026-01-01'
+versoes_futuras:
+- 02011L0016-20300101 (2030-01-01)
 eli: http://data.europa.eu/eli/dir/2011/16/oj
 repertorio:
 - 09.50 Luta contra a fraude e a evasão fiscal
@@ -17,7 +19,7 @@ url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32011L0016
 url_versao: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02011L0016-20260101
 lingua: pt
 fonte: cellar:application/xhtml+xml
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Diretiva 32011L0016 — Cooperação administrativa fiscal (DAC, inclui DAC7 plataformas)
@@ -27,6 +29,8 @@ obtido_em: '2026-12-07'
 **Texto:** versão consolidada aplicável desde 2026-01-01 (02011L0016-20260101).
 
 > Aviso oficial dos textos consolidados: são um instrumento de documentação sem efeito jurídico. Fazem fé apenas os textos publicados no Jornal Oficial da União Europeia.
+
+**Atenção:** já existem versões consolidadas com data futura: 02011L0016-20300101 (2030-01-01). Confirmar no EUR-Lex se a pergunta for sobre essas datas.
 
 **Considerandos (preâmbulo):** ficheiro `32011L0016-cooperacao-administrativa-fiscal-dac-inclui-dac7-plataformas.considerandos.md`.
 

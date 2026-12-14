@@ -1,7 +1,7 @@
 ---
 celex: 32023R1114
 parte: contexto
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Regulamento 32023R1114 — Criptoativos (MiCA) — contexto

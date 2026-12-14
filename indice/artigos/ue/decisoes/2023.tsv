@@ -2544,9 +2544,9 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32023D2172	Artigo 1.º		90	92	33	ue/decisoes/2023/32023D2172.md
 32023D2172	Artigo 2.º		94	110	172	ue/decisoes/2023/32023D2172.md
 32023D2172	Apêndice		112	340	13270	ue/decisoes/2023/32023D2172.md
-32023D2176	Preâmbulo		21	43	511	ue/decisoes/2023/32023D2176.md
-32023D2176	Artigo 1.º	Alteração da Decisão de Execução (UE) 2021/1388	47	52	104	ue/decisoes/2023/32023D2176.md
-32023D2176	Artigo 2.º	Destinatário	54	72	243	ue/decisoes/2023/32023D2176.md
+32023D2176	Preâmbulo		18	40	511	ue/decisoes/2023/32023D2176.md
+32023D2176	Artigo 1.º	Alteração da Decisão de Execução (UE) 2021/1388	44	49	104	ue/decisoes/2023/32023D2176.md
+32023D2176	Artigo 2.º	Destinatário	51	69	243	ue/decisoes/2023/32023D2176.md
 32023D2187	Preâmbulo		18	46	743	ue/decisoes/2023/32023D2187.md
 32023D2187	Artigo 1.º		50	52	70	ue/decisoes/2023/32023D2187.md
 32023D2187	Artigo 2.º		54	56	35	ue/decisoes/2023/32023D2187.md
@@ -3026,10 +3026,6 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32023D2608	Artigo 1.º		480	482	97	ue/decisoes/2023/32023D2608.md
 32023D2608	Artigo 2.º		484	486	84	ue/decisoes/2023/32023D2608.md
 32023D2608	Artigo 3.º		488	500	47	ue/decisoes/2023/32023D2608.md
-32023D2610	Preâmbulo		18	40	418	ue/decisoes/2023/32023D2610.md
-32023D2610	Artigo 1.º		44	46	72	ue/decisoes/2023/32023D2610.md
-32023D2610	Artigo 2.º		48	50	14	ue/decisoes/2023/32023D2610.md
-32023D2610	Artigo 3.º		52	72	199	ue/decisoes/2023/32023D2610.md
 32023D2622	Preâmbulo		18	50	2189	ue/decisoes/2023/32023D2622.md
 32023D2622	Artigo 1.º		54	56	38	ue/decisoes/2023/32023D2622.md
 32023D2622	Artigo 2.º		58	88	581	ue/decisoes/2023/32023D2622.md
@@ -3094,15 +3090,14 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32023D2680	Artigo 6.º	Apresentação de relatórios	96	98	132	ue/decisoes/2023/32023D2680.md
 32023D2680	Artigo 7.º	Suspensão e cessação	100	104	66	ue/decisoes/2023/32023D2680.md
 32023D2680	Artigo 8.º	Entrada em vigor	106	124	164	ue/decisoes/2023/32023D2680.md
-32023D2682	Preâmbulo		18	48	1503	ue/decisoes/2023/32023D2682.md
-32023D2682	Artigo 1.º	Criação, objetivos, âmbito de aplicação e duração	52	72	568	ue/decisoes/2023/32023D2682.md
-32023D2682	Artigo 2.º	Disposições financeiras	74	78	91	ue/decisoes/2023/32023D2682.md
-32023D2682	Artigo 3.º	Acordos com os beneficiários	80	94	385	ue/decisoes/2023/32023D2682.md
-32023D2682	Artigo 4.º	Execução	96	100	165	ue/decisoes/2023/32023D2682.md
-32023D2682	Artigo 5.º	Acompanhamento, controlo e avaliação	102	114	419	ue/decisoes/2023/32023D2682.md
-32023D2682	Artigo 6.º	Apresentação de relatórios	116	118	139	ue/decisoes/2023/32023D2682.md
-32023D2682	Artigo 7.º	Suspensão e encerramento	120	124	81	ue/decisoes/2023/32023D2682.md
-32023D2682	Artigo 8.º	Entrada em vigor	126	144	165	ue/decisoes/2023/32023D2682.md
+32023D2682	Artigo 1.º	Criação, objetivos, âmbito de aplicação e duração	28	56	575	ue/decisoes/2023/32023D2682.md
+32023D2682	Artigo 2.º	Disposições financeiras	58	66	94	ue/decisoes/2023/32023D2682.md
+32023D2682	Artigo 3.º	Acordos com os beneficiários	68	82	385	ue/decisoes/2023/32023D2682.md
+32023D2682	Artigo 4.º	Execução	84	88	165	ue/decisoes/2023/32023D2682.md
+32023D2682	Artigo 5.º	Acompanhamento, controlo e avaliação	90	102	419	ue/decisoes/2023/32023D2682.md
+32023D2682	Artigo 6.º	Apresentação de relatórios	104	106	139	ue/decisoes/2023/32023D2682.md
+32023D2682	Artigo 7.º	Suspensão e encerramento	108	112	81	ue/decisoes/2023/32023D2682.md
+32023D2682	Artigo 8.º	Entrada em vigor	114	116	23	ue/decisoes/2023/32023D2682.md
 32023D2684	Artigo 1.º	Definições	29	31	38	ue/decisoes/2023/32023D2684.md
 32023D2684	Artigo 2.º	Aprovação do volume de moedas de euro a emitir em 2024	33	71	353	ue/decisoes/2023/32023D2684.md
 32023D2684	Artigo 3.º	Produção de efeitos	73	75	32	ue/decisoes/2023/32023D2684.md

@@ -11,6 +11,7 @@ texto: consolidado
 versao_consolidada: 02006L0112-20250414
 versao_aplicavel_desde: '2025-04-14'
 versoes_futuras:
+- 02006L0112-20300701 (2030-07-01)
 - 02006L0112-20270101 (2027-01-01)
 eli: http://data.europa.eu/eli/dir/2006/112/oj
 repertorio:
@@ -19,7 +20,7 @@ url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32006L0112
 url_versao: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02006L0112-20250414
 lingua: pt
 fonte: cellar:application/xhtml+xml
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Diretiva 32006L0112 — Diretiva IVA
@@ -30,7 +31,7 @@ obtido_em: '2026-12-07'
 
 > Aviso oficial dos textos consolidados: são um instrumento de documentação sem efeito jurídico. Fazem fé apenas os textos publicados no Jornal Oficial da União Europeia.
 
-**Atenção:** já existem versões consolidadas com data futura: 02006L0112-20270101 (2027-01-01). Confirmar no EUR-Lex se a pergunta for sobre essas datas.
+**Atenção:** já existem versões consolidadas com data futura: 02006L0112-20300701 (2030-07-01), 02006L0112-20270101 (2027-01-01). Confirmar no EUR-Lex se a pergunta for sobre essas datas.
 
 **Considerandos (preâmbulo):** ficheiro `32006L0112-diretiva-iva.considerandos.md`.
 

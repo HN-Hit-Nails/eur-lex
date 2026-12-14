@@ -2473,8 +2473,8 @@
   "tipo": "Decreto-Lei",
   "numero": "355/1985",
   "data": null,
-  "estado": "excluída",
-  "excluida": "não encontrado no DRE pelo ELI (sem data de publicação)",
+  "estado": "consolidado (DRE)",
+  "excluida": null,
   "diretivas": [
    "32015L0849"
   ],
@@ -2482,9 +2482,9 @@
    "72015L0849PRT_251384"
   ],
   "relacionado_com": null,
-  "titulo": null,
+  "titulo": "Decreto-Lei n.º 355/85",
   "detalhe": null,
-  "consolidada": null
+  "consolidada": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34436675"
  },
  {
   "chave": "decreto-lei-36-2003",
@@ -2563,7 +2563,7 @@
   "tipo": "Decreto-Lei",
   "numero": "38/2003",
   "data": "2003-03-08",
-  "estado": "original (DRE)",
+  "estado": "consolidado (DRE)",
   "excluida": null,
   "diretivas": [
    "32015L0849"
@@ -2574,7 +2574,7 @@
   "relacionado_com": null,
   "titulo": "Decreto-Lei n.º 38/2003",
   "detalhe": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2003-220944",
-  "consolidada": null
+  "consolidada": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34444575"
  },
  {
   "chave": "decreto-lei-380-1998",
@@ -5094,7 +5094,7 @@
   "tipo": "Lei",
   "numero": "63/2012",
   "data": "2012-12-10",
-  "estado": "original (DRE)",
+  "estado": "consolidado (DRE)",
   "excluida": null,
   "diretivas": [
    "32015L0849"
@@ -5105,7 +5105,7 @@
   "relacionado_com": null,
   "titulo": "Lei n.º 63/2012",
   "detalhe": "https://diariodarepublica.pt/dr/detalhe/lei/63-2012-190576",
-  "consolidada": null
+  "consolidada": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2012-58092153"
  },
  {
   "chave": "lei-65-1998",
@@ -5535,7 +5535,7 @@
   "tipo": "Lei",
   "numero": "93/2019",
   "data": "2019-09-04",
-  "estado": "original (DRE)",
+  "estado": "consolidado (DRE)",
   "excluida": null,
   "diretivas": [
    "32003L0088"
@@ -5546,7 +5546,7 @@
   "relacionado_com": null,
   "titulo": "Lei n.º 93/2019",
   "detalhe": "https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106",
-  "consolidada": null
+  "consolidada": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2019-124448779"
  },
  {
   "chave": "lei-93-2021",

@@ -1,7 +1,7 @@
 ---
 celex: 32022R1925
 parte: contexto
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Regulamento 32022R1925 — Regulamento dos Mercados Digitais (DMA) — contexto

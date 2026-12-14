@@ -13,6 +13,7 @@ texto: consolidado
 versao_consolidada: 02008R1272-20260701
 versao_aplicavel_desde: '2026-07-01'
 versoes_futuras:
+- 02008R1272-20270201 (2027-02-01)
 - 02008R1272-20270101 (2027-01-01)
 eli: http://data.europa.eu/eli/reg/2008/1272/oj
 repertorio:
@@ -21,7 +22,7 @@ url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32008R1272
 url_versao: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02008R1272-20260701
 lingua: pt
 fonte: cellar:application/xhtml+xml
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Regulamento 32008R1272 — CLP (classificação e rotulagem de químicos)
@@ -32,7 +33,7 @@ obtido_em: '2026-12-07'
 
 > Aviso oficial dos textos consolidados: são um instrumento de documentação sem efeito jurídico. Fazem fé apenas os textos publicados no Jornal Oficial da União Europeia.
 
-**Atenção:** já existem versões consolidadas com data futura: 02008R1272-20270101 (2027-01-01). Confirmar no EUR-Lex se a pergunta for sobre essas datas.
+**Atenção:** já existem versões consolidadas com data futura: 02008R1272-20270201 (2027-02-01), 02008R1272-20270101 (2027-01-01). Confirmar no EUR-Lex se a pergunta for sobre essas datas.
 
 **Considerandos (preâmbulo):** ficheiro `32008R1272-clp-classificacao-e-rotulagem-de-quimicos.considerandos.md`.
 

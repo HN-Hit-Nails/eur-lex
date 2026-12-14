@@ -1,6 +1,6 @@
 # Índice — por onde começar
 
-Gerado por `python3 ferramentas/indexar.py` em 2026-12-07. 65541 actos da UE (64697 em vigor, 799 em vigor por confirmar no Cellar, 45 futuros), 86 no corpus curado, leis portuguesas de transposição em `legislacao-pt/`.
+Gerado por `python3 ferramentas/indexar.py` em 2026-12-14. 65615 actos da UE (64767 em vigor, 788 em vigor por confirmar no Cellar, 60 futuros), 86 no corpus curado, leis portuguesas de transposição em `legislacao-pt/`.
 
 ## Para gastar poucos tokens
 
@@ -31,25 +31,25 @@ Gerado por `python3 ferramentas/indexar.py` em 2026-12-07. 65541 actos da UE (64
 
 ## Áreas (repertório oficial do EUR-Lex)
 
-- [`01` Questões gerais, institucionais e financeiras](indice/temas/01.md) — 2851 actos
-- [`02` União aduaneira e livre circulação das mercadorias](indice/temas/02.md) — 2403 actos
-- [`03` Agricultura](indice/temas/03.md) — 8312 actos
-- [`04` Pescas](indice/temas/04.md) — 1227 actos
-- [`05` Livre circulação dos trabalhadores e política social](indice/temas/05.md) — 1165 actos
+- [`01` Questões gerais, institucionais e financeiras](indice/temas/01.md) — 2859 actos
+- [`02` União aduaneira e livre circulação das mercadorias](indice/temas/02.md) — 2404 actos
+- [`03` Agricultura](indice/temas/03.md) — 8337 actos
+- [`04` Pescas](indice/temas/04.md) — 1230 actos
+- [`05` Livre circulação dos trabalhadores e política social](indice/temas/05.md) — 1166 actos
 - [`06` Direito de estabelecimento e liberdade de prestação de serviços](indice/temas/06.md) — 1341 actos
-- [`07` Política dos transportes](indice/temas/07.md) — 1777 actos
-- [`08` Política da concorrência](indice/temas/08.md) — 11680 actos
-- [`09` Fiscalidade](indice/temas/09.md) — 509 actos
-- [`10` Política económica e monetária e livre circulação de capitais](indice/temas/10.md) — 1347 actos
-- [`11` Relações externas](indice/temas/11.md) — 14938 actos
+- [`07` Política dos transportes](indice/temas/07.md) — 1778 actos
+- [`08` Política da concorrência](indice/temas/08.md) — 11687 actos
+- [`09` Fiscalidade](indice/temas/09.md) — 510 actos
+- [`10` Política económica e monetária e livre circulação de capitais](indice/temas/10.md) — 1349 actos
+- [`11` Relações externas](indice/temas/11.md) — 14944 actos
 - [`12` Energia](indice/temas/12.md) — 708 actos
-- [`13` Política industrial e mercado interno](indice/temas/13.md) — 4552 actos
+- [`13` Política industrial e mercado interno](indice/temas/13.md) — 4574 actos
 - [`14` Política regional e coordenação dos instrumentos estruturais](indice/temas/14.md) — 556 actos
-- [`15` Ambiente, consumidores e proteção da saúde](indice/temas/15.md) — 5647 actos
-- [`16` Ciência, Informação, Educação e Cultura](indice/temas/16.md) — 770 actos
-- [`17` Legislação aplicável às empresas](indice/temas/17.md) — 223 actos
-- [`18` Política Externa e de Segurança Comum](indice/temas/18.md) — 3956 actos
-- [`19` Espaço de liberdade, segurança e justiça](indice/temas/19.md) — 1464 actos
+- [`15` Ambiente, consumidores e proteção da saúde](indice/temas/15.md) — 5665 actos
+- [`16` Ciência, Informação, Educação e Cultura](indice/temas/16.md) — 772 actos
+- [`17` Legislação aplicável às empresas](indice/temas/17.md) — 224 actos
+- [`18` Política Externa e de Segurança Comum](indice/temas/18.md) — 3963 actos
+- [`19` Espaço de liberdade, segurança e justiça](indice/temas/19.md) — 1468 actos
 - [`20` Europa dos cidadãos](indice/temas/20.md) — 157 actos
 
 ## Actos curados mais pedidos
@@ -141,4 +141,4 @@ Gerado por `python3 ferramentas/indexar.py` em 2026-12-07. 65541 actos da UE (64
 - `12016M/TXT` TUE — `corpus/tratados/12016M_TXT-tue.md`
 - `12016P/TXT` Carta dos Direitos Fundamentais — `corpus/tratados/12016P_TXT-carta-dos-direitos-fundamentais.md`
 
-Tipos de acto: Decisão 17673; Regulamento 16438; Decisão sobre concentração 9572; Acordo internacional 9174; Tratado 7393; Recomendação 1318; Diretiva 1311; Outro acto 868; Acto complementar 716; Parecer 382; Acto interno de instituição ou órgão 155; Orientação (BCE) 131; Ação ou posição comum (PESC) 118; Resolução 104; Orçamento 74; Decisão-quadro 54; Decisão CECA 52; Recomendação CECA 8.
+Tipos de acto: Decisão 17699; Regulamento 16473; Decisão sobre concentração 9579; Acordo internacional 9175; Tratado 7393; Recomendação 1322; Diretiva 1309; Outro acto 868; Acto complementar 717; Parecer 382; Acto interno de instituição ou órgão 155; Orientação (BCE) 133; Ação ou posição comum (PESC) 118; Resolução 104; Orçamento 74; Decisão-quadro 54; Decisão CECA 52; Recomendação CECA 8.

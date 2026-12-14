@@ -2,7 +2,7 @@
 
 Diplomas que Portugal comunicou à Comissão Europeia como transpondo as diretivas do corpus (dados do Cellar), com o texto obtido no Diário da República Eletrónico. Gerado por `python3 ferramentas/dre.py tudo`.
 
-Estado: 123 original (DRE); 122 consolidado (DRE); 52 excluída; 19 revogado (texto não incluído).
+Estado: 126 consolidado (DRE); 120 original (DRE); 51 excluída; 19 revogado (texto não incluído).
 
 ## [31985L0374](../corpus/produtos-e-cosmeticos/) Responsabilidade por produtos defeituosos (antiga)
 
@@ -56,7 +56,7 @@ Estado: 123 original (DRE); 122 consolidado (DRE); 52 excluída; 19 revogado (te
 
 ## [32003L0088](../corpus/trabalho/) Tempo de trabalho
 
-- [Lei n.º 93/2019](lei-93-2019.md) — original (DRE) — Altera o Código de Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro, e respetiva regulamentação, e o Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado pe
+- [Lei n.º 93/2019](lei-93-2019.md) — consolidado (DRE), consolidado a 2023-04-03 — Altera o Código de Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro, e respetiva regulamentação, e o Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado pe
 - [Lei n.º 79/2019](lei-79-2019.md) — original (DRE) — Estabelece as formas de aplicação do regime da segurança e saúde no trabalho previsto no Código do Trabalho e legislação complementar, aos órgãos e serviços da Administração Pública, alterando a Lei G
 - [Lei n.º 28/2016](lei-28-2016.md) — original (DRE) — Combate as formas modernas de trabalho forçado, procedendo à décima primeira alteração ao Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro, à quinta alteração ao regime jurídico da
 - [Lei n.º 18/2016](lei-18-2016.md) — original (DRE) — Estabelece as 35 horas como período normal de trabalho dos trabalhadores em funções públicas, procedendo à segunda alteração à Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35
@@ -200,7 +200,7 @@ Estado: 123 original (DRE); 122 consolidado (DRE); 52 excluída; 19 revogado (te
 - [Lei n.º 19/2013](lei-19-2013.md) — consolidado (DRE), consolidado a 2013-03-19 — 29.ª alteração ao Código Penal, aprovado pelo Decreto-Lei n.º 400/82, de 23 de setembro, e primeira alteração à Lei n.º 112/2009, de 16 de setembro, que estabelece o regime jurídico aplicável à preven
 - [Decreto-Lei n.º 14/2013](decreto-lei-14-2013.md) — consolidado (DRE), consolidado a 2020-08-31 — No uso da autorização legislativa concedida pela Lei n.º 64-B/2011, de 30 de dezembro, procede à sistematização e harmonização da legislação referente ao Número de Identificação Fiscal e revoga o Decr
 - [Decreto-Lei n.º 6/2013](decreto-lei-6-2013.md) — consolidado (DRE), consolidado a 2017-12-29 — No uso da autorização legislativa concedida pela Lei n.º 64-B/2011, de 30 de dezembro, aprova alterações à legislação tributária, de modo a garantir o adequado funcionamento da Unidade dos Grandes Con
-- [Lei n.º 63/2012](lei-63-2012.md) — original (DRE) — Aprova benefícios fiscais à utilização das terras agrícolas, florestais e silvopastoris e à dinamização da «Bolsa de terras»
+- [Lei n.º 63/2012](lei-63-2012.md) — consolidado (DRE), consolidado a 2014-12-31 — Aprova benefícios fiscais à utilização das terras agrícolas, florestais e silvopastoris e à dinamização da «Bolsa de terras»
 - [Decreto-Lei n.º 250/2012](decreto-lei-250-2012.md) — original (DRE) — Introduz alterações no Código do Registo Comercial, no Decreto-Lei n.º 76-A/2006, de 29 de março, e no Regime do Registo Nacional de Pessoas Coletivas, aprovado pelo Decreto-Lei n.º 129/98, de 13 de m
 - [Decreto-Lei n.º 209/2012](decreto-lei-209-2012.md) — consolidado (DRE), consolidado a 2012-11-16 — Altera o Regulamento Emolumentar dos Registos e do Notariado, aprovado pelo Decreto-Lei n.º 322-A/2001, de 14 de dezembro, bem como legislação conexa com emolumentos e taxas
 - [Decreto-Lei n.º 200/2012](decreto-lei-200-2012.md) — consolidado (DRE), consolidado a 2012-10-03 — Transforma o Instituto de Gestão da Tesouraria e do Crédito Público, I. P., na Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., e aprova os respetivos estatutos
@@ -254,13 +254,13 @@ Estado: 123 original (DRE); 122 consolidado (DRE); 52 excluída; 19 revogado (te
 - [Lei n.º 31/2004](lei-31-2004.md) — consolidado (DRE), consolidado a 2019-02-07 — Adapta a legislação penal portuguesa ao Estatuto do Tribunal Penal Internacional, tipificando as condutas que constituem crimes de violação do direito internacional humanitário - 17.ª alteração ao Cód
 - [Lei n.º 11/2004](lei-11-2004.md) — revogado (texto não incluído) — Estabelece o regime de prevenção e repressão do branqueamento de vantagens de proveniência ilícita e procede à 16.ª alteração ao Código Penal e à 11.ª alteração ao Decreto-Lei n.º 15/93, de 22 de Jane
 - [Decreto-Lei n.º 70/2004](decreto-lei-70-2004.md) — original (DRE) — Altera o Decreto-Lei n.º 172/99, de 20 de Maio, que regula a emissão, negociação e comercialização de warrants autónomos
-- [Decreto-Lei n.º 53/2004](decreto-lei-53-2004.md) — consolidado (DRE), consolidado a 2024-11-07 — No uso da autorização legislativa concedida pela Lei n.º 39/2003, de 22 de Agosto, aprova o Código da Insolvência e da Recuperação de Empresas
+- [Decreto-Lei n.º 53/2004](decreto-lei-53-2004.md) — consolidado (DRE), consolidado a 2026-12-09 — No uso da autorização legislativa concedida pela Lei n.º 39/2003, de 22 de Agosto, aprova o Código da Insolvência e da Recuperação de Empresas
 - [Lei n.º 100/2003](lei-100-2003.md) — consolidado (DRE), consolidado a 2004-01-03 — Aprova o novo Código de Justiça Militar e revoga a legislação existente sobre a matéria
 - [Decreto-Lei n.º 287/2003](decreto-lei-287-2003.md) — consolidado (DRE), consolidado a 2026-05-20 — No uso da autorização legislativa concedida pela Lei n.º 26/2003, de 30 de Julho, aprova o Código do Imposto Municipal sobre Imóveis e o Código do Imposto Municipal sobre as Transmissões Onerosas de I
 - [Decreto-Lei n.º 194/2003](decreto-lei-194-2003.md) — original (DRE) — Altera o Decreto-Lei n.º 322-A/2001, de 14 de Dezembro, que aprova o Regulamento Emolumentar dos Registos e Notariado
 - [Lei n.º 52/2003](lei-52-2003.md) — consolidado (DRE), consolidado a 2026-07-21 — Lei de combate ao terrorismo (em cumprimento da Decisão Quadro n.º 2002/475/JAI, do Conselho, de 13 de Junho) - décima segunda alteração ao Código de Processo Penal e décima quarta alteração ao Código
 - [Decreto-Lei n.º 107/2003](decreto-lei-107-2003.md) — original (DRE) — Altera o artigo 351.º do Código das Sociedades Comerciais, os artigos 3.º e 69.º do Código do Registo Comercial e os artigos 116.º, 118.º, 227.º e 229.º do Código dos Valores Mobiliários
-- [Decreto-Lei n.º 38/2003](decreto-lei-38-2003.md) — original (DRE) — No uso da autorização legislativa concedida pela Lei n.º 23/2002, de 21 de Agosto, altera o Código de Processo Civil, o Código Civil, o Código do Registo Predial, o Código dos Processos Especiais de R
+- [Decreto-Lei n.º 38/2003](decreto-lei-38-2003.md) — consolidado (DRE), consolidado a 2003-09-10 — No uso da autorização legislativa concedida pela Lei n.º 23/2002, de 21 de Agosto, altera o Código de Processo Civil, o Código Civil, o Código do Registo Predial, o Código dos Processos Especiais de R
 - [Decreto-Lei n.º 36/2003](decreto-lei-36-2003.md) — revogado (texto não incluído) — Aprova o novo Código da Propriedade Industrial, no uso da Lei, de autorização legislativa, n.º 17/2002, de 15 de Julho
 - [Decreto-Lei n.º 323/2001](decreto-lei-323-2001.md) — original (DRE) — Procede à conversão de valores expressos em escudos para euros em legislação da área da justiça
 - [Lei n.º 108/2001](lei-108-2001.md) — original (DRE) — Décima primeira alteração ao Código Penal, aprovado pelo Decreto-Lei n.º 400/82, de 23 de Setembro, e alterado pela Lei n.º 6/84, de 11 de Maio, pelos Decretos-Leis n.os 132/93, de 23 de Abril, e 48/9
@@ -311,7 +311,7 @@ Estado: 123 original (DRE); 122 consolidado (DRE); 52 excluída; 19 revogado (te
 - [Decreto-Lei n.º 403/86](decreto-lei-403-1986.md) — consolidado (DRE), consolidado a 2024-04-03 — Aprova o Código do Registo Comercial
 - [Decreto-Lei n.º 224/84](decreto-lei-224-1984.md) — consolidado (DRE), consolidado a 2026-04-15 — Aprova o Código do Registo Predial
 - Decreto-Lei 400/1982 — excluída: não encontrado no DRE pelo ELI
-- Decreto-Lei 355/1985 — excluída: não encontrado no DRE pelo ELI (sem data de publicação)
+- [Decreto-Lei n.º 355/85](decreto-lei-355-1985.md) — consolidado (DRE), consolidado a 1999-12-11 — Altera vários artigos do Código do Registo Predial, aprovado pelo Decreto-Lei n.º 224/84, de 6 de Julho
 - Portaria 4/2016 — excluída: declaração de retificação (registada no Cellar como Portaria)
 - Portaria 18/2014 — excluída: declaração de retificação (registada no Cellar como Portaria)
 - Portaria 89/2005 — excluída: declaração de retificação (registada no Cellar como Portaria)
@@ -411,7 +411,7 @@ Estado: 123 original (DRE); 122 consolidado (DRE); 52 excluída; 19 revogado (te
 ## [32020L1828](../corpus/consumidores-e-vendas/) Ações coletivas
 
 - [Decreto-Lei n.º 114-A/2023](decreto-lei-114-a-2023.md) — original (DRE) — Transpõe a Diretiva (UE) 2020/1828 relativa a ações coletivas para proteção dos interesses dos consumidores
-- [Lei n.º 41/2013](lei-41-2013.md) — consolidado (DRE), consolidado a 2026-08-06 — Aprova o Código de Processo Civil
+- [Lei n.º 41/2013](lei-41-2013.md) — consolidado (DRE), consolidado a 2026-12-09 — Aprova o Código de Processo Civil
 - [Decreto-Lei n.º 34/2008](decreto-lei-34-2008.md) — consolidado (DRE), consolidado a 2026-08-06 — No uso da autorização legislativa concedida pela Lei n.º 26/2007, de 23 de Julho, aprova o Regulamento das Custas Processuais, procedendo à revogação do Código das Custas Judiciais e a alterações ao C
 - [Lei n.º 24/96](lei-24-1996.md) — consolidado (DRE), consolidado a 2023-07-04 — Estabelece o regime legal aplicável à defesa dos consumidores. Revoga a Lei n.º 29/81, de 22 de Agosto
 - [Lei n.º 83/95](lei-83-1995.md) — consolidado (DRE), consolidado a 2015-10-02 — Direito de participação procedimental e de acção popular
@@ -423,7 +423,7 @@ Estado: 123 original (DRE); 122 consolidado (DRE); 52 excluída; 19 revogado (te
 - [Lei n.º 29/2017](lei-29-2017.md) — consolidado (DRE), consolidado a 2020-12-07 — Transpõe a Diretiva 2014/67/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa ao destacamento de trabalhadores no âmbito de uma prestação de serviços
 - [Decreto-Lei n.º 4/2015](decreto-lei-4-2015.md) — consolidado (DRE), consolidado a 2023-02-28 — No uso da autorização legislativa concedida pela Lei n.º 42/2014, de 11 de julho, aprova o novo Código do Procedimento Administrativo
 - [Lei n.º 35/2014](lei-35-2014.md) — consolidado (DRE), consolidado a 2024-01-10 — Lei Geral do Trabalho em Funções Públicas
-- [Lei n.º 41/2013](lei-41-2013.md) — consolidado (DRE), consolidado a 2026-08-06 — Aprova o Código de Processo Civil
+- [Lei n.º 41/2013](lei-41-2013.md) — consolidado (DRE), consolidado a 2026-12-09 — Aprova o Código de Processo Civil
 - [Decreto Regulamentar n.º 47/2012](decreto-regulamentar-47-2012.md) — consolidado (DRE), consolidado a 2026-02-13 — Aprova a orgânica da Autoridade para as Condições do Trabalho
 - [Decreto-Lei n.º 136/2012](decreto-lei-136-2012.md) — consolidado (DRE), consolidado a 2026-11-26 — Aprova a orgânica do Instituto Nacional de Estatística, I. P.
 - [Decreto-Lei n.º 96/2012](decreto-lei-96-2012.md) — original (DRE) — Aprova a orgânica da Inspeção-Geral de Finanças

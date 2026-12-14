@@ -1,7 +1,7 @@
 ---
 celex: 32003L0088
 parte: contexto
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Diretiva 32003L0088 — Tempo de trabalho — contexto
@@ -16,7 +16,7 @@ Metadados do Cellar (Serviço das Publicações da UE). As listas são as que o 
 
 Medidas nacionais que Portugal comunicou à Comissão como transpondo esta diretiva (mais recentes primeiro; fonte: Cellar). Quando foi possível obter o texto no Diário da República, a linha liga ao ficheiro em `legislacao-pt/` e indica se é a versão consolidada, o texto original (sem alterações posteriores) ou um diploma revogado.
 
-- 2019-09-04 — Lei n.º 93/2019, Diário da República n.º 169/2019, Série I de 2019-09-04, páginas 35 - 51, que Altera o Código de Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro, e respetiva regulamentação, e o Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado pela Lei n.º 110/2009, de 16 de setembro (CELEX 72003L0088PRT_202108936) → texto: [`legislacao-pt/lei-93-2019.md`](../../legislacao-pt/lei-93-2019.md) (original (DRE))
+- 2019-09-04 — Lei n.º 93/2019, Diário da República n.º 169/2019, Série I de 2019-09-04, páginas 35 - 51, que Altera o Código de Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro, e respetiva regulamentação, e o Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado pela Lei n.º 110/2009, de 16 de setembro (CELEX 72003L0088PRT_202108936) → texto: [`legislacao-pt/lei-93-2019.md`](../../legislacao-pt/lei-93-2019.md) (consolidado (DRE))
 - 2019-09-02 — Lei n.º 79/2019, Diário da República n.º 167/2019, Série I de 2019-09-02, páginas 39 - 41, que Estabelece as formas de aplicação do regime da segurança e saúde no trabalho previsto no Código do Trabalho e legislação complementar, aos órgãos e serviços da Administração Pública, alterando a Lei Geral do Trabalho em Funções Públicas (CELEX 72003L0088PRT_202108932) → texto: [`legislacao-pt/lei-79-2019.md`](../../legislacao-pt/lei-79-2019.md) (original (DRE))
 - 2016-08-23 — Lei n.º 28/2016, Diário da República n.º 161/2016, Série I de 2016-08-23, páginas 2828 - 2829, que Combate as formas modernas de trabalho forçado, procedendo à décima primeira alteração ao Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro, à quinta alteração ao regime jurídico da promoção da segurança e saúde no trabalho, aprovado pela Lei n.º 102/2009, de 10 de setembro, e à terceira alteração ao regime jurídico do exercício e licenciamento das agências privadas de colocação e das empresas de trabalho temporário, aprovado pelo Decreto-Lei n.º 260/2009, de 25 de setembro (CELEX 72003L0088PRT_202108930) → texto: [`legislacao-pt/lei-28-2016.md`](../../legislacao-pt/lei-28-2016.md) (original (DRE))
 - 2016-06-20 — Lei n.º 18/2016, Diário da República n.º 116/2016, Série I de 2016-06-20, páginas 1904 - 1905, que Estabelece as 35 horas como período normal de trabalho dos trabalhadores em funções públicas, procedendo à segunda alteração à Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho (CELEX 72003L0088PRT_202108934) → texto: [`legislacao-pt/lei-18-2016.md`](../../legislacao-pt/lei-18-2016.md) (original (DRE))

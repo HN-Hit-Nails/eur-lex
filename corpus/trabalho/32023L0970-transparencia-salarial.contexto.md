@@ -1,7 +1,7 @@
 ---
 celex: 32023L0970
 parte: contexto
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Diretiva 32023L0970 — Transparência salarial — contexto

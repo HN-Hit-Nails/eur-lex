@@ -1,7 +1,7 @@
 ---
 celex: 32022R2065
 parte: contexto
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Regulamento 32022R2065 — Regulamento dos Serviços Digitais (DSA) — contexto

@@ -1714,26 +1714,24 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32017D1209	ANEXO		184	292	1491	ue/decisoes/2017/32017D1209.md
 32017D1210	Preâmbulo		18	54	1764	ue/decisoes/2017/32017D1210.md
 32017D1210	Artigo único		58	88	426	ue/decisoes/2017/32017D1210.md
-32017D1211	Preâmbulo		21	57	1287	ue/decisoes/2017/32017D1211.md
-32017D1211	Artigo 1.º	Organismo geneticamente modificado e identificador único	61	63	90	ue/decisoes/2017/32017D1211.md
-32017D1211	Artigo 2.º	Autorização	65	73	182	ue/decisoes/2017/32017D1211.md
-32017D1211	Artigo 3.º	Rotulagem	75	79	146	ue/decisoes/2017/32017D1211.md
-32017D1211	Artigo 4.º	Monitorização dos efeitos ambientais	81	85	111	ue/decisoes/2017/32017D1211.md
-32017D1211	Artigo 5.º	Registo comunitário	87	89	67	ue/decisoes/2017/32017D1211.md
-32017D1211	Artigo 6.º	Detentor da autorização	91	93	46	ue/decisoes/2017/32017D1211.md
-32017D1211	Artigo 7.º	Validade	95	97	30	ue/decisoes/2017/32017D1211.md
-32017D1211	Artigo 8.º	Destinatária	99	121	517	ue/decisoes/2017/32017D1211.md
-32017D1211	ANEXO		123	181	984	ue/decisoes/2017/32017D1211.md
-32017D1212	Preâmbulo		21	57	1317	ue/decisoes/2017/32017D1212.md
-32017D1212	Artigo 1.º	Organismo geneticamente modificado e identificador único	61	63	76	ue/decisoes/2017/32017D1212.md
-32017D1212	Artigo 2.º	Autorização	65	73	167	ue/decisoes/2017/32017D1212.md
-32017D1212	Artigo 3.º	Rotulagem	75	79	129	ue/decisoes/2017/32017D1212.md
-32017D1212	Artigo 4.º	Monitorização dos efeitos ambientais	81	85	106	ue/decisoes/2017/32017D1212.md
-32017D1212	Artigo 5.º	Registo comunitário	87	89	67	ue/decisoes/2017/32017D1212.md
-32017D1212	Artigo 6.º	Detentor da autorização	91	93	26	ue/decisoes/2017/32017D1212.md
-32017D1212	Artigo 7.º	Validade	95	97	30	ue/decisoes/2017/32017D1212.md
-32017D1212	Artigo 8.º	Destinatário	99	123	580	ue/decisoes/2017/32017D1212.md
-32017D1212	ANEXO		125	175	756	ue/decisoes/2017/32017D1212.md
+32017D1211	Artigo 1.º	Organismo geneticamente modificado e identificador único	40	42	90	ue/decisoes/2017/32017D1211.md
+32017D1211	Artigo 2.º	Autorização	44	52	182	ue/decisoes/2017/32017D1211.md
+32017D1211	Artigo 3.º	Rotulagem	54	58	146	ue/decisoes/2017/32017D1211.md
+32017D1211	Artigo 4.º	Monitorização dos efeitos ambientais	60	64	111	ue/decisoes/2017/32017D1211.md
+32017D1211	Artigo 5.º	Registo comunitário	66	70	68	ue/decisoes/2017/32017D1211.md
+32017D1211	Artigo 6.º	Detentor da autorização	72	76	44	ue/decisoes/2017/32017D1211.md
+32017D1211	Artigo 7.º	Validade	78	82	32	ue/decisoes/2017/32017D1211.md
+32017D1211	Artigo 8.º	Destinatário	84	88	68	ue/decisoes/2017/32017D1211.md
+32017D1211	ANEXO		90	156	1082	ue/decisoes/2017/32017D1211.md
+32017D1212	Artigo 1.º	Organismo geneticamente modificado e identificador único	40	42	76	ue/decisoes/2017/32017D1212.md
+32017D1212	Artigo 2.º	Autorização	44	52	167	ue/decisoes/2017/32017D1212.md
+32017D1212	Artigo 3.º	Rotulagem	54	58	129	ue/decisoes/2017/32017D1212.md
+32017D1212	Artigo 4.º	Monitorização dos efeitos ambientais	60	64	106	ue/decisoes/2017/32017D1212.md
+32017D1212	Artigo 5.º	Registo comunitário	66	70	68	ue/decisoes/2017/32017D1212.md
+32017D1212	Artigo 6.º	Detentor da autorização	72	76	44	ue/decisoes/2017/32017D1212.md
+32017D1212	Artigo 7.º	Validade	78	82	32	ue/decisoes/2017/32017D1212.md
+32017D1212	Artigo 8.º	Destinatário	84	88	68	ue/decisoes/2017/32017D1212.md
+32017D1212	ANEXO		90	146	778	ue/decisoes/2017/32017D1212.md
 32017D1212(01)	Artigo 1.º		54	56	60	ue/decisoes/2017/32017D1212(01).md
 32017D1212(01)	Artigo 2.º		58	60	19	ue/decisoes/2017/32017D1212(01).md
 32017D1212(01)	Artigo 3.º		62	82	154	ue/decisoes/2017/32017D1212(01).md
@@ -3016,39 +3014,36 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32017D2440	Artigo 2.º		52	70	402	ue/decisoes/2017/32017D2440.md
 32017D2440	ANEXO I	«ANEXO III	72	505	1696	ue/decisoes/2017/32017D2440.md
 32017D2440	ANEXO II	«ANEXO X	507	544	594	ue/decisoes/2017/32017D2440.md
-32017D2448	Preâmbulo		21	65	1614	ue/decisoes/2017/32017D2448.md
-32017D2448	Artigo 1.º	Organismo geneticamente modificado e identificador único	69	71	81	ue/decisoes/2017/32017D2448.md
-32017D2448	Artigo 2.º	Autorização	73	81	172	ue/decisoes/2017/32017D2448.md
-32017D2448	Artigo 3.º	Rotulagem	83	89	228	ue/decisoes/2017/32017D2448.md
-32017D2448	Artigo 4.º	Plano de monitorização dos efeitos ambientais	91	95	109	ue/decisoes/2017/32017D2448.md
-32017D2448	Artigo 5.º	Monitorização após colocação no mercado, em conformidade com o artigo 6.º, n.º 5, alínea e), do Regulamento (CE) n.º 1829/2003	97	101	144	ue/decisoes/2017/32017D2448.md
-32017D2448	Artigo 6.º	Registo comunitário	103	105	62	ue/decisoes/2017/32017D2448.md
-32017D2448	Artigo 7.º	Detentor da autorização	107	109	51	ue/decisoes/2017/32017D2448.md
-32017D2448	Artigo 8.º	Validade	111	113	30	ue/decisoes/2017/32017D2448.md
-32017D2448	Artigo 9.º	Destinatária	115	139	580	ue/decisoes/2017/32017D2448.md
-32017D2448	ANEXO		141	203	1205	ue/decisoes/2017/32017D2448.md
-32017D2449	Preâmbulo		21	57	1356	ue/decisoes/2017/32017D2449.md
-32017D2449	Artigo 1.º	Organismo geneticamente modificado e identificador único	61	63	78	ue/decisoes/2017/32017D2449.md
-32017D2449	Artigo 2.º	Autorização	65	73	159	ue/decisoes/2017/32017D2449.md
-32017D2449	Artigo 3.º	Rotulagem	75	79	136	ue/decisoes/2017/32017D2449.md
-32017D2449	Artigo 4.º	Plano de monitorização dos efeitos ambientais	81	85	109	ue/decisoes/2017/32017D2449.md
-32017D2449	Artigo 5.º	Método de deteção	87	89	31	ue/decisoes/2017/32017D2449.md
-32017D2449	Artigo 6.º	Registo comunitário	91	93	62	ue/decisoes/2017/32017D2449.md
-32017D2449	Artigo 7.º	Detentor da autorização	95	97	36	ue/decisoes/2017/32017D2449.md
-32017D2449	Artigo 8.º	Validade	99	101	30	ue/decisoes/2017/32017D2449.md
-32017D2449	Artigo 9.º	Destinatário	103	127	580	ue/decisoes/2017/32017D2449.md
-32017D2449	ANEXO		129	187	834	ue/decisoes/2017/32017D2449.md
-32017D2450	Preâmbulo		21	57	1392	ue/decisoes/2017/32017D2450.md
-32017D2450	Artigo 1.º	Organismo geneticamente modificado e identificador único	61	63	89	ue/decisoes/2017/32017D2450.md
-32017D2450	Artigo 2.º	Autorização	65	73	159	ue/decisoes/2017/32017D2450.md
-32017D2450	Artigo 3.º	Rotulagem	75	79	130	ue/decisoes/2017/32017D2450.md
-32017D2450	Artigo 4.º	Plano de monitorização dos efeitos ambientais	81	85	109	ue/decisoes/2017/32017D2450.md
-32017D2450	Artigo 5.º	Método de deteção	87	89	32	ue/decisoes/2017/32017D2450.md
-32017D2450	Artigo 6.º	Registo comunitário	91	93	63	ue/decisoes/2017/32017D2450.md
-32017D2450	Artigo 7.º	Detentor da autorização	95	97	60	ue/decisoes/2017/32017D2450.md
-32017D2450	Artigo 8.º	Validade	99	101	30	ue/decisoes/2017/32017D2450.md
-32017D2450	Artigo 9.º	Destinatária	103	127	580	ue/decisoes/2017/32017D2450.md
-32017D2450	ANEXO		129	189	850	ue/decisoes/2017/32017D2450.md
+32017D2448	Artigo 1.º	Organismo geneticamente modificado e identificador único	40	42	81	ue/decisoes/2017/32017D2448.md
+32017D2448	Artigo 2.º	Autorização	44	52	172	ue/decisoes/2017/32017D2448.md
+32017D2448	Artigo 3.º	Rotulagem	54	60	228	ue/decisoes/2017/32017D2448.md
+32017D2448	Artigo 4.º	Plano de monitorização dos efeitos ambientais	62	66	109	ue/decisoes/2017/32017D2448.md
+32017D2448	Artigo 5.º	Monitorização após colocação no mercado, em conformidade com o artigo 6.º, n.º 5, alínea e), do Regulamento (CE) n.º 1829/2003	68	72	144	ue/decisoes/2017/32017D2448.md
+32017D2448	Artigo 6.º	Registo comunitário	74	78	64	ue/decisoes/2017/32017D2448.md
+32017D2448	Artigo 7.º	Detentor da autorização	80	84	44	ue/decisoes/2017/32017D2448.md
+32017D2448	Artigo 8.º	Validade	86	90	32	ue/decisoes/2017/32017D2448.md
+32017D2448	Artigo 9.º	Destinatário	92	96	68	ue/decisoes/2017/32017D2448.md
+32017D2448	ANEXO		98	166	1204	ue/decisoes/2017/32017D2448.md
+32017D2449	Artigo 1.º	Organismo geneticamente modificado e identificador único	40	42	78	ue/decisoes/2017/32017D2449.md
+32017D2449	Artigo 2.º	Autorização	44	52	159	ue/decisoes/2017/32017D2449.md
+32017D2449	Artigo 3.º	Rotulagem	54	58	136	ue/decisoes/2017/32017D2449.md
+32017D2449	Artigo 4.º	Plano de monitorização dos efeitos ambientais	60	64	109	ue/decisoes/2017/32017D2449.md
+32017D2449	Artigo 5.º	Método de deteção	66	68	31	ue/decisoes/2017/32017D2449.md
+32017D2449	Artigo 6.º	Registo comunitário	70	74	64	ue/decisoes/2017/32017D2449.md
+32017D2449	Artigo 7.º	Detentor da autorização	76	80	44	ue/decisoes/2017/32017D2449.md
+32017D2449	Artigo 8.º	Validade	82	86	32	ue/decisoes/2017/32017D2449.md
+32017D2449	Artigo 9.º	Destinatário	88	92	68	ue/decisoes/2017/32017D2449.md
+32017D2449	ANEXO		94	154	832	ue/decisoes/2017/32017D2449.md
+32017D2450	Artigo 1.º	Organismo geneticamente modificado e identificador único	40	42	89	ue/decisoes/2017/32017D2450.md
+32017D2450	Artigo 2.º	Autorização	44	52	159	ue/decisoes/2017/32017D2450.md
+32017D2450	Artigo 3.º	Rotulagem	54	58	130	ue/decisoes/2017/32017D2450.md
+32017D2450	Artigo 4.º	Plano de monitorização dos efeitos ambientais	60	64	109	ue/decisoes/2017/32017D2450.md
+32017D2450	Artigo 5.º	Método de deteção	66	68	32	ue/decisoes/2017/32017D2450.md
+32017D2450	Artigo 6.º	Registo comunitário	70	74	64	ue/decisoes/2017/32017D2450.md
+32017D2450	Artigo 7.º	Detentores da autorização	76	80	58	ue/decisoes/2017/32017D2450.md
+32017D2450	Artigo 8.º	Validade	82	86	32	ue/decisoes/2017/32017D2450.md
+32017D2450	Artigo 9.º	Destinatários	88	92	90	ue/decisoes/2017/32017D2450.md
+32017D2450	ANEXO		94	166	900	ue/decisoes/2017/32017D2450.md
 32017D2451	Artigo 1.º	Organismo geneticamente modificado e identificador único	28	30	95	ue/decisoes/2017/32017D2451.md
 32017D2451	Artigo 2.º	Autorização	32	40	169	ue/decisoes/2017/32017D2451.md
 32017D2451	Artigo 3.º	Rotulagem	42	46	131	ue/decisoes/2017/32017D2451.md
@@ -3059,17 +3054,16 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32017D2451	Artigo 8.º	Validade	74	78	32	ue/decisoes/2017/32017D2451.md
 32017D2451	Artigo 9.º	Destinatários	80	88	134	ue/decisoes/2017/32017D2451.md
 32017D2451	ANEXO		90	156	942	ue/decisoes/2017/32017D2451.md
-32017D2452	Preâmbulo		21	57	1345	ue/decisoes/2017/32017D2452.md
-32017D2452	Artigo 1.º	Organismo geneticamente modificado e identificador único	61	63	77	ue/decisoes/2017/32017D2452.md
-32017D2452	Artigo 2.º	Renovação da autorização	65	73	150	ue/decisoes/2017/32017D2452.md
-32017D2452	Artigo 3.º	Rotulagem	75	81	155	ue/decisoes/2017/32017D2452.md
-32017D2452	Artigo 4.º	Método de deteção	83	85	30	ue/decisoes/2017/32017D2452.md
-32017D2452	Artigo 5.º	Monitorização dos efeitos ambientais	87	91	111	ue/decisoes/2017/32017D2452.md
-32017D2452	Artigo 6.º	Registo comunitário	93	95	67	ue/decisoes/2017/32017D2452.md
-32017D2452	Artigo 7.º	Detentores da autorização	97	105	129	ue/decisoes/2017/32017D2452.md
-32017D2452	Artigo 8.º	Validade	107	109	30	ue/decisoes/2017/32017D2452.md
-32017D2452	Artigo 9.º	Destinatário	111	143	1110	ue/decisoes/2017/32017D2452.md
-32017D2452	ANEXO		145	211	950	ue/decisoes/2017/32017D2452.md
+32017D2452	Artigo 1.º	Organismo geneticamente modificado e identificador único	40	42	77	ue/decisoes/2017/32017D2452.md
+32017D2452	Artigo 2.º	Renovação da autorização	44	52	150	ue/decisoes/2017/32017D2452.md
+32017D2452	Artigo 3.º	Rotulagem	54	60	155	ue/decisoes/2017/32017D2452.md
+32017D2452	Artigo 4.º	Método de deteção	62	64	30	ue/decisoes/2017/32017D2452.md
+32017D2452	Artigo 5.º	Monitorização dos efeitos ambientais	66	70	111	ue/decisoes/2017/32017D2452.md
+32017D2452	Artigo 6.º	Registo comunitário	72	76	68	ue/decisoes/2017/32017D2452.md
+32017D2452	Artigo 7.º	Detentor da autorização	78	82	44	ue/decisoes/2017/32017D2452.md
+32017D2452	Artigo 8.º	Validade	84	88	32	ue/decisoes/2017/32017D2452.md
+32017D2452	Artigo 9.º	Destinatário	90	94	68	ue/decisoes/2017/32017D2452.md
+32017D2452	ANEXO		96	160	872	ue/decisoes/2017/32017D2452.md
 32017D2453	Artigo 1.º	Organismo geneticamente modificado e identificador único	28	38	191	ue/decisoes/2017/32017D2453.md
 32017D2453	Artigo 2.º	Autorização	40	48	180	ue/decisoes/2017/32017D2453.md
 32017D2453	Artigo 3.º	Rotulagem	50	54	133	ue/decisoes/2017/32017D2453.md

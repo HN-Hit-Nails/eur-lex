@@ -4,7 +4,7 @@ nome_curto: Resiliência operacional digital (DORA)
 parte: considerandos
 nota: Preâmbulo do texto original publicado no JO (os consolidados não o incluem).
 url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32022R2554
-obtido_em: '2026-12-07'
+obtido_em: '2026-12-14'
 ---
 
 # Regulamento 32022R2554 — Resiliência operacional digital (DORA) — considerandos

@@ -1022,30 +1022,31 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32009L0106	Artigo 3.º		64	66	33	ue/diretivas/2009/32009L0106.md
 32009L0106	Artigo 4.º		68	80	54	ue/diretivas/2009/32009L0106.md
 32009L0106	ANEXO	«ANEXO V	82	104	475	ue/diretivas/2009/32009L0106.md
-32009L0110	Artigo 1.º	Objecto e âmbito de aplicação	38	58	501	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 2.º	Definições	60	70	278	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 3.º	Regras prudenciais gerais	74	102	944	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 4.º	Capital inicial	104	106	72	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 5.º	Fundos próprios	108	130	941	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 6.º	Actividades	132	152	446	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 7.º	Requisitos de garantia	154	166	595	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 8.º	Relações com países terceiros	168	174	199	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 9.º	Isenções facultativas	176	208	1133	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 10.º	Proibição de emitir moeda electrónica	212	214	60	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 11.º	Emissão e carácter reembolsável	216	242	527	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 12.º	Proibição de juros	244	246	56	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 13.º	Procedimentos de reclamação e reparação extrajudicial para resolução de litígios	248	250	84	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 14.º	Medidas de execução	254	258	180	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 15.º	Procedimento de comité	260	264	83	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 16.º	Harmonização total	266	270	179	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 17.º	Revisão	272	274	103	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 18.º	Disposições transitórias	276	296	1006	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 19.º	Alteração à Directiva 2005/60/CE	298	308	354	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 20.º	Alterações à Directiva 2006/48/CE	310	328	196	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 21.º	Revogação	330	334	72	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 22.º	Transposição	336	344	196	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 23.º	Entrada em vigor	346	348	39	ue/diretivas/2009/32009L0110.md
-32009L0110	Artigo 24.º	Destinatários	350	358	122	ue/diretivas/2009/32009L0110.md
+32009L0110	Preâmbulo		22	94	5406	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 1.º	Objecto e âmbito de aplicação	100	120	504	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 2.º	Definições	122	132	280	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 3.º	Regras prudenciais gerais	136	156	845	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 4.º	Capital inicial	158	160	72	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 5.º	Fundos próprios	162	184	942	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 6.º	Actividades	186	206	448	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 7.º	Requisitos de garantia	208	220	595	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 8.º	Relações com países terceiros	222	228	199	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 9.º	Isenções facultativas	230	262	1135	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 10.º	Proibição de emitir moeda electrónica	266	268	60	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 11.º	Emissão e carácter reembolsável	270	296	530	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 12.º	Proibição de juros	298	300	56	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 13.º	Procedimentos de reclamação e reparação extrajudicial para resolução de litígios	302	304	84	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 14.º	Medidas de execução	308	312	180	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 15.º	Procedimento de comité	314	318	83	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 16.º	Harmonização total	320	324	179	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 17.º	Revisão	326	328	103	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 18.º	Disposições transitórias	330	340	652	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 19.º	Alteração à Directiva 2005/60/CE	342	356	375	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 20.º	Alterações à Directiva 2006/48/CE	358	373	102	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 21.º	Revogação	375	379	72	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 22.º	Transposição	381	389	196	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 23.º	Entrada em vigor	391	393	39	ue/diretivas/2009/32009L0110.md
+32009L0110	Artigo 24.º	Destinatários	395	431	192	ue/diretivas/2009/32009L0110.md
 32009L0113	Preâmbulo		22	46	432	ue/diretivas/2009/32009L0113.md
 32009L0113	Artigo 1.º		50	52	29	ue/diretivas/2009/32009L0113.md
 32009L0113	Artigo 2.º		54	60	171	ue/diretivas/2009/32009L0113.md
