@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2012-178531
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-960670621
 eli: https://data.dre.pt/eli/dec-lei/136/2012/p/cons/20261126/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-12-14'
+obtido_em: '2026-12-21'
 ---
 
 # Decreto-Lei n.º 136/2012

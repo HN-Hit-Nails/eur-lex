@@ -13,7 +13,7 @@ url_dre: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2003-220944
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34444575
 eli: https://data.dre.pt/eli/dec-lei/38/2003/p/cons/20030910/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-12-14'
+obtido_em: '2026-12-21'
 ---
 
 # Decreto-Lei n.º 38/2003

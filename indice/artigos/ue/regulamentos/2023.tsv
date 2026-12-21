@@ -1593,12 +1593,6 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32023R0824	Artigo 1.º		58	60	36	ue/regulamentos/2023/32023R0824.md
 32023R0824	Artigo 2.º		62	80	287	ue/regulamentos/2023/32023R0824.md
 32023R0824	ANEXO		82	219	2206	ue/regulamentos/2023/32023R0824.md
-32023R0825	Preâmbulo		18	372	17143	ue/regulamentos/2023/32023R0825.md
-32023R0825	Artigo 1.º		376	384	404	ue/regulamentos/2023/32023R0825.md
-32023R0825	Artigo 2.º		386	388	52	ue/regulamentos/2023/32023R0825.md
-32023R0825	Artigo 3.º		390	392	64	ue/regulamentos/2023/32023R0825.md
-32023R0825	Artigo 4.º		394	406	205	ue/regulamentos/2023/32023R0825.md
-32023R0825	Artigo 5.º		408	448	1155	ue/regulamentos/2023/32023R0825.md
 32023R0826	Artigo 1.º	Objeto	30	32	74	ue/regulamentos/2023/32023R0826.md
 32023R0826	Artigo 2.º	Definições	34	78	878	ue/regulamentos/2023/32023R0826.md
 32023R0826	Artigo 3.º	Requisitos de conceção ecológica	80	82	24	ue/regulamentos/2023/32023R0826.md
@@ -6840,34 +6834,34 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32023R2771	Artigo 1.º		40	42	33	ue/regulamentos/2023/32023R2771.md
 32023R2771	Artigo 2.º		44	58	95	ue/regulamentos/2023/32023R2771.md
 32023R2771	ANEXO	«ANEXO I-A	60	95	8359	ue/regulamentos/2023/32023R2771.md
-32023R2772	Artigo 1.º	Objeto	30	32	89	ue/regulamentos/2023/32023R2772.md
-32023R2772	Artigo 2.º	Entrada em vigor e aplicação	34	42	105	ue/regulamentos/2023/32023R2772.md
-32023R2772	ANEXO I	NORMAS EUROPEIAS DE RELATO DE SUSTENTABILIDADE (ESRS)	44	697	18520	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A	Requisitos de aplicação	699	841	4346	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice B	Características qualitativas das informações	843	915	2673	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice C	Lista dos requisitos de divulgação introduzidos progressivamente	917	945	3704	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice D	Estrutura das demonstrações de sustentabilidade das ESRS	947	964	290	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice E	Fluxograma para determinar as divulgações a incluir ao abrigo da ESRS	966	970	417	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice F	Exemplo da estrutura das demonstrações de sustentabilidade das ESRS	972	976	102	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice G	Exemplo de inserção por remissão	978	1582	14390	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A	Requisitos de aplicação	1584	1716	3743	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice B	Lista de pontos de dados constantes de normas transversais e temáticas decorrentes de outra legislação da UE	1718	1787	3874	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice C	Requisitos de divulges/aplicação constantes de ESRS temáticas aplicáveis conjuntamente com as divulgações gerais da ESRS 2	1789	2233	10850	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A	Requisitos de aplicação	2235	3149	25470	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A	Requisitos de aplicação	3151	3526	7934	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A	Requisitos de aplicação	3528	4019	11322	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A	Requisitos de aplicação	4021	4641	14661	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A	Requisitos de aplicação	4643	5367	17212	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A	Requisitos de aplicação	5369	5894	17777	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A.1	Requisitos de aplicação para as divulgações relacionadas com a ESRS 2	5896	5915	761	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A.2	Requisitos de aplicação para a ESRS S1-1 — Políticas relacionadas com a própria mão de obra	5917	5936	797	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A.3	Requisitos de aplicação para a ESRS S1-4 — Tomada de medidas sobre os impactos materiais na própria mão de obra e abordagens para gerir os riscos materiais e pr	5938	5957	859	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A.4	Requisitos de aplicação para a ESRS S1-5 — Metas relacionadas com a gestão dos impactos materiais negativos, a promoção de impactos positivos e a gestão de risc	5959	6224	7885	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A	Requisitos de aplicação	6226	6648	13744	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A	Requisitos de aplicação	6650	7070	13619	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A	Requisitos de aplicação	7072	7444	10081	ue/regulamentos/2023/32023R2772.md
-32023R2772	Apêndice A	Requisitos de aplicação	7446	7562	2418	ue/regulamentos/2023/32023R2772.md
-32023R2772	ANEXO II	ACRÓNIMOS E GLOSSÁRIO	7564	8179	40046	ue/regulamentos/2023/32023R2772.md
+32023R2772	Artigo 1.º	Objeto	33	35	89	ue/regulamentos/2023/32023R2772.md
+32023R2772	Artigo 2.º	Entrada em vigor e aplicação	37	45	105	ue/regulamentos/2023/32023R2772.md
+32023R2772	ANEXO I	NORMAS EUROPEIAS DE RELATO DE SUSTENTABILIDADE (ESRS)	47	700	18520	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A	Requisitos de aplicação	702	844	4346	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice B	Características qualitativas das informações	846	918	2673	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice C	Lista dos requisitos de divulgação introduzidos progressivamente	920	948	3704	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice D	Estrutura das demonstrações de sustentabilidade das ESRS	950	967	290	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice E	Fluxograma para determinar as divulgações a incluir ao abrigo da ESRS	969	973	417	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice F	Exemplo da estrutura das demonstrações de sustentabilidade das ESRS	975	979	102	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice G	Exemplo de inserção por remissão	981	1585	14390	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A	Requisitos de aplicação	1587	1719	3743	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice B	Lista de pontos de dados constantes de normas transversais e temáticas decorrentes de outra legislação da UE	1721	1790	3874	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice C	Requisitos de divulges/aplicação constantes de ESRS temáticas aplicáveis conjuntamente com as divulgações gerais da ESRS 2	1792	2236	10850	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A	Requisitos de aplicação	2238	3152	25470	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A	Requisitos de aplicação	3154	3529	7934	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A	Requisitos de aplicação	3531	4022	11322	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A	Requisitos de aplicação	4024	4644	14661	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A	Requisitos de aplicação	4646	5370	17212	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A	Requisitos de aplicação	5372	5897	17777	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A.1	Requisitos de aplicação para as divulgações relacionadas com a ESRS 2	5899	5918	761	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A.2	Requisitos de aplicação para a ESRS S1-1 — Políticas relacionadas com a própria mão de obra	5920	5939	797	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A.3	Requisitos de aplicação para a ESRS S1-4 — Tomada de medidas sobre os impactos materiais na própria mão de obra e abordagens para gerir os riscos materiais e pr	5941	5960	859	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A.4	Requisitos de aplicação para a ESRS S1-5 — Metas relacionadas com a gestão dos impactos materiais negativos, a promoção de impactos positivos e a gestão de risc	5962	6227	7885	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A	Requisitos de aplicação	6229	6651	13744	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A	Requisitos de aplicação	6653	7073	13619	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A	Requisitos de aplicação	7075	7447	10081	ue/regulamentos/2023/32023R2772.md
+32023R2772	Apêndice A	Requisitos de aplicação	7449	7565	2418	ue/regulamentos/2023/32023R2772.md
+32023R2772	ANEXO II	ACRÓNIMOS E GLOSSÁRIO	7567	8182	40046	ue/regulamentos/2023/32023R2772.md
 32023R2773	Preâmbulo		18	42	1116	ue/regulamentos/2023/32023R2773.md
 32023R2773	Artigo 1.º		46	60	388	ue/regulamentos/2023/32023R2773.md
 32023R2773	Artigo 2.º		62	100	1107	ue/regulamentos/2023/32023R2773.md

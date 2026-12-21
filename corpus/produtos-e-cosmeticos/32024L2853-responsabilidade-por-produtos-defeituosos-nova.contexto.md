@@ -1,7 +1,7 @@
 ---
 celex: 32024L2853
 parte: contexto
-obtido_em: '2026-12-14'
+obtido_em: '2026-12-21'
 ---
 
 # Diretiva 32024L2853 — Responsabilidade por produtos defeituosos (nova) — contexto

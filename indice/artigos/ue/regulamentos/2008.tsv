@@ -787,15 +787,16 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32008R0420	Artigo 16.º		221	227	64	ue/regulamentos/2008/32008R0420.md
 32008R0420	Artigo 17.º		229	235	105	ue/regulamentos/2008/32008R0420.md
 32008R0420	Artigo 18.º		237	255	336	ue/regulamentos/2008/32008R0420.md
-32008R0429	Artigo 1.º		36	44	147	ue/regulamentos/2008/32008R0429.md
-32008R0429	Artigo 2.º		46	58	279	ue/regulamentos/2008/32008R0429.md
-32008R0429	Artigo 3.º		60	72	180	ue/regulamentos/2008/32008R0429.md
-32008R0429	Artigo 4.º		74	80	168	ue/regulamentos/2008/32008R0429.md
-32008R0429	Artigo 5.º		82	88	68	ue/regulamentos/2008/32008R0429.md
-32008R0429	ANEXO I	FORMULÁRIO DE PEDIDO REFERIDO NO N.º 1 DO ARTIGO 2.º E DADOS ADMINISTRATIVOS	90	419	1676	ue/regulamentos/2008/32008R0429.md
-32008R0429	ANEXO II	REQUISITOS GERAIS A CUMPRIR PELO PROCESSO PREVISTO NO ARTIGO 3.º	421	1428	26169	ue/regulamentos/2008/32008R0429.md
-32008R0429	ANEXO III	REQUISITOS ESPECÍFICOS A SATISFAZER PELO PROCESSO PREVISTO NO ARTIGO 3.º NO QUE DIZ RESPEITO A CERTAS CATEGORIAS DE ADITIVOS OU CERTAS SITUAÇÕES PARTICULARES, T	1430	2361	18153	ue/regulamentos/2008/32008R0429.md
-32008R0429	ANEXO IV	Categorias e definições de animais-alvo e indicação da duração mínima dos estudos de eficácia	2363	2497	3459	ue/regulamentos/2008/32008R0429.md
+32008R0429	Artigo 1.º	Definições	32	42	158	ue/regulamentos/2008/32008R0429.md
+32008R0429	Artigo 2.º		44	56	278	ue/regulamentos/2008/32008R0429.md
+32008R0429	Artigo 3.º		58	76	226	ue/regulamentos/2008/32008R0429.md
+32008R0429	Artigo 4.º		78	84	168	ue/regulamentos/2008/32008R0429.md
+32008R0429	Artigo 5.º		86	94	70	ue/regulamentos/2008/32008R0429.md
+32008R0429	ANEXO I	FORMULÁRIO DE PEDIDO REFERIDO NO ARTIGO 2.º, N.º 1	96	252	1048	ue/regulamentos/2008/32008R0429.md
+32008R0429	ANEXO II	REQUISITOS GERAIS A CUMPRIR PELO PROCESSO PREVISTO NO ARTIGO 3.º	254	1341	26545	ue/regulamentos/2008/32008R0429.md
+32008R0429	ANEXO III	REQUISITOS ESPECÍFICOS A SATISFAZER PELO PROCESSO PREVISTO NO ARTIGO 3.º NO QUE DIZ RESPEITO A CERTAS CATEGORIAS DE ADITIVOS OU CERTAS SITUAÇÕES PARTICULARES, T	1343	2300	18414	ue/regulamentos/2008/32008R0429.md
+32008R0429	ANEXO IV	DESIGNAÇÃO DAS CATEGORIAS DE ANIMAIS-ALVO E DURAÇÃO MÍNIMA DOS ESTUDOS DE EFICÁCIA A LONGO PRAZO	2302	2497	6920	ue/regulamentos/2008/32008R0429.md
+32008R0429	ANEXO V	DEFINIÇÃO DAS ESPÉCIES ANIMAIS RESPETIVAS E DIFERENCIAÇÃO ENTRE ESPÉCIES PRINCIPAIS E ESPÉCIES MENORES NO QUE DIZ RESPEITO ÀS ESPÉCIES ANIMAIS PRODUTORAS DE GÉN	2499	2673	3669	ue/regulamentos/2008/32008R0429.md
 32008R0438	Preâmbulo		18	36	364	ue/regulamentos/2008/32008R0438.md
 32008R0438	Artigo 1.º		40	42	25	ue/regulamentos/2008/32008R0438.md
 32008R0438	Artigo 2.º		44	60	219	ue/regulamentos/2008/32008R0438.md
@@ -2436,46 +2437,46 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32008R1332	Artigo 22.º	Alterações à Directiva 2001/112/CE	348	356	136	ue/regulamentos/2008/32008R1332.md
 32008R1332	Artigo 23.º	Alteração ao Regulamento (CE) n.º 258/97	358	362	80	ue/regulamentos/2008/32008R1332.md
 32008R1332	Artigo 24.º	Entrada em vigor	364	414	444	ue/regulamentos/2008/32008R1332.md
-32008R1333	Artigo 1.º	Objecto	149	159	308	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 2.º	Âmbito de aplicação	161	183	376	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 3.º	Definições	185	239	1196	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 4.º	Listas comunitárias de aditivos alimentares	243	253	240	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 5.º	Proibição de aditivos alimentares não conformes e/ou de géneros alimentícios não conformes	255	257	83	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 6.º	Condições gerais para a inclusão nas listas comunitárias e para a utilização de aditivos alimentares	259	283	588	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 7.º	Condições específicas aplicáveis aos edulcorantes	285	293	196	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 8.º	Condições específicas aplicáveis aos corantes	295	303	166	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 9.º	Classes funcionais de aditivos alimentares	305	311	175	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 10.º	Conteúdo das listas comunitárias de aditivos alimentares	313	331	304	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 11.º	Teores de utilização de aditivos alimentares	333	349	378	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 12.º	Alterações do processo de produção ou dos materiais de base de um aditivo alimentar já incluído numa lista comunitária	351	353	170	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 13.º	Aditivos alimentares abrangidos pelo Regulamento (CE) n.º 1829/2003	355	359	195	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 14.º	Especificações dos aditivos alimentares	361	363	128	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 15.º	Utilização de aditivos em géneros alimentícios não transformados	367	369	64	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 16.º	Utilização de aditivos alimentares nos géneros alimentícios destinados a lactentes e a crianças de tenra idade	371	373	129	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 17.º	Utilização de corantes para marcações	375	377	214	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 18.º	Princípio da transferência	379	399	566	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 19.º	Decisões interpretativas	401	409	141	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 20.º	Géneros alimentícios tradicionais	411	413	70	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 21.º	Rotulagem de aditivos alimentares não destinados à venda ao consumidor final	417	421	225	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 22.º	Requisitos gerais de rotulagem dos aditivos alimentares não destinados à venda ao consumidor final	423	453	810	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 23.º	Rotulagem de aditivos alimentares destinados à venda ao consumidor final	455	473	488	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 24.º	Requisitos de rotulagem dos géneros alimentícios que contêm determinados corantes alimentares	475	481	192	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 25.º	Outros requisitos em matéria de rotulagem	483	485	94	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 26.º	Dever de informação	489	493	117	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 27.º	Controlo do consumo de aditivos alimentares	495	499	138	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 28.º	Comité	501	513	235	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 29.º	Financiamento comunitário de políticas harmonizadas	515	517	57	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 30.º	Elaboração das listas comunitárias de aditivos alimentares	521	537	795	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 31.º	Medidas transitórias	539	545	249	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 32.º	Reavaliação de aditivos alimentares autorizados	547	551	121	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 33.º	Revogação	553	579	164	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 34.º	Disposições transitórias	581	591	227	ue/regulamentos/2008/32008R1333.md
-32008R1333	Artigo 35.º	Entrada em vigor	593	601	159	ue/regulamentos/2008/32008R1333.md
-32008R1333	ANEXO I		603	667	1440	ue/regulamentos/2008/32008R1333.md
-32008R1333	ANEXO II		669	6821	136766	ue/regulamentos/2008/32008R1333.md
-32008R1333	ANEXO III		6823	7666	18341	ue/regulamentos/2008/32008R1333.md
-32008R1333	ANEXO IV	Géneros alimentícios tradicionais relativamente aos quais determinados Estados-Membros podem continuar a proibir a utilização de determinadas categorias de adit	7668	7684	405	ue/regulamentos/2008/32008R1333.md
-32008R1333	ANEXO V	Lista dos corantes alimentares a que se refere o artigo 24.º acerca dos quais deve ser incluída informação adicional na rotulagem dos géneros alimentícios	7686	7714	530	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 1.º	Objecto	152	162	308	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 2.º	Âmbito de aplicação	164	186	376	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 3.º	Definições	188	242	1196	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 4.º	Listas comunitárias de aditivos alimentares	246	256	240	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 5.º	Proibição de aditivos alimentares não conformes e/ou de géneros alimentícios não conformes	258	260	83	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 6.º	Condições gerais para a inclusão nas listas comunitárias e para a utilização de aditivos alimentares	262	286	588	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 7.º	Condições específicas aplicáveis aos edulcorantes	288	296	196	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 8.º	Condições específicas aplicáveis aos corantes	298	306	166	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 9.º	Classes funcionais de aditivos alimentares	308	314	175	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 10.º	Conteúdo das listas comunitárias de aditivos alimentares	316	334	304	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 11.º	Teores de utilização de aditivos alimentares	336	352	378	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 12.º	Alterações do processo de produção ou dos materiais de base de um aditivo alimentar já incluído numa lista comunitária	354	356	170	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 13.º	Aditivos alimentares abrangidos pelo Regulamento (CE) n.º 1829/2003	358	362	195	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 14.º	Especificações dos aditivos alimentares	364	366	128	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 15.º	Utilização de aditivos em géneros alimentícios não transformados	370	372	64	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 16.º	Utilização de aditivos alimentares nos géneros alimentícios destinados a lactentes e a crianças de tenra idade	374	376	129	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 17.º	Utilização de corantes para marcações	378	380	214	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 18.º	Princípio da transferência	382	402	566	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 19.º	Decisões interpretativas	404	412	141	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 20.º	Géneros alimentícios tradicionais	414	416	70	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 21.º	Rotulagem de aditivos alimentares não destinados à venda ao consumidor final	420	424	225	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 22.º	Requisitos gerais de rotulagem dos aditivos alimentares não destinados à venda ao consumidor final	426	456	810	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 23.º	Rotulagem de aditivos alimentares destinados à venda ao consumidor final	458	476	488	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 24.º	Requisitos de rotulagem dos géneros alimentícios que contêm determinados corantes alimentares	478	484	192	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 25.º	Outros requisitos em matéria de rotulagem	486	488	94	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 26.º	Dever de informação	492	496	117	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 27.º	Controlo do consumo de aditivos alimentares	498	502	138	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 28.º	Comité	504	516	235	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 29.º	Financiamento comunitário de políticas harmonizadas	518	520	57	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 30.º	Elaboração das listas comunitárias de aditivos alimentares	524	540	795	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 31.º	Medidas transitórias	542	548	249	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 32.º	Reavaliação de aditivos alimentares autorizados	550	554	121	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 33.º	Revogação	556	582	164	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 34.º	Disposições transitórias	584	594	227	ue/regulamentos/2008/32008R1333.md
+32008R1333	Artigo 35.º	Entrada em vigor	596	604	159	ue/regulamentos/2008/32008R1333.md
+32008R1333	ANEXO I		606	670	1440	ue/regulamentos/2008/32008R1333.md
+32008R1333	ANEXO II		672	6824	136766	ue/regulamentos/2008/32008R1333.md
+32008R1333	ANEXO III		6826	7669	18341	ue/regulamentos/2008/32008R1333.md
+32008R1333	ANEXO IV	Géneros alimentícios tradicionais relativamente aos quais determinados Estados-Membros podem continuar a proibir a utilização de determinadas categorias de adit	7671	7687	405	ue/regulamentos/2008/32008R1333.md
+32008R1333	ANEXO V	Lista dos corantes alimentares a que se refere o artigo 24.º acerca dos quais deve ser incluída informação adicional na rotulagem dos géneros alimentícios	7689	7717	530	ue/regulamentos/2008/32008R1333.md
 32008R1334	Artigo 1.º	Objecto	64	74	253	ue/regulamentos/2008/32008R1334.md
 32008R1334	Artigo 2.º	Âmbito de aplicação	76	94	239	ue/regulamentos/2008/32008R1334.md
 32008R1334	Artigo 3.º	Definições	96	154	1216	ue/regulamentos/2008/32008R1334.md

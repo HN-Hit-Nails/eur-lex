@@ -3323,11 +3323,6 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32013R0765	Artigo 1.º		38	40	22	ue/regulamentos/2013/32013R0765.md
 32013R0765	Artigo 2.º		42	60	120	ue/regulamentos/2013/32013R0765.md
 32013R0765	ANEXO		62	70	57	ue/regulamentos/2013/32013R0765.md
-32013R0766	Preâmbulo		18	38	480	ue/regulamentos/2013/32013R0766.md
-32013R0766	Artigo 1.º		42	44	48	ue/regulamentos/2013/32013R0766.md
-32013R0766	Artigo 2.º		46	48	78	ue/regulamentos/2013/32013R0766.md
-32013R0766	Artigo 3.º		50	66	112	ue/regulamentos/2013/32013R0766.md
-32013R0766	ANEXO		68	73	449	ue/regulamentos/2013/32013R0766.md
 32013R0767	Preâmbulo		18	42	439	ue/regulamentos/2013/32013R0767.md
 32013R0767	Artigo 1.º	Retirada da aprovação	46	48	24	ue/regulamentos/2013/32013R0767.md
 32013R0767	Artigo 2.º	Revogação do Regulamento de Execução (UE) n.º 1278/2011	50	52	33	ue/regulamentos/2013/32013R0767.md
@@ -5046,11 +5041,6 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32013R1229	Artigo 2.º		46	48	78	ue/regulamentos/2013/32013R1229.md
 32013R1229	Artigo 3.º		50	66	142	ue/regulamentos/2013/32013R1229.md
 32013R1229	ANEXO		68	78	1046	ue/regulamentos/2013/32013R1229.md
-32013R1230	Preâmbulo		18	38	456	ue/regulamentos/2013/32013R1230.md
-32013R1230	Artigo 1.º		42	44	48	ue/regulamentos/2013/32013R1230.md
-32013R1230	Artigo 2.º		46	48	78	ue/regulamentos/2013/32013R1230.md
-32013R1230	Artigo 3.º		50	66	142	ue/regulamentos/2013/32013R1230.md
-32013R1230	ANEXO		68	73	386	ue/regulamentos/2013/32013R1230.md
 32013R1231	Preâmbulo		18	38	456	ue/regulamentos/2013/32013R1231.md
 32013R1231	Artigo 1.º		42	44	48	ue/regulamentos/2013/32013R1231.md
 32013R1231	Artigo 2.º		46	48	81	ue/regulamentos/2013/32013R1231.md
@@ -5555,182 +5545,182 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32013R1304	ANEXO I		398	488	1252	ue/regulamentos/2013/32013R1304.md
 32013R1304	ANEXO II		490	530	738	ue/regulamentos/2013/32013R1304.md
 32013R1304	ANEXO III		532	581	1075	ue/regulamentos/2013/32013R1304.md
-32013R1308	Artigo 1.º	Âmbito de aplicação	49	103	368	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 2.º	Disposições gerais da política agrícola comum (PAC)	105	109	62	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 3.º	Definições	111	135	390	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 4.º	Adaptações da nomenclatura da pauta aduaneira comum utilizada para os produtos agrícolas	137	141	103	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 5.º	Taxas de conversão para o arroz	143	147	72	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 6.º	Campanhas de comercialização	149	173	228	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 7.º	Limiares de referência	175	211	584	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 8.º	Âmbito de aplicação	221	227	92	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 9.º	Origem dos produtos elegíveis	229	231	94	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 10.º	Grelha da União para a classificação das carcaças	233	237	142	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 11.º	Produtos elegíveis para intervenção pública	241	255	266	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 12.º	Períodos de intervenção pública	257	271	110	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 13.º	Abertura e suspensão da intervenção pública	273	287	391	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 14.º	Compra a preço fixado ou por concurso	289	291	106	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 15.º	Preço de intervenção pública	293	301	138	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 16.º	Princípios gerais aplicáveis ao escoamento das existências de intervenção pública	303	325	332	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 17.º	Produtos elegíveis	329	355	298	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 18.º	Condições de concessão da ajuda	357	373	303	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 19.º	Poderes delegados	377	417	1266	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 20.º	Competências de execução de acordo com o procedimento de exame	419	477	1192	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 21.º	Outras competências de execução	479	491	116	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 22.º	Grupo-alvo	499	501	91	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 23.º	Ajuda ao fornecimento de fruta e produtos hortícolas nas escolas, e de leite escolar, medidas educativas de apoio e custos conexos	503	569	1702	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 23.º-A	Disposições financeiras	571	625	1491	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 24.º	Delegação de poderes	627	655	755	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 25.º	Competências de execução nos termos do procedimento de exame	657	675	251	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 61.º	Duração	681	685	85	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 62.º	Autorizações	689	725	1202	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 63.º	Mecanismo de salvaguarda para novas plantações	727	765	780	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 64.º	Concessão de autorizações para novas plantações	767	845	952	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 65.º	Papel das organizações profissionais	847	855	186	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 66.º	Replantações	857	891	900	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 67.º	Regra de minimis	893	901	172	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 68.º	Disposições transitórias	903	923	416	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 69.º	Poderes delegados	925	941	224	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 70.º	Competências de execução de acordo com o procedimento de exame	943	951	108	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 71.º	Plantações não autorizadas	955	967	266	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 72.º	Competências de execução de acordo com o procedimento de exame	969	973	119	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 73.º	Âmbito de aplicação	983	985	135	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 74.º	Princípio geral	989	991	63	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 75.º	Estabelecimento e teor	993	1065	1335	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 76.º	Requisitos adicionais para a comercialização de produtos no setor das frutas e produtos hortícolas	1067	1075	392	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 77.º	Certificação do lúpulo	1077	1105	424	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 78.º	Definições, designações e denominações de venda respeitantes a determinados setores e produtos	1107	1143	629	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 79.º	Tolerância	1145	1149	174	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 80.º	Práticas enológicas e métodos de análise	1151	1193	874	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 81.º	Castas de uva de vinho	1195	1229	687	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 82.º	Utilização específica dos vinhos que não correspondam às categorias enumeradas no Anexo VII, Parte II	1231	1233	152	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 83.º	Regras nacionais para certos produtos e setores	1235	1247	517	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 84.º	Disposições gerais	1251	1255	125	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 85.º	Menções reservadas facultativas existentes	1257	1263	119	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 86.º	Reserva, alteração e cancelamento das menções reservadas facultativas	1265	1275	180	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 87.º	Menções reservadas facultativas adicionais	1277	1291	362	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 88.º	Restrições à utilização de menções reservadas facultativas	1293	1299	175	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 89.º	Disposições gerais	1303	1309	158	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 90.º	Disposições especiais aplicáveis às importações de vinho	1311	1331	394	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 90.º-A	Controlos e sanções relativos às regras de comercialização	1335	1363	698	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 91.º	Competências de execução nos termos do procedimento de exame	1367	1385	349	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 92.º	Âmbito de aplicação	1391	1409	236	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 93.º	Definições	1413	1459	594	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 94.º	Caderno de especificações	1461	1495	740	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 95.º	Documento único	1497	1527	307	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 100.º	Homonímia	1529	1541	192	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 103.º	Proteção	1543	1549	63	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 106.º-A	Rotulagem e apresentação temporárias	1551	1559	230	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 107.º	Nomes de vinhos atualmente protegidos	1561	1567	101	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 108.º	Taxas	1569	1571	76	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 109.º	Poderes delegados	1573	1607	646	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 110.º	Competências de execução	1609	1623	121	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 112.º	Definição	1627	1633	140	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 113.º	Proteção	1635	1651	274	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 113.º-A	Relação com as denominações de origem e indicações geográficas	1653	1661	194	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 114.º	Poderes delegados	1663	1683	415	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 115.º	Competências de execução de acordo com o procedimento de exame	1685	1701	340	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 116.º	Outras competências de execução	1703	1707	73	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 116.º-A	Controlos	1711	1733	721	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 117.º	Definição	1737	1743	118	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 118.º	Aplicabilidade das regras horizontais	1745	1749	157	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 119.º	Indicações obrigatórias	1751	1819	1197	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 120.º	Indicações facultativas	1821	1855	630	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 121.º	Línguas	1857	1861	176	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 122.º	Poderes delegados	1863	1927	899	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 123.º	Competências de execução de acordo com o procedimento de exame	1929	1931	137	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 125.º	Acordos no setor do açúcar	1941	1961	468	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 126.º	Comunicação dos preços no mercado do açúcar	1963	1973	181	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 145.º	Cadastro vitícola e inventário do potencial de produção	1977	1985	400	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 146.º	Autoridades nacionais competentes no setor vitivinícola	1987	1991	211	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 147.º	Documentos de acompanhamento e registo	1993	2023	425	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 147.º-A	Atrasos de pagamento nas vendas de vinhos a granel	2025	2033	317	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 148.º	Relações contratuais no setor do leite e dos produtos lácteos	2037	2111	1438	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 149.º	Negociações contratuais no setor do leite e dos produtos lácteos	2113	2167	1106	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 151.º	Declarações obrigatórias no setor do leite e dos produtos lácteos	2169	2189	300	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 152.º	Organizações de produtores	2195	2317	2310	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 153.º	Estatutos das organizações de produtores	2319	2363	716	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 154.º	Reconhecimento das organizações de produtores	2365	2403	702	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 155.º	Externalização	2405	2407	152	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 156.º	Associações de organizações de produtores	2409	2415	224	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 157.º	Organizações interprofissionais	2417	2489	1422	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 158.º	Reconhecimento das organizações interprofissionais	2491	2529	701	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 159.º		2533	2553	145	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 160.º	Organizações de produtores no setor das frutas e dos produtos hortícolas	2555	2561	181	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 161.º	Reconhecimento das organizações de produtores no setor do leite e dos produtos lácteos	2563	2599	638	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 162.º	Organizações interprofissionais nos setores do azeite e das azeitonas de mesa e do tabaco	2601	2609	153	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 163.º	Reconhecimento de organizações interprofissionais no setor do leite e dos produtos lácteos	2611	2643	542	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 164.º	Extensão das regras	2647	2711	1093	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 165.º	Contribuições financeiras de não-membros	2713	2717	316	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 166.º	Medidas para facilitar a adaptação da oferta às exigências do mercado	2721	2733	190	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 166.º-A	Regulação da oferta de produtos agrícolas com uma denominação de origem protegida ou uma indicação geográfica protegida	2735	2787	1608	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 167.º	Regras de comercialização para melhorar e estabilizar o funcionamento do mercado comum vitivinícola	2789	2811	493	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 167.º-A	Regras de comercialização para melhorar e estabilizar o funcionamento do mercado comum no setor do azeite	2813	2829	254	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 168.º	Relações contratuais	2833	2919	1632	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 172.º-A	Partilha de valor	2925	2929	120	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 172.º-B	Orientação por parte de organizações interprofissionais e agrupamentos de produtores para a venda de uvas, mostos e vinhos a granel com denominação de origem pr	2931	2941	500	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 173.º	Poderes delegados	2945	2977	1286	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 174.º	Competências de execução nos termos do procedimento de exame	2979	3009	497	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 175.º	Outras competências de execução	3011	3031	225	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 176.º	Regras gerais	3037	3079	331	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 177.º	Poderes delegados	3081	3099	545	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 178.º	Competências de execução de acordo com o procedimento de exame	3101	3121	274	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 179.º	Outras competências de execução	3123	3133	111	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 180.º	Execução de acordos internacionais e de certos outros atos	3137	3139	138	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 181.º	Regime de preços de entrada para certos produtos dos setores das frutas e produtos hortícolas, das frutas e produtos hortícolas transformados e vitivinícola	3141	3151	296	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 182.º	Direitos de importação adicionais	3153	3175	558	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 183.º	Outras competências de execução	3177	3185	158	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 184.º	Contingentes pautais	3189	3209	457	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 185.º	Contingentes pautais específicos	3211	3213	151	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 186.º	Poderes delegados	3215	3227	513	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 187.º	Competências de execução de acordo com o procedimento de exame	3229	3257	364	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 188.º	Processo de repartição de contingentes pautais	3259	3267	201	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 189.º	Importações de cânhamo	3271	3281	257	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 190.º	Importações de lúpulo	3283	3293	346	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 191.º	Derrogações para os produtos importados e garantia especial no setor vitivinícola	3295	3309	311	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 193.º-A	Suspensão dos direitos de importação sobre melaços	3311	3317	155	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 194.º	Medidas de salvaguarda	3321	3337	459	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 195.º	Suspensão dos regimes de transformação sob controlo aduaneiro e de aperfeiçoamento ativo	3339	3347	374	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 205.º	Suspensão do regime de aperfeiçoamento passivo	3357	3365	309	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 206.º	Orientações da Comissão para a aplicação das regras de concorrência à agricultura	3371	3381	237	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 207.º	Mercado relevante	3383	3391	223	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 208.º	Posição dominante	3393	3397	108	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 209.º	Exceções relativas aos objetivos da PAC e aos agricultores e associações de agricultores	3399	3421	646	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 210.º	Acordos e práticas concertadas de organizações interprofissionais reconhecidas	3423	3459	655	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 210.º-A	Iniciativas verticais e horizontais em prol da sustentabilidade	3461	3515	1268	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 211.º	Aplicação dos artigos 107.º a 109.º do TFUE	3519	3535	243	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 214.º	Pagamentos nacionais para o setor do açúcar na Finlândia	3537	3541	63	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 214.º-A	Pagamentos nacionais para determinados sectores na Finlândia	3543	3553	182	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 215.º	Pagamentos nacionais para a apicultura	3555	3557	82	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 216.º		3559	3603	1052	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 217.º	Pagamentos nacionais para a distribuição de produtos às crianças	3605	3611	143	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 218.º	Pagamentos nacionais para as frutas de casca rija	3613	3650	304	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 219.º	Medidas contra as perturbações do mercado	3658	3680	752	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 220.º		3690	3746	677	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 221.º	Medidas para resolver problemas específicos	3750	3760	386	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 222.º	Aplicabilidade do artigo 101.º, n.º 1, do TFUE	3764	3798	641	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 222.º-A	Observatórios dos mercados da União	3802	3824	376	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 222.º-B	Apresentação de relatórios da Comissão sobre a evolução do mercado	3826	3832	202	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 223.º	Exigências em matéria de comunicação	3836	3868	745	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 224.º	Tratamento e proteção de dados pessoais	3870	3878	300	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 225.º	Obrigação de apresentação de relatórios por parte da Comissão	3880	3908	360	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 227.º	Exercício da delegação	3914	3926	420	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 228.º	Procedimento de urgência	3928	3932	186	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 229.º	Procedimento de comité	3934	3942	210	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 230.º	Revogações	3946	4002	862	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 231.º	Regras transitórias	4004	4014	196	ue/regulamentos/2013/32013R1308.md
-32013R1308	Artigo 232.º	Entrada em vigor e aplicação	4016	4034	172	ue/regulamentos/2013/32013R1308.md
-32013R1308	ANEXO I		4036	4836	15439	ue/regulamentos/2013/32013R1308.md
-32013R1308	ANEXO II		4838	5120	3934	ue/regulamentos/2013/32013R1308.md
-32013R1308	ANEXO III		5122	5197	693	ue/regulamentos/2013/32013R1308.md
-32013R1308	ANEXO IV		5199	5337	1733	ue/regulamentos/2013/32013R1308.md
-32013R1308	ANEXO V		5339	5357	118	ue/regulamentos/2013/32013R1308.md
-32013R1308	ANEXO VII		5359	6143	11608	ue/regulamentos/2013/32013R1308.md
-32013R1308	Apêndice I		6145	6307	2276	ue/regulamentos/2013/32013R1308.md
-32013R1308	Apêndice II		6309	6334	1040	ue/regulamentos/2013/32013R1308.md
-32013R1308	ANEXO VIII		6336	6534	3116	ue/regulamentos/2013/32013R1308.md
-32013R1308	ANEXO IX		6536	6546	204	ue/regulamentos/2013/32013R1308.md
-32013R1308	ANEXO X		6548	6674	1686	ue/regulamentos/2013/32013R1308.md
-32013R1308	ANEXO XIV		6676	7219	7454	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 1.º	Âmbito de aplicação	53	107	368	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 2.º	Disposições gerais da política agrícola comum (PAC)	109	113	62	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 3.º	Definições	115	139	390	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 4.º	Adaptações da nomenclatura da pauta aduaneira comum utilizada para os produtos agrícolas	141	145	103	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 5.º	Taxas de conversão para o arroz	147	151	72	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 6.º	Campanhas de comercialização	153	177	228	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 7.º	Limiares de referência	179	215	584	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 8.º	Âmbito de aplicação	225	231	92	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 9.º	Origem dos produtos elegíveis	233	235	94	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 10.º	Grelha da União para a classificação das carcaças	237	241	142	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 11.º	Produtos elegíveis para intervenção pública	245	259	266	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 12.º	Períodos de intervenção pública	261	275	110	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 13.º	Abertura e suspensão da intervenção pública	277	291	391	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 14.º	Compra a preço fixado ou por concurso	293	295	106	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 15.º	Preço de intervenção pública	297	305	138	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 16.º	Princípios gerais aplicáveis ao escoamento das existências de intervenção pública	307	329	332	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 17.º	Produtos elegíveis	333	359	298	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 18.º	Condições de concessão da ajuda	361	377	303	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 19.º	Poderes delegados	381	421	1266	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 20.º	Competências de execução de acordo com o procedimento de exame	423	481	1192	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 21.º	Outras competências de execução	483	495	116	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 22.º	Grupo-alvo	503	505	91	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 23.º	Ajuda ao fornecimento de fruta e produtos hortícolas nas escolas, e de leite escolar, medidas educativas de apoio e custos conexos	507	573	1702	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 23.º-A	Disposições financeiras	575	629	1491	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 24.º	Delegação de poderes	631	659	755	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 25.º	Competências de execução nos termos do procedimento de exame	661	679	251	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 61.º	Duração	685	689	85	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 62.º	Autorizações	693	729	1202	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 63.º	Mecanismo de salvaguarda para novas plantações	731	769	780	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 64.º	Concessão de autorizações para novas plantações	771	849	952	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 65.º	Papel das organizações profissionais	851	859	186	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 66.º	Replantações	861	895	900	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 67.º	Regra de minimis	897	905	172	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 68.º	Disposições transitórias	907	927	416	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 69.º	Poderes delegados	929	945	224	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 70.º	Competências de execução de acordo com o procedimento de exame	947	955	108	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 71.º	Plantações não autorizadas	959	971	266	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 72.º	Competências de execução de acordo com o procedimento de exame	973	977	119	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 73.º	Âmbito de aplicação	987	989	135	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 74.º	Princípio geral	993	995	63	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 75.º	Estabelecimento e teor	997	1069	1335	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 76.º	Requisitos adicionais para a comercialização de produtos no setor das frutas e produtos hortícolas	1071	1079	392	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 77.º	Certificação do lúpulo	1081	1109	424	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 78.º	Definições, designações e denominações de venda respeitantes a determinados setores e produtos	1111	1147	629	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 79.º	Tolerância	1149	1153	174	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 80.º	Práticas enológicas e métodos de análise	1155	1197	874	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 81.º	Castas de uva de vinho	1199	1233	687	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 82.º	Utilização específica dos vinhos que não correspondam às categorias enumeradas no Anexo VII, Parte II	1235	1237	152	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 83.º	Regras nacionais para certos produtos e setores	1239	1251	517	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 84.º	Disposições gerais	1255	1259	125	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 85.º	Menções reservadas facultativas existentes	1261	1267	119	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 86.º	Reserva, alteração e cancelamento das menções reservadas facultativas	1269	1279	180	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 87.º	Menções reservadas facultativas adicionais	1281	1295	362	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 88.º	Restrições à utilização de menções reservadas facultativas	1297	1303	175	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 89.º	Disposições gerais	1307	1313	158	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 90.º	Disposições especiais aplicáveis às importações de vinho	1315	1335	394	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 90.º-A	Controlos e sanções relativos às regras de comercialização	1339	1367	698	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 91.º	Competências de execução nos termos do procedimento de exame	1371	1389	349	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 92.º	Âmbito de aplicação	1395	1413	236	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 93.º	Definições	1417	1463	594	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 94.º	Caderno de especificações	1465	1499	740	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 95.º	Documento único	1501	1531	307	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 100.º	Homonímia	1533	1545	192	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 103.º	Proteção	1547	1553	63	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 106.º-A	Rotulagem e apresentação temporárias	1555	1563	230	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 107.º	Nomes de vinhos atualmente protegidos	1565	1571	101	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 108.º	Taxas	1573	1575	76	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 109.º	Poderes delegados	1577	1611	646	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 110.º	Competências de execução	1613	1627	121	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 112.º	Definição	1631	1637	140	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 113.º	Proteção	1639	1655	274	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 113.º-A	Relação com as denominações de origem e indicações geográficas	1657	1665	194	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 114.º	Poderes delegados	1667	1687	415	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 115.º	Competências de execução de acordo com o procedimento de exame	1689	1705	340	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 116.º	Outras competências de execução	1707	1711	73	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 116.º-A	Controlos	1715	1737	721	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 117.º	Definição	1741	1747	118	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 118.º	Aplicabilidade das regras horizontais	1749	1753	157	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 119.º	Indicações obrigatórias	1755	1823	1204	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 120.º	Indicações facultativas	1825	1859	630	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 121.º	Línguas	1861	1865	176	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 122.º	Poderes delegados	1867	1931	899	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 123.º	Competências de execução de acordo com o procedimento de exame	1933	1935	137	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 125.º	Acordos no setor do açúcar	1945	1965	468	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 126.º	Comunicação dos preços no mercado do açúcar	1967	1977	181	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 145.º	Cadastro vitícola e inventário do potencial de produção	1981	1989	400	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 146.º	Autoridades nacionais competentes no setor vitivinícola	1991	1995	211	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 147.º	Documentos de acompanhamento e registo	1997	2027	425	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 147.º-A	Atrasos de pagamento nas vendas de vinhos a granel	2029	2037	317	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 148.º	Relações contratuais no setor do leite e dos produtos lácteos	2041	2115	1438	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 149.º	Negociações contratuais no setor do leite e dos produtos lácteos	2117	2171	1106	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 151.º	Declarações obrigatórias no setor do leite e dos produtos lácteos	2173	2193	300	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 152.º	Organizações de produtores	2199	2321	2310	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 153.º	Estatutos das organizações de produtores	2323	2367	716	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 154.º	Reconhecimento das organizações de produtores	2369	2407	702	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 155.º	Externalização	2409	2411	152	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 156.º	Associações de organizações de produtores	2413	2419	224	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 157.º	Organizações interprofissionais	2421	2493	1422	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 158.º	Reconhecimento das organizações interprofissionais	2495	2533	701	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 159.º		2537	2557	145	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 160.º	Organizações de produtores no setor das frutas e dos produtos hortícolas	2559	2565	181	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 161.º	Reconhecimento das organizações de produtores no setor do leite e dos produtos lácteos	2567	2603	638	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 162.º	Organizações interprofissionais nos setores do azeite e das azeitonas de mesa e do tabaco	2605	2613	153	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 163.º	Reconhecimento de organizações interprofissionais no setor do leite e dos produtos lácteos	2615	2647	542	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 164.º	Extensão das regras	2651	2715	1093	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 165.º	Contribuições financeiras de não-membros	2717	2721	316	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 166.º	Medidas para facilitar a adaptação da oferta às exigências do mercado	2725	2737	190	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 166.º-A	Regulação da oferta de produtos agrícolas com uma denominação de origem protegida ou uma indicação geográfica protegida	2739	2791	1608	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 167.º	Regras de comercialização para melhorar e estabilizar o funcionamento do mercado comum vitivinícola	2793	2815	493	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 167.º-A	Regras de comercialização para melhorar e estabilizar o funcionamento do mercado comum no setor do azeite	2817	2833	254	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 168.º	Relações contratuais	2837	2923	1632	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 172.º-A	Partilha de valor	2929	2933	120	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 172.º-B	Orientação por parte de organizações interprofissionais e agrupamentos de produtores para a venda de uvas, mostos e vinhos a granel com denominação de origem pr	2935	2945	500	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 173.º	Poderes delegados	2949	2981	1286	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 174.º	Competências de execução nos termos do procedimento de exame	2983	3013	497	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 175.º	Outras competências de execução	3015	3035	225	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 176.º	Regras gerais	3041	3083	331	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 177.º	Poderes delegados	3085	3103	545	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 178.º	Competências de execução de acordo com o procedimento de exame	3105	3125	274	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 179.º	Outras competências de execução	3127	3137	111	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 180.º	Execução de acordos internacionais e de certos outros atos	3141	3143	138	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 181.º	Regime de preços de entrada para certos produtos dos setores das frutas e produtos hortícolas, das frutas e produtos hortícolas transformados e vitivinícola	3145	3155	296	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 182.º	Direitos de importação adicionais	3157	3179	558	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 183.º	Outras competências de execução	3181	3189	158	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 184.º	Contingentes pautais	3193	3213	457	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 185.º	Contingentes pautais específicos	3215	3217	151	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 186.º	Poderes delegados	3219	3231	513	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 187.º	Competências de execução de acordo com o procedimento de exame	3233	3261	364	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 188.º	Processo de repartição de contingentes pautais	3263	3271	201	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 189.º	Importações de cânhamo	3275	3285	257	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 190.º	Importações de lúpulo	3287	3297	346	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 191.º	Derrogações para os produtos importados e garantia especial no setor vitivinícola	3299	3313	311	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 193.º-A	Suspensão dos direitos de importação sobre melaços	3315	3321	155	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 194.º	Medidas de salvaguarda	3325	3341	459	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 195.º	Suspensão dos regimes de transformação sob controlo aduaneiro e de aperfeiçoamento ativo	3343	3351	374	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 205.º	Suspensão do regime de aperfeiçoamento passivo	3361	3369	309	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 206.º	Orientações da Comissão para a aplicação das regras de concorrência à agricultura	3375	3385	237	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 207.º	Mercado relevante	3387	3395	223	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 208.º	Posição dominante	3397	3401	108	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 209.º	Exceções relativas aos objetivos da PAC e aos agricultores e associações de agricultores	3403	3425	646	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 210.º	Acordos e práticas concertadas de organizações interprofissionais reconhecidas	3427	3463	655	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 210.º-A	Iniciativas verticais e horizontais em prol da sustentabilidade	3465	3519	1268	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 211.º	Aplicação dos artigos 107.º a 109.º do TFUE	3523	3539	243	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 214.º	Pagamentos nacionais para o setor do açúcar na Finlândia	3541	3545	63	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 214.º-A	Pagamentos nacionais para determinados sectores na Finlândia	3547	3557	182	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 215.º	Pagamentos nacionais para a apicultura	3559	3561	82	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 216.º		3563	3607	1052	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 217.º	Pagamentos nacionais para a distribuição de produtos às crianças	3609	3615	143	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 218.º	Pagamentos nacionais para as frutas de casca rija	3617	3654	304	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 219.º	Medidas contra as perturbações do mercado	3662	3684	752	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 220.º		3694	3750	677	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 221.º	Medidas para resolver problemas específicos	3754	3764	386	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 222.º	Aplicabilidade do artigo 101.º, n.º 1, do TFUE	3768	3802	641	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 222.º-A	Observatórios dos mercados da União	3806	3828	376	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 222.º-B	Apresentação de relatórios da Comissão sobre a evolução do mercado	3830	3836	202	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 223.º	Exigências em matéria de comunicação	3840	3872	745	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 224.º	Tratamento e proteção de dados pessoais	3874	3882	300	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 225.º	Obrigação de apresentação de relatórios por parte da Comissão	3884	3912	360	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 227.º	Exercício da delegação	3918	3930	420	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 228.º	Procedimento de urgência	3932	3936	186	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 229.º	Procedimento de comité	3938	3946	210	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 230.º	Revogações	3950	4006	862	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 231.º	Regras transitórias	4008	4018	196	ue/regulamentos/2013/32013R1308.md
+32013R1308	Artigo 232.º	Entrada em vigor e aplicação	4020	4038	172	ue/regulamentos/2013/32013R1308.md
+32013R1308	ANEXO I		4040	4840	15439	ue/regulamentos/2013/32013R1308.md
+32013R1308	ANEXO II		4842	5124	3934	ue/regulamentos/2013/32013R1308.md
+32013R1308	ANEXO III		5126	5201	693	ue/regulamentos/2013/32013R1308.md
+32013R1308	ANEXO IV		5203	5341	1733	ue/regulamentos/2013/32013R1308.md
+32013R1308	ANEXO V		5343	5361	118	ue/regulamentos/2013/32013R1308.md
+32013R1308	ANEXO VII		5363	6147	11608	ue/regulamentos/2013/32013R1308.md
+32013R1308	Apêndice I		6149	6311	2276	ue/regulamentos/2013/32013R1308.md
+32013R1308	Apêndice II		6313	6338	1040	ue/regulamentos/2013/32013R1308.md
+32013R1308	ANEXO VIII		6340	6538	3116	ue/regulamentos/2013/32013R1308.md
+32013R1308	ANEXO IX		6540	6550	204	ue/regulamentos/2013/32013R1308.md
+32013R1308	ANEXO X		6552	6678	1686	ue/regulamentos/2013/32013R1308.md
+32013R1308	ANEXO XIV		6680	7223	7456	ue/regulamentos/2013/32013R1308.md
 32013R1310	Artigo 1.º	Compromissos jurídicos assumidos em 2014 ao abrigo do Regulamento (CE) n.º 1698/2005	37	45	470	ue/regulamentos/2013/32013R1310.md
 32013R1310	Artigo 2.º	Continuação da aplicação dos artigos 50.º-A e 51.º do Regulamento (CE) n.º 1698/2005	47	49	150	ue/regulamentos/2013/32013R1310.md
 32013R1310	Artigo 3.º	Elegibilidade de determinados tipos de despesas	51	67	503	ue/regulamentos/2013/32013R1310.md

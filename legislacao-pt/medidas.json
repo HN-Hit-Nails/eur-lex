@@ -4524,7 +4524,7 @@
   "tipo": "Lei",
   "numero": "30/2015",
   "data": "2015-04-22",
-  "estado": "original (DRE)",
+  "estado": "consolidado (DRE)",
   "excluida": null,
   "diretivas": [
    "32015L0849"
@@ -4535,7 +4535,7 @@
   "relacionado_com": null,
   "titulo": "Lei n.º 30/2015",
   "detalhe": "https://diariodarepublica.pt/dr/detalhe/lei/30-2015-67051302",
-  "consolidada": null
+  "consolidada": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2015-67051313"
  },
  {
   "chave": "lei-30-2017",

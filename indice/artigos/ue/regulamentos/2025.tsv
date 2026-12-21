@@ -5325,10 +5325,6 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32025R1871	ANEXO V		407	475	1228	ue/regulamentos/2025/32025R1871.md
 32025R1871	ANEXO VI		477	627	2375	ue/regulamentos/2025/32025R1871.md
 32025R1871	ANEXO VII		629	685	656	ue/regulamentos/2025/32025R1871.md
-32025R1876	Preâmbulo		18	42	836	ue/regulamentos/2025/32025R1876.md
-32025R1876	Artigo 1.º		46	50	103	ue/regulamentos/2025/32025R1876.md
-32025R1876	Artigo 2.º		52	74	400	ue/regulamentos/2025/32025R1876.md
-32025R1876	ANEXO	Resumo das Características do produto biocida (Spc Bp)	76	296	3540	ue/regulamentos/2025/32025R1876.md
 32025R1878	Preâmbulo		18	44	673	ue/regulamentos/2025/32025R1878.md
 32025R1878	Artigo 1.º		48	52	99	ue/regulamentos/2025/32025R1878.md
 32025R1878	Artigo 2.º		54	70	153	ue/regulamentos/2025/32025R1878.md
@@ -7876,93 +7872,92 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32025R2639	Artigo 1.º		64	66	36	ue/regulamentos/2025/32025R2639.md
 32025R2639	Artigo 2.º		68	86	326	ue/regulamentos/2025/32025R2639.md
 32025R2639	ANEXO		88	320	5200	ue/regulamentos/2025/32025R2639.md
-32025R2643	Preâmbulo		18	274	30175	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 1.º	Objetivos gerais e objeto	280	302	538	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 2.º	Definições	304	368	2608	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 3.º	Orçamento	370	394	876	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 4.º	Objetivos	400	412	632	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 5.º	Recursos financeiros suplementares	414	428	1005	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 6.º	Financiamento alternativo, combinado e cumulativo	430	442	400	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 7.º	Execução e formas de financiamento da União	444	452	507	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 8.º	Países terceiros associados ao Programa	454	456	52	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 9.º	Entidades jurídicas elegíveis	458	500	1598	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 10.º	Ações elegíveis	504	532	736	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 11.º	Ações de contratação conjunta	534	566	1161	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 12.º	Ações de reforço da indústria	568	586	964	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 13.º	Ações de apoio	588	612	628	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 14.º	Fundo para Acelerar a Transformação das Cadeias de Abastecimento de Defesa (FAST)	616	630	448	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 15.º	Contratação com apoio da Comissão	634	668	1044	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 16.º	Aquisição antecipada de produtos de defesa	670	676	290	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 17.º	Facilitação dos acordos de compra	678	704	576	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 18.º	Critérios de concessão	708	742	634	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 19.º	Procedimento de seleção e de concessão	744	746	96	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 20.º	Contribuição financeira da União	748	798	1245	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 21.º	Programas de trabalho	800	822	560	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 22.º	Objetivos	828	832	347	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 23.º	Recursos financeiros suplementares	834	846	649	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 24.º	Financiamento alternativo, combinado e cumulativo	848	860	411	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 25.º	Execução e formas de financiamento da União	862	870	497	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 26.º	Entidades jurídicas elegíveis	872	916	1723	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 27.º	Ações elegíveis	920	950	903	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 28.º	Contratação com apoio da Comissão	954	982	922	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 29.º	Contratação antecipada de produtos de defesa	984	990	287	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 30.º	Facilitação dos acordos de compra	992	1018	580	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 31.º	Critérios de concessão	1022	1044	462	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 32.º	Procedimento de seleção e de concessão	1046	1048	87	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 33.º	Contribuição financeira da União	1050	1074	578	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 34.º	Programas de trabalho	1076	1096	475	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 35.º	Projetos europeus de defesa de interesse comum	1100	1184	2044	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 36.º	Mecanismo de vendas militares europeu	1188	1198	169	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 37.º	Catálogo de vendas militares europeu	1200	1204	393	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 38.º	Reservas para a prontidão industrial da defesa	1206	1222	500	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 39.º	Facilitação dos procedimentos para a contratação conjunta de produtos de defesa	1224	1226	86	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 40.º	Objetivo específico e atividades de uma Estrutura para Programas de Armamento Europeus	1230	1244	580	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 41.º	Requisitos relativos à criação de uma SEAP	1246	1258	312	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 42.º	Pedido de criação de uma SEAP	1260	1286	689	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 43.º	Estatuto e sede de uma SEAP	1288	1294	182	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 44.º	Critérios de composição de uma SEAP	1296	1310	299	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 45.º	Estatutos de uma SEAP	1312	1352	818	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 46.º	Alteração dos estatutos de uma SEAP	1354	1370	440	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 47.º	Condições específicas em matéria de contratação	1372	1382	460	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 48.º	Responsabilidade e seguros	1384	1396	263	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 49.º	Direito aplicável e jurisdição competente	1398	1410	331	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 50.º	Liquidação e insolvência	1412	1422	362	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 51.º	Apresentação de relatórios e controlo	1424	1438	452	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 52.º	Alteração de acordos-quadro no contexto de uma crise nos termos da Diretiva 2009/81/CE	1444	1456	708	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 53.º	Casos que justificam o recurso ao procedimento por negociação sem publicação de anúncio de concurso no âmbito de uma iniciativa de cooperação no domínio da defe	1458	1470	435	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 54.º	Aceleração do processo de licenciamento para assegurar a disponibilidade e o aprovisionamento atempados dos produtos relevantes em situação de crise	1474	1478	223	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 55.º	Facilitação do processo de certificação cruzada	1480	1488	320	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 56.º	Levantamento das cadeias de abastecimento de defesa	1490	1536	1783	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 57.º	Monitorização	1538	1564	1144	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 58.º	Testes de esforço	1566	1584	496	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 59.º	Alertas e ação preventiva	1586	1618	864	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 60.º	Ativação do estado de crise de aprovisionamento	1622	1650	1392	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 61.º	Conjunto de instrumentos em caso de crise de aprovisionamento	1652	1662	438	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 62.º	Pedidos de informações	1664	1698	1142	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 63.º	Atribuição de prioridade a produtos que não são produtos de defesa	1700	1780	2510	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 64.º	Ativação do estado de crise de aprovisionamento relacionada com a segurança	1784	1816	1885	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 65.º	Pedidos de informações	1818	1820	72	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 66.º	Atribuição de prioridade a produtos de defesa	1822	1890	1885	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 67.º	Transferências intra-UE de produtos de defesa relevantes em situação de crise	1892	1896	386	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 68.º	Apoio a ações de inovação para a defesa em situações de emergência	1898	1908	233	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 69.º	Certificação	1910	1920	299	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 70.º	Tramitação acelerada dos procedimentos nacionais de licenciamento	1922	1924	180	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 71.º	Continuidade da produção de produtos de defesa relevantes em situação de crise	1926	1930	316	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 72.º	Sanções	1934	1952	880	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 73.º	Prazo de prescrição para a imposição de sanções	1954	1970	428	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 74.º	Prazo de prescrição para a execução de sanções	1972	1990	284	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 75.º	Direito a ser ouvido para efeitos de imposição de coimas ou sanções pecuniárias compulsórias	1992	2004	459	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 76.º	Comité para a Segurança do Aprovisionamento da Defesa	2008	2068	1644	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 77.º	Procedimento de Comité	2072	2082	238	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 78.º	Convenção de financiamento com a Ucrânia	2084	2106	781	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 79.º	Proteção das informações classificadas	2108	2122	490	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 80.º	Confidencialidade das informações	2124	2130	216	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 81.º	Proteção dos dados pessoais	2132	2134	62	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 82.º	Auditorias	2136	2138	120	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 83.º	Proteção dos interesses financeiros da União	2140	2152	514	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 84.º	Informação, comunicação e publicidade	2154	2162	297	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 85.º	Monitorização, avaliação e reexame	2164	2172	445	ue/regulamentos/2025/32025R2643.md
-32025R2643	Artigo 86.º	Entrada em vigor	2174	2296	3628	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 1.º		30	54	538	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 2.º		56	122	2609	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 3.º		124	150	876	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 4.º		156	170	632	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 5.º		172	188	1005	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 6.º		190	204	400	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 7.º		206	216	507	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 8.º		218	222	52	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 9.º		224	268	1598	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 10.º		272	302	736	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 11.º		304	338	1161	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 12.º		340	360	964	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 13.º		362	388	628	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 14.º		392	408	447	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 15.º		412	448	1043	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 16.º		450	458	290	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 17.º		460	488	576	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 18.º		492	528	634	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 19.º		530	534	96	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 20.º		536	588	1245	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 21.º		590	614	560	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 22.º		620	626	347	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 23.º		628	642	649	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 24.º		644	658	411	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 25.º		660	670	497	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 26.º		672	718	1723	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 27.º		722	754	903	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 28.º		758	788	921	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 29.º		790	798	286	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 30.º		800	828	580	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 31.º		832	856	462	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 32.º		858	862	87	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 33.º		864	890	577	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 34.º		892	914	475	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 35.º		918	1004	2044	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 36.º		1008	1020	169	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 37.º		1022	1028	394	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 38.º		1030	1048	500	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 39.º		1050	1054	86	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 40.º		1058	1074	580	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 41.º		1076	1090	312	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 42.º		1092	1120	688	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 43.º		1122	1130	182	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 44.º		1132	1148	298	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 45.º		1150	1192	818	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 46.º		1194	1212	440	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 47.º		1214	1226	460	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 48.º		1228	1242	263	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 49.º		1244	1258	331	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 50.º		1260	1272	362	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 51.º		1274	1290	452	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 52.º		1296	1310	708	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 53.º		1312	1326	435	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 54.º		1330	1336	223	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 55.º		1338	1348	319	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 56.º		1350	1398	1782	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 57.º		1400	1428	1143	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 58.º		1430	1450	496	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 59.º		1452	1486	864	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 60.º		1490	1520	1392	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 61.º		1522	1534	438	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 62.º		1536	1572	1141	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 63.º		1574	1656	2510	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 64.º		1660	1694	1884	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 65.º		1696	1700	72	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 66.º		1702	1772	1885	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 67.º		1774	1780	386	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 68.º		1782	1794	232	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 69.º		1796	1808	299	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 70.º		1810	1814	179	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 71.º		1816	1822	316	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 72.º		1826	1846	880	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 73.º		1848	1866	428	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 74.º		1868	1888	284	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 75.º		1890	1904	459	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 76.º		1908	1970	1644	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 77.º		1974	1986	238	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 78.º		1988	2012	781	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 79.º		2014	2030	490	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 80.º		2032	2040	216	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 81.º		2042	2046	63	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 82.º		2048	2052	120	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 83.º		2054	2068	514	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 84.º		2070	2080	297	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 85.º		2082	2092	444	ue/regulamentos/2025/32025R2643.md
+32025R2643	Artigo 86.º		2094	2142	1616	ue/regulamentos/2025/32025R2643.md
 32025R2645	Preâmbulo		18	134	15940	ue/regulamentos/2025/32025R2645.md
 32025R2645	Artigo 1.º	Objetivo e objeto	138	140	278	ue/regulamentos/2025/32025R2645.md
 32025R2645	Artigo 2.º	Âmbito de aplicação	142	158	375	ue/regulamentos/2025/32025R2645.md

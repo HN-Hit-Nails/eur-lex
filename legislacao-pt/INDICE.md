@@ -2,7 +2,7 @@
 
 Diplomas que Portugal comunicou à Comissão Europeia como transpondo as diretivas do corpus (dados do Cellar), com o texto obtido no Diário da República Eletrónico. Gerado por `python3 ferramentas/dre.py tudo`.
 
-Estado: 126 consolidado (DRE); 120 original (DRE); 51 excluída; 19 revogado (texto não incluído).
+Estado: 127 consolidado (DRE); 119 original (DRE); 51 excluída; 19 revogado (texto não incluído).
 
 ## [31985L0374](../corpus/produtos-e-cosmeticos/) Responsabilidade por produtos defeituosos (antiga)
 
@@ -125,7 +125,7 @@ Estado: 126 consolidado (DRE); 120 original (DRE); 51 excluída; 19 revogado (te
 ## [32014L0024](../corpus/empresas-e-financas/) Contratos públicos
 
 - [Decreto-Lei n.º 78/2022](decreto-lei-78-2022.md) — original (DRE) — Altera a Lei n.º 30/2021, de 21 de maio, que aprova medidas especiais de contratação pública, o Código dos Contratos Públicos e o Decreto-Lei n.º 60/2018, de 3 de agosto, que procede à simplificação d
-- [Lei n.º 30/2021](lei-30-2021.md) — consolidado (DRE), consolidado a 2026-09-04 — Aprova medidas especiais de contratação pública e altera o Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro, o Código de Processo nos Tribunais Administrat
+- [Lei n.º 30/2021](lei-30-2021.md) — consolidado (DRE), consolidado a 2026-12-18 — Aprova medidas especiais de contratação pública e altera o Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro, o Código de Processo nos Tribunais Administrat
 - [Portaria n.º 57/2018](portaria-57-2018.md) — revogado (texto não incluído) — Regula o funcionamento e a gestão do portal dos contratos públicos, denominado «Portal BASE», e aprova os modelos de dados a transmitir
 - [Decreto-Lei n.º 111-B/2017](decreto-lei-111-b-2017.md) — consolidado (DRE), consolidado a 2025-03-10 — Procede à nona alteração ao Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, e transpõe as Diretivas n.os 2014/23/UE, 2014/24/UE e 2014/25/UE, todas do Parlament
 - Decreto 27/2015 — excluída: não encontrado no DRE pelo ELI
@@ -179,7 +179,7 @@ Estado: 126 consolidado (DRE); 120 original (DRE); 51 excluída; 19 revogado (te
 - [Decreto-Lei n.º 66/2015](decreto-lei-66-2015.md) — consolidado (DRE), consolidado a 2020-03-31 — No uso da autorização legislativa pela Lei n.º 73/2014, de 2 de setembro, aprova o Regime Jurídico dos Jogos e Apostas Online e altera o Código da Publicidade, aprovado pelo Decreto-Lei n.º 330/90, de
 - [Decreto-Lei n.º 65/2015](decreto-lei-65-2015.md) — original (DRE) — No uso da autorização legislativa pela Lei n.º 73/2014, de 2 de setembro, procede à primeira alteração ao Decreto-Lei n.º 31/2011, de 4 de março, que regula o exercício da atividade de exploração do j
 - [Decreto-Lei n.º 64/2015](decreto-lei-64-2015.md) — original (DRE) — Procede à sexta alteração ao Decreto-Lei n.º 422/89, de 2 de dezembro, que reformula a Lei do Jogo
-- [Lei n.º 30/2015](lei-30-2015.md) — original (DRE) — Trigésima quinta alteração ao Código Penal, sexta alteração à Lei n.º 34/87, de 16 de julho, primeira alteração à Lei n.º 20/2008, de 21 de abril, primeira alteração à Lei n.º 50/2007, de 31 de agosto
+- [Lei n.º 30/2015](lei-30-2015.md) — consolidado (DRE), consolidado a 2015-05-25 — Trigésima quinta alteração ao Código Penal, sexta alteração à Lei n.º 34/87, de 16 de julho, primeira alteração à Lei n.º 20/2008, de 21 de abril, primeira alteração à Lei n.º 50/2007, de 31 de agosto
 - [Decreto-Lei n.º 28/2015](decreto-lei-28-2015.md) — original (DRE) — Transfere a superintendência e tutela da Caixa Geral de Aposentações, I. P., do Ministério das Finanças para o Ministério da Solidariedade, Emprego e Segurança Social
 - [Decreto-Lei n.º 19/2015](decreto-lei-19-2015.md) — original (DRE) — Cria, no âmbito da competência funcional do Registo Nacional de Pessoas Coletivas, o Registo de Pessoas Jurídicas Canónicas
 - [Decreto-Lei n.º 10/2015](decreto-lei-10-2015.md) — consolidado (DRE), consolidado a 2023-03-24 — No uso da autorização legislativa concedida pela Lei n.º 29/2014, de 19 de maio, aprova o regime de acesso e de exercício de diversas atividades de comércio, serviços e restauração e estabelece o regi
@@ -411,7 +411,7 @@ Estado: 126 consolidado (DRE); 120 original (DRE); 51 excluída; 19 revogado (te
 ## [32020L1828](../corpus/consumidores-e-vendas/) Ações coletivas
 
 - [Decreto-Lei n.º 114-A/2023](decreto-lei-114-a-2023.md) — original (DRE) — Transpõe a Diretiva (UE) 2020/1828 relativa a ações coletivas para proteção dos interesses dos consumidores
-- [Lei n.º 41/2013](lei-41-2013.md) — consolidado (DRE), consolidado a 2026-12-09 — Aprova o Código de Processo Civil
+- [Lei n.º 41/2013](lei-41-2013.md) — consolidado (DRE), consolidado a 2026-12-18 — Aprova o Código de Processo Civil
 - [Decreto-Lei n.º 34/2008](decreto-lei-34-2008.md) — consolidado (DRE), consolidado a 2026-08-06 — No uso da autorização legislativa concedida pela Lei n.º 26/2007, de 23 de Julho, aprova o Regulamento das Custas Processuais, procedendo à revogação do Código das Custas Judiciais e a alterações ao C
 - [Lei n.º 24/96](lei-24-1996.md) — consolidado (DRE), consolidado a 2023-07-04 — Estabelece o regime legal aplicável à defesa dos consumidores. Revoga a Lei n.º 29/81, de 22 de Agosto
 - [Lei n.º 83/95](lei-83-1995.md) — consolidado (DRE), consolidado a 2015-10-02 — Direito de participação procedimental e de acção popular
@@ -423,7 +423,7 @@ Estado: 126 consolidado (DRE); 120 original (DRE); 51 excluída; 19 revogado (te
 - [Lei n.º 29/2017](lei-29-2017.md) — consolidado (DRE), consolidado a 2020-12-07 — Transpõe a Diretiva 2014/67/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa ao destacamento de trabalhadores no âmbito de uma prestação de serviços
 - [Decreto-Lei n.º 4/2015](decreto-lei-4-2015.md) — consolidado (DRE), consolidado a 2023-02-28 — No uso da autorização legislativa concedida pela Lei n.º 42/2014, de 11 de julho, aprova o novo Código do Procedimento Administrativo
 - [Lei n.º 35/2014](lei-35-2014.md) — consolidado (DRE), consolidado a 2024-01-10 — Lei Geral do Trabalho em Funções Públicas
-- [Lei n.º 41/2013](lei-41-2013.md) — consolidado (DRE), consolidado a 2026-12-09 — Aprova o Código de Processo Civil
+- [Lei n.º 41/2013](lei-41-2013.md) — consolidado (DRE), consolidado a 2026-12-18 — Aprova o Código de Processo Civil
 - [Decreto Regulamentar n.º 47/2012](decreto-regulamentar-47-2012.md) — consolidado (DRE), consolidado a 2026-02-13 — Aprova a orgânica da Autoridade para as Condições do Trabalho
 - [Decreto-Lei n.º 136/2012](decreto-lei-136-2012.md) — consolidado (DRE), consolidado a 2026-11-26 — Aprova a orgânica do Instituto Nacional de Estatística, I. P.
 - [Decreto-Lei n.º 96/2012](decreto-lei-96-2012.md) — original (DRE) — Aprova a orgânica da Inspeção-Geral de Finanças

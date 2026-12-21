@@ -5674,10 +5674,10 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2091	Artigo 1.º	Autorização	46	48	69	ue/regulamentos/2026/32026R2091.md
 32026R2091	Artigo 2.º	Entrada em vigor	50	66	138	ue/regulamentos/2026/32026R2091.md
 32026R2091	ANEXO		68	75	728	ue/regulamentos/2026/32026R2091.md
-32026R2092	Preâmbulo		19	41	1068	ue/regulamentos/2026/32026R2092.md
-32026R2092	Artigo 1.º		45	47	35	ue/regulamentos/2026/32026R2092.md
-32026R2092	Artigo 2.º		49	69	419	ue/regulamentos/2026/32026R2092.md
-32026R2092	ANEXO		71	105	459	ue/regulamentos/2026/32026R2092.md
+32026R2092	Preâmbulo		18	40	1068	ue/regulamentos/2026/32026R2092.md
+32026R2092	Artigo 1.º		44	46	35	ue/regulamentos/2026/32026R2092.md
+32026R2092	Artigo 2.º		48	68	419	ue/regulamentos/2026/32026R2092.md
+32026R2092	ANEXO		70	104	459	ue/regulamentos/2026/32026R2092.md
 32026R2093	Preâmbulo		18	44	1734	ue/regulamentos/2026/32026R2093.md
 32026R2093	Artigo 1.º	Objeto	48	54	258	ue/regulamentos/2026/32026R2093.md
 32026R2093	Artigo 2.º	Definições	56	68	214	ue/regulamentos/2026/32026R2093.md
@@ -6284,9 +6284,6 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2241	Artigo 1.º		38	40	37	ue/regulamentos/2026/32026R2241.md
 32026R2241	Artigo 2.º		42	58	203	ue/regulamentos/2026/32026R2241.md
 32026R2241	ANEXO		60	161	3018	ue/regulamentos/2026/32026R2241.md
-32026R2245	Preâmbulo		18	56	912	ue/regulamentos/2026/32026R2245.md
-32026R2245	Artigo 1.º		60	66	220	ue/regulamentos/2026/32026R2245.md
-32026R2245	Artigo 2.º		68	96	492	ue/regulamentos/2026/32026R2245.md
 32026R2246	Preâmbulo		18	42	720	ue/regulamentos/2026/32026R2246.md
 32026R2246	Artigo 1.º		46	48	42	ue/regulamentos/2026/32026R2246.md
 32026R2246	Artigo 2.º		50	70	307	ue/regulamentos/2026/32026R2246.md
@@ -7050,96 +7047,96 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2532	Preâmbulo		18	56	854	ue/regulamentos/2026/32026R2532.md
 32026R2532	Artigo 1.º		60	64	164	ue/regulamentos/2026/32026R2532.md
 32026R2532	Artigo 2.º		66	88	261	ue/regulamentos/2026/32026R2532.md
-32026R2534	Preâmbulo		20	78	3223	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 1.º	Alteração do Regulamento (UE) 2017/2107	82	88	62	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 30.º-A	Tubarão-baleia (Rhincodon typus)	90	126	599	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 35.º-A	Raias mobulídeas	128	156	767	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 72.º	Confidencialidade e proteção dos dados	158	164	282	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 2.º	Alteração do Regulamento (UE) 2018/975	166	234	1584	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 11.º-A	Zonas de gestão da pesca de fundo	236	258	394	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 12.º	Autorização de pesca de fundo	260	276	561	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 14.º	EMV na pesca de fundo	278	286	449	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 15.º	Presença de observadores na pesca de fundo	288	290	69	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 16.º	Comunicação de dados relativos à pesca de fundo	292	302	312	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 17.º	Autorização das pescarias exploratórias	304	322	355	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 21.º	Redes de emalhar	324	382	1026	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 24.º	Notificação do transbordo	384	394	360	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 24.º-A	Requisitos em matéria de armazenamento aplicáveis aos navios de pesca da União recetores	396	402	136	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 25.º	Acompanhamento do transbordo	404	416	484	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 26.º	Informações a comunicar após o transbordo	418	440	464	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º	Programas de observação	444	460	630	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-A	Comunicação dos dados de observação	462	466	252	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-B	Acreditação do programa de observação	468	476	317	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-C	Imparcialidade, independência e integridade	478	496	558	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-D	Qualificações dos observadores	498	508	158	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-E	Formação de observadores	510	556	858	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-F	Formadores dos observadores	558	560	83	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-G	Sessões preparatórias e de balanço	562	566	132	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-H	Processo de validação dos dados	568	592	739	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-I	Cartões de identificação de observador	594	608	160	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-J	Coordenação das colocações e dos destacamentos de observadores	610	620	372	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-K	Equipamento de segurança dos observadores	622	626	186	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-L	Procedimentos em caso de alegações de má conduta dos observadores	628	630	97	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-M	Procedimento de resolução de litígios	632	634	90	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-N	Segurança dos observadores	636	640	211	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-O	Seguros e responsabilidade civil	642	644	124	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-P	Direitos dos observadores	648	688	1088	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-Q	Deveres dos observadores	690	720	576	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-R	Direitos dos operadores e capitães dos navios de pesca da União	724	734	278	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-S	Deveres dos operadores e capitães dos navios de pesca da União	736	778	1066	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-T	Instruções preliminares sobre segurança	780	808	448	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 28.º-U	Procedimento em caso de emergência	810	836	585	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 29.º-A	Marcação e identificação dos navios de pesca de comprimento de fora a fora superior a 25 metros	844	902	1098	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 35.º-A	Princípios gerais	906	914	271	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 35.º-B	Procedimento relativo à subida a bordo e inspeção no alto mar a bordo dos navios de pesca da União	916	938	534	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 35.º-C	Infrações graves	940	976	678	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 35.º-D	Poluição marinha	980	986	185	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 35.º-E	Recuperação de artes de pesca abandonadas, perdidas ou descartadas	988	1034	634	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 40.º	Infrações presumíveis às medidas de conservação e de gestão da SPRFMO comunicadas por uma parte contratante, por uma entidade de pesca ou por uma PNCC	1036	1054	833	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 42.º	Confidencialidade e proteção dos dados	1056	1125	1184	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 3.º	Alteração do Regulamento (UE) 2019/833	1127	1186	860	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 30.º	Procedimentos de vigilância	1188	1237	937	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 49.º	Confidencialidade e proteção dos dados	1239	1269	704	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 4.º	Alteração do Regulamento (UE) 2021/56	1271	1304	747	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 4.º-A	Comunicação sobre as capturas acessórias anuais de atum-rabilho-do-pacífico	1306	1348	594	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 6.º-A	Conceção e recuperação de DCP	1350	1366	508	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 7.º-A	Medidas dos Estados do porto	1368	1380	375	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 7.º-B	Sistema de monitorização de navios	1382	1402	642	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 7.º-C	Sistemas de monitorização eletrónica e planos de monitorização de navios	1404	1468	2286	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 10.º	Tubarões-luzidios	1470	1494	946	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 12.º	Libertação em segurança de tubarões	1496	1532	866	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 14.º	Recolha de dados sobre as espécies de tubarões	1534	1565	664	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 27.º	Confidencialidade e proteção dos dados	1567	1579	396	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 27.º-A	Orientações	1581	1605	269	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 5.º	Alteração do Regulamento (UE) 2022/2056	1607	1611	42	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 14.º	Medidas gerais de proteção dos tubarões	1613	1664	870	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 6.º	Alteração do Regulamento (UE) 2022/2343	1666	1685	338	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 5.º-A	Encerramento voluntário da pesca	1687	1695	185	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 8.º-A	Gestão dos dispositivos de concentração de peixes derivantes	1697	1715	648	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 8.º-B	Conceção e construção de dispositivos de concentração de peixes derivantes	1717	1741	696	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 8.º-C	Obrigações de comunicação relativas a dispositivos de concentração de peixes derivantes	1743	1799	1504	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 9.º	Dispositivos de concentração de peixes fundeados	1801	1827	568	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 9.º-A	Conceção e construção de dispositivos de concentração de peixes fundeados	1829	1979	2900	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 7.º	Alteração do Regulamento (UE) 2023/2053	1981	2062	2163	ue/regulamentos/2026/32026R2534.md
-32026R2534	«Artigo 65.º	Confidencialidade e proteção dos dados	2064	2097	702	ue/regulamentos/2026/32026R2534.md
-32026R2534	Artigo 8.º	Entrada em vigor	2099	2151	1626	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO I		2153	3084	17086	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO XV	Zonas de gestão da pesca	3086	3182	1084	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO XVI	Lista de taxa indicadores de EMV	3184	3207	349	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO XVII	Limiar de peso que desencadeia o protocolo de descoberta de EMV em qualquer arrasto para um único táxon indicador de EMV	3209	3221	145	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO XVIII	Limiar de peso que desencadeia o protocolo de descoberta de EMV em qualquer arrasto para três ou mais taxa indicadores de EMV	3223	3245	243	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO XIX	Níveis de presença de observadores na pesca de fundo	3247	3253	116	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO XX	Pavilhão de inspeção e galhardete da SPRFMO	3255	3275	135	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO II		3277	3299	184	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO III	Relatório de reativação à distância de uma boia-satélite	3301	3317	158	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO IV	Princípios aplicáveis à conceção de dispositivos de concentração de peixes (DCP) derivantes biodegradáveis e que não enredem	3319	3353	546	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO V	Definições	3355	3381	405	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO VI	Requisitos técnicos mínimos, normas de desempenho, campo de visão das câmaras em relação às atividades de pesca abrangidas pelo SME e configurações recomendadas	3383	3539	3602	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO VII	Requisitos mínimos em matéria de dados por tipo de navio	3541	3604	1442	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO VIII	Conteúdo do plano de monitorização de navios com ME	3606	3829	2580	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO IX	Normas logísticas e de análise e comunicação de dados	3831	3879	1228	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO III		3881	4202	4047	ue/regulamentos/2026/32026R2534.md
-32026R2534	ANEXO 3-B	Categorização do dispositivo de concentração de peixes (DCP) derivante em função do seu nível de biodegradabilidade	4204	4568	10331	ue/regulamentos/2026/32026R2534.md
+32026R2534	Preâmbulo		19	77	3223	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 1.º	Alteração do Regulamento (UE) 2017/2107	81	87	62	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 30.º-A	Tubarão-baleia (Rhincodon typus)	89	125	599	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 35.º-A	Raias mobulídeas	127	155	767	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 72.º	Confidencialidade e proteção dos dados	157	163	282	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 2.º	Alteração do Regulamento (UE) 2018/975	165	233	1584	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 11.º-A	Zonas de gestão da pesca de fundo	235	257	394	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 12.º	Autorização de pesca de fundo	259	275	561	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 14.º	EMV na pesca de fundo	277	285	449	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 15.º	Presença de observadores na pesca de fundo	287	289	69	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 16.º	Comunicação de dados relativos à pesca de fundo	291	301	312	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 17.º	Autorização das pescarias exploratórias	303	321	355	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 21.º	Redes de emalhar	323	381	1026	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 24.º	Notificação do transbordo	383	393	360	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 24.º-A	Requisitos em matéria de armazenamento aplicáveis aos navios de pesca da União recetores	395	401	136	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 25.º	Acompanhamento do transbordo	403	415	484	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 26.º	Informações a comunicar após o transbordo	417	439	464	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º	Programas de observação	443	459	630	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-A	Comunicação dos dados de observação	461	465	252	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-B	Acreditação do programa de observação	467	475	317	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-C	Imparcialidade, independência e integridade	477	495	558	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-D	Qualificações dos observadores	497	507	158	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-E	Formação de observadores	509	555	858	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-F	Formadores dos observadores	557	559	83	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-G	Sessões preparatórias e de balanço	561	565	132	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-H	Processo de validação dos dados	567	591	739	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-I	Cartões de identificação de observador	593	607	160	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-J	Coordenação das colocações e dos destacamentos de observadores	609	619	372	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-K	Equipamento de segurança dos observadores	621	625	186	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-L	Procedimentos em caso de alegações de má conduta dos observadores	627	629	97	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-M	Procedimento de resolução de litígios	631	633	90	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-N	Segurança dos observadores	635	639	211	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-O	Seguros e responsabilidade civil	641	643	124	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-P	Direitos dos observadores	647	687	1088	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-Q	Deveres dos observadores	689	719	576	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-R	Direitos dos operadores e capitães dos navios de pesca da União	723	733	278	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-S	Deveres dos operadores e capitães dos navios de pesca da União	735	777	1066	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-T	Instruções preliminares sobre segurança	779	807	448	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 28.º-U	Procedimento em caso de emergência	809	835	585	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 29.º-A	Marcação e identificação dos navios de pesca de comprimento de fora a fora superior a 25 metros	843	901	1098	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 35.º-A	Princípios gerais	905	913	271	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 35.º-B	Procedimento relativo à subida a bordo e inspeção no alto mar a bordo dos navios de pesca da União	915	937	534	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 35.º-C	Infrações graves	939	975	678	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 35.º-D	Poluição marinha	979	985	185	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 35.º-E	Recuperação de artes de pesca abandonadas, perdidas ou descartadas	987	1033	634	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 40.º	Infrações presumíveis às medidas de conservação e de gestão da SPRFMO comunicadas por uma parte contratante, por uma entidade de pesca ou por uma PNCC	1035	1053	833	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 42.º	Confidencialidade e proteção dos dados	1055	1124	1184	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 3.º	Alteração do Regulamento (UE) 2019/833	1126	1185	860	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 30.º	Procedimentos de vigilância	1187	1236	937	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 49.º	Confidencialidade e proteção dos dados	1238	1268	704	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 4.º	Alteração do Regulamento (UE) 2021/56	1270	1303	747	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 4.º-A	Comunicação sobre as capturas acessórias anuais de atum-rabilho-do-pacífico	1305	1347	594	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 6.º-A	Conceção e recuperação de DCP	1349	1365	508	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 7.º-A	Medidas dos Estados do porto	1367	1379	375	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 7.º-B	Sistema de monitorização de navios	1381	1401	642	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 7.º-C	Sistemas de monitorização eletrónica e planos de monitorização de navios	1403	1467	2286	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 10.º	Tubarões-luzidios	1469	1493	946	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 12.º	Libertação em segurança de tubarões	1495	1531	866	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 14.º	Recolha de dados sobre as espécies de tubarões	1533	1564	664	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 27.º	Confidencialidade e proteção dos dados	1566	1578	396	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 27.º-A	Orientações	1580	1604	269	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 5.º	Alteração do Regulamento (UE) 2022/2056	1606	1610	42	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 14.º	Medidas gerais de proteção dos tubarões	1612	1663	870	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 6.º	Alteração do Regulamento (UE) 2022/2343	1665	1684	338	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 5.º-A	Encerramento voluntário da pesca	1686	1694	185	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 8.º-A	Gestão dos dispositivos de concentração de peixes derivantes	1696	1714	648	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 8.º-B	Conceção e construção de dispositivos de concentração de peixes derivantes	1716	1740	696	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 8.º-C	Obrigações de comunicação relativas a dispositivos de concentração de peixes derivantes	1742	1798	1504	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 9.º	Dispositivos de concentração de peixes fundeados	1800	1826	568	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 9.º-A	Conceção e construção de dispositivos de concentração de peixes fundeados	1828	1978	2900	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 7.º	Alteração do Regulamento (UE) 2023/2053	1980	2061	2163	ue/regulamentos/2026/32026R2534.md
+32026R2534	«Artigo 65.º	Confidencialidade e proteção dos dados	2063	2096	702	ue/regulamentos/2026/32026R2534.md
+32026R2534	Artigo 8.º	Entrada em vigor	2098	2150	1626	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO I		2152	3083	17086	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO XV	Zonas de gestão da pesca	3085	3181	1084	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO XVI	Lista de taxa indicadores de EMV	3183	3206	349	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO XVII	Limiar de peso que desencadeia o protocolo de descoberta de EMV em qualquer arrasto para um único táxon indicador de EMV	3208	3220	145	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO XVIII	Limiar de peso que desencadeia o protocolo de descoberta de EMV em qualquer arrasto para três ou mais taxa indicadores de EMV	3222	3244	243	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO XIX	Níveis de presença de observadores na pesca de fundo	3246	3252	116	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO XX	Pavilhão de inspeção e galhardete da SPRFMO	3254	3274	135	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO II		3276	3298	184	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO III	Relatório de reativação à distância de uma boia-satélite	3300	3316	158	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO IV	Princípios aplicáveis à conceção de dispositivos de concentração de peixes (DCP) derivantes biodegradáveis e que não enredem	3318	3352	546	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO V	Definições	3354	3380	405	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO VI	Requisitos técnicos mínimos, normas de desempenho, campo de visão das câmaras em relação às atividades de pesca abrangidas pelo SME e configurações recomendadas	3382	3538	3602	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO VII	Requisitos mínimos em matéria de dados por tipo de navio	3540	3603	1442	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO VIII	Conteúdo do plano de monitorização de navios com ME	3605	3828	2580	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO IX	Normas logísticas e de análise e comunicação de dados	3830	3878	1228	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO III		3880	4201	4047	ue/regulamentos/2026/32026R2534.md
+32026R2534	ANEXO 3-B	Categorização do dispositivo de concentração de peixes (DCP) derivante em função do seu nível de biodegradabilidade	4203	4567	10331	ue/regulamentos/2026/32026R2534.md
 32026R2537	Preâmbulo		18	44	863	ue/regulamentos/2026/32026R2537.md
 32026R2537	Artigo 1.º		48	52	77	ue/regulamentos/2026/32026R2537.md
 32026R2537	Artigo 2.º		54	162	1906	ue/regulamentos/2026/32026R2537.md
@@ -7169,28 +7166,28 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2558	Artigo 1.º		44	46	30	ue/regulamentos/2026/32026R2558.md
 32026R2558	Artigo 2.º		48	62	101	ue/regulamentos/2026/32026R2558.md
 32026R2558	ANEXO		64	107	13338	ue/regulamentos/2026/32026R2558.md
-32026R2560	Preâmbulo		18	44	675	ue/regulamentos/2026/32026R2560.md
-32026R2560	Artigo 1.º	Âmbito de aplicação	48	56	123	ue/regulamentos/2026/32026R2560.md
-32026R2560	Artigo 2.º	Gestão do volume das importações e dos contingentes pautais específicos por país	58	64	246	ue/regulamentos/2026/32026R2560.md
-32026R2560	Artigo 3.º	Subperíodos de contingentamento pautal	66	70	358	ue/regulamentos/2026/32026R2560.md
-32026R2560	Artigo 4.º	Regras de origem	72	74	85	ue/regulamentos/2026/32026R2560.md
-32026R2560	Artigo 5.º	Controlo dos volumes de importação	76	78	58	ue/regulamentos/2026/32026R2560.md
-32026R2560	Artigo 6.º	Volumes de importação específicos por país	80	82	68	ue/regulamentos/2026/32026R2560.md
-32026R2560	Artigo 7.º	Contingentes pautais específicos por país	84	92	274	ue/regulamentos/2026/32026R2560.md
-32026R2560	Artigo 8.º	Controlos nos países terceiros	94	96	127	ue/regulamentos/2026/32026R2560.md
-32026R2560	Artigo 9.º		98	118	247	ue/regulamentos/2026/32026R2560.md
-32026R2560	ANEXO I	VOLUMES DE IMPORTAÇÃO ESPECÍFICOS POR PAÍS PARA OS BENEFICIÁRIOS DO SPG SUPERIORES A 6 % DO TOTAL DAS IMPORTAÇÕES DA UNIÃO	120	148	676	ue/regulamentos/2026/32026R2560.md
-32026R2560	ANEXO II	CONTINGENTES PAUTAIS	150	178	736	ue/regulamentos/2026/32026R2560.md
-32026R2562	Preâmbulo		18	38	474	ue/regulamentos/2026/32026R2562.md
-32026R2562	Artigo 1.º		42	44	34	ue/regulamentos/2026/32026R2562.md
-32026R2562	Artigo 2.º		46	62	185	ue/regulamentos/2026/32026R2562.md
-32026R2562	ANEXO		64	66	3	ue/regulamentos/2026/32026R2562.md
-32026R2562	ANEXO	Portos vizinhos de transbordo de contentores a que se refere o artigo 3.º-GA, n.º 2, da Diretiva 2003/87/CE	68	77	63	ue/regulamentos/2026/32026R2562.md
-32026R2563	Preâmbulo		18	42	606	ue/regulamentos/2026/32026R2563.md
-32026R2563	Artigo 1.º		46	48	34	ue/regulamentos/2026/32026R2563.md
-32026R2563	Artigo 2.º		50	66	196	ue/regulamentos/2026/32026R2563.md
-32026R2563	ANEXO		68	70	3	ue/regulamentos/2026/32026R2563.md
-32026R2563	ANEXO	Portos vizinhos de transbordo de contentores a que se refere o artigo 2.º, n.º 2, do Regulamento (UE) 2023/1805	72	81	72	ue/regulamentos/2026/32026R2563.md
+32026R2560	Preâmbulo		21	47	675	ue/regulamentos/2026/32026R2560.md
+32026R2560	Artigo 1.º	Âmbito de aplicação	51	59	123	ue/regulamentos/2026/32026R2560.md
+32026R2560	Artigo 2.º	Gestão do volume das importações e dos contingentes pautais específicos por país	61	67	246	ue/regulamentos/2026/32026R2560.md
+32026R2560	Artigo 3.º	Subperíodos de contingentamento pautal	69	73	358	ue/regulamentos/2026/32026R2560.md
+32026R2560	Artigo 4.º	Regras de origem	75	77	85	ue/regulamentos/2026/32026R2560.md
+32026R2560	Artigo 5.º	Controlo dos volumes de importação	79	81	58	ue/regulamentos/2026/32026R2560.md
+32026R2560	Artigo 6.º	Volumes de importação específicos por país	83	85	68	ue/regulamentos/2026/32026R2560.md
+32026R2560	Artigo 7.º	Contingentes pautais específicos por país	87	95	274	ue/regulamentos/2026/32026R2560.md
+32026R2560	Artigo 8.º	Controlos nos países terceiros	97	99	127	ue/regulamentos/2026/32026R2560.md
+32026R2560	Artigo 9.º		101	121	247	ue/regulamentos/2026/32026R2560.md
+32026R2560	ANEXO I	VOLUMES DE IMPORTAÇÃO ESPECÍFICOS POR PAÍS PARA OS BENEFICIÁRIOS DO SPG SUPERIORES A 6 % DO TOTAL DAS IMPORTAÇÕES DA UNIÃO	123	151	676	ue/regulamentos/2026/32026R2560.md
+32026R2560	ANEXO II	CONTINGENTES PAUTAIS	153	181	736	ue/regulamentos/2026/32026R2560.md
+32026R2562	Preâmbulo		21	41	474	ue/regulamentos/2026/32026R2562.md
+32026R2562	Artigo 1.º		45	47	34	ue/regulamentos/2026/32026R2562.md
+32026R2562	Artigo 2.º		49	65	185	ue/regulamentos/2026/32026R2562.md
+32026R2562	ANEXO		67	69	3	ue/regulamentos/2026/32026R2562.md
+32026R2562	ANEXO	Portos vizinhos de transbordo de contentores a que se refere o artigo 3.º-GA, n.º 2, da Diretiva 2003/87/CE	71	80	63	ue/regulamentos/2026/32026R2562.md
+32026R2563	Preâmbulo		21	45	606	ue/regulamentos/2026/32026R2563.md
+32026R2563	Artigo 1.º		49	51	34	ue/regulamentos/2026/32026R2563.md
+32026R2563	Artigo 2.º		53	69	196	ue/regulamentos/2026/32026R2563.md
+32026R2563	ANEXO		71	73	3	ue/regulamentos/2026/32026R2563.md
+32026R2563	ANEXO	Portos vizinhos de transbordo de contentores a que se refere o artigo 2.º, n.º 2, do Regulamento (UE) 2023/1805	75	84	72	ue/regulamentos/2026/32026R2563.md
 32026R2565	Preâmbulo		18	62	1930	ue/regulamentos/2026/32026R2565.md
 32026R2565	Artigo 1.º		66	68	28	ue/regulamentos/2026/32026R2565.md
 32026R2565	Artigo 2.º		70	108	1060	ue/regulamentos/2026/32026R2565.md
@@ -7212,10 +7209,10 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2578	Artigo 1.º		50	52	34	ue/regulamentos/2026/32026R2578.md
 32026R2578	Artigo 2.º		54	74	332	ue/regulamentos/2026/32026R2578.md
 32026R2578	ANEXO	RESUMO DAS CARACTERÍSTICAS DO PRODUTO BIOCIDA (SPC BP)	76	526	6962	ue/regulamentos/2026/32026R2578.md
-32026R2593	Preâmbulo		19	87	5206	ue/regulamentos/2026/32026R2593.md
-32026R2593	Artigo 1.º		91	93	32	ue/regulamentos/2026/32026R2593.md
-32026R2593	Artigo 2.º		95	137	1087	ue/regulamentos/2026/32026R2593.md
-32026R2593	ANEXO		139	144	1453	ue/regulamentos/2026/32026R2593.md
+32026R2593	Preâmbulo		18	86	5206	ue/regulamentos/2026/32026R2593.md
+32026R2593	Artigo 1.º		90	92	32	ue/regulamentos/2026/32026R2593.md
+32026R2593	Artigo 2.º		94	136	1087	ue/regulamentos/2026/32026R2593.md
+32026R2593	ANEXO		138	143	1453	ue/regulamentos/2026/32026R2593.md
 32026R2594	Preâmbulo		18	44	764	ue/regulamentos/2026/32026R2594.md
 32026R2594	Artigo 1.º		48	52	100	ue/regulamentos/2026/32026R2594.md
 32026R2594	Artigo 2.º		54	76	396	ue/regulamentos/2026/32026R2594.md
@@ -7239,12 +7236,12 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2616	Artigo 1.º		40	42	32	ue/regulamentos/2026/32026R2616.md
 32026R2616	Artigo 2.º		44	60	204	ue/regulamentos/2026/32026R2616.md
 32026R2616	ANEXO		62	67	46	ue/regulamentos/2026/32026R2616.md
-32026R2617	Preâmbulo		19	55	3546	ue/regulamentos/2026/32026R2617.md
-32026R2617	Artigo 1.º	Metodologia de certificação para remoções de carbono e reduções das emissões dos solos na agricultura e na agrossilvicultura em solos minerais	59	89	497	ue/regulamentos/2026/32026R2617.md
-32026R2617	Artigo 2.º	Metodologia de certificação para a redução das emissões dos solos resultantes da reumidificação e recuperação de turfeiras e de outros solos orgânicos	91	119	458	ue/regulamentos/2026/32026R2617.md
-32026R2617	Artigo 3.º	Metodologia de certificação para as remoções de carbono e as reduções das emissões dos solos resultantes da florestação	121	151	487	ue/regulamentos/2026/32026R2617.md
-32026R2617	Artigo 4.º	Entrada em vigor	153	183	677	ue/regulamentos/2026/32026R2617.md
-32026R2617	ANEXO	Metodologias de certificação a que se referem os artigos 1.º, 2.º e 3.º	185	1619	31276	ue/regulamentos/2026/32026R2617.md
+32026R2617	Preâmbulo		18	54	3546	ue/regulamentos/2026/32026R2617.md
+32026R2617	Artigo 1.º	Metodologia de certificação para remoções de carbono e reduções das emissões dos solos na agricultura e na agrossilvicultura em solos minerais	58	88	497	ue/regulamentos/2026/32026R2617.md
+32026R2617	Artigo 2.º	Metodologia de certificação para a redução das emissões dos solos resultantes da reumidificação e recuperação de turfeiras e de outros solos orgânicos	90	118	458	ue/regulamentos/2026/32026R2617.md
+32026R2617	Artigo 3.º	Metodologia de certificação para as remoções de carbono e as reduções das emissões dos solos resultantes da florestação	120	150	487	ue/regulamentos/2026/32026R2617.md
+32026R2617	Artigo 4.º	Entrada em vigor	152	182	677	ue/regulamentos/2026/32026R2617.md
+32026R2617	ANEXO	Metodologias de certificação a que se referem os artigos 1.º, 2.º e 3.º	184	1618	31276	ue/regulamentos/2026/32026R2617.md
 32026R2624	Preâmbulo		18	58	1719	ue/regulamentos/2026/32026R2624.md
 32026R2624	Artigo 1.º		62	64	36	ue/regulamentos/2026/32026R2624.md
 32026R2624	Artigo 2.º		66	84	326	ue/regulamentos/2026/32026R2624.md
@@ -7255,41 +7252,41 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2625	ANEXO I	Estrutura das taxas de juro sem risco para o cálculo da melhor estimativa, sem qualquer ajustamento compensatório nem ajustamento à volatilidade	74	686	9114	ue/regulamentos/2026/32026R2625.md
 32026R2625	ANEXO II	Spreads fundamentais para o cálculo do ajustamento compensatório	688	2108	16872	ue/regulamentos/2026/32026R2625.md
 32026R2625	ANEXO III	Ajustamento à volatilidade da estrutura das taxas de juro sem risco para os diferentes prazos	2110	2151	323	ue/regulamentos/2026/32026R2625.md
-32026R2626	Preâmbulo		19	43	600	ue/regulamentos/2026/32026R2626.md
-32026R2626	Artigo 1.º		47	49	57	ue/regulamentos/2026/32026R2626.md
-32026R2626	Artigo 2.º		51	53	17	ue/regulamentos/2026/32026R2626.md
-32026R2626	Artigo 3.º		55	57	60	ue/regulamentos/2026/32026R2626.md
-32026R2626	Artigo 4.º		59	79	219	ue/regulamentos/2026/32026R2626.md
-32026R2628	Preâmbulo		19	35	307	ue/regulamentos/2026/32026R2628.md
-32026R2628	Artigo 1.º		39	41	45	ue/regulamentos/2026/32026R2628.md
-32026R2628	Artigo 2.º		43	65	160	ue/regulamentos/2026/32026R2628.md
-32026R2629	Preâmbulo		19	43	927	ue/regulamentos/2026/32026R2629.md
-32026R2629	Artigo 1.º		47	49	36	ue/regulamentos/2026/32026R2629.md
-32026R2629	Artigo 2.º		51	71	354	ue/regulamentos/2026/32026R2629.md
-32026R2629	ANEXO		73	86	188	ue/regulamentos/2026/32026R2629.md
-32026R2630	Preâmbulo		19	35	283	ue/regulamentos/2026/32026R2630.md
-32026R2630	Artigo 1.º		39	41	47	ue/regulamentos/2026/32026R2630.md
-32026R2630	Artigo 2.º		43	65	160	ue/regulamentos/2026/32026R2630.md
-32026R2631	Preâmbulo		19	35	340	ue/regulamentos/2026/32026R2631.md
-32026R2631	Artigo 1.º		39	41	46	ue/regulamentos/2026/32026R2631.md
-32026R2631	Artigo 2.º		43	67	226	ue/regulamentos/2026/32026R2631.md
+32026R2626	Preâmbulo		18	42	600	ue/regulamentos/2026/32026R2626.md
+32026R2626	Artigo 1.º		46	48	57	ue/regulamentos/2026/32026R2626.md
+32026R2626	Artigo 2.º		50	52	17	ue/regulamentos/2026/32026R2626.md
+32026R2626	Artigo 3.º		54	56	60	ue/regulamentos/2026/32026R2626.md
+32026R2626	Artigo 4.º		58	78	219	ue/regulamentos/2026/32026R2626.md
+32026R2628	Preâmbulo		18	34	307	ue/regulamentos/2026/32026R2628.md
+32026R2628	Artigo 1.º		38	40	45	ue/regulamentos/2026/32026R2628.md
+32026R2628	Artigo 2.º		42	64	160	ue/regulamentos/2026/32026R2628.md
+32026R2629	Preâmbulo		18	42	927	ue/regulamentos/2026/32026R2629.md
+32026R2629	Artigo 1.º		46	48	36	ue/regulamentos/2026/32026R2629.md
+32026R2629	Artigo 2.º		50	70	354	ue/regulamentos/2026/32026R2629.md
+32026R2629	ANEXO		72	85	188	ue/regulamentos/2026/32026R2629.md
+32026R2630	Preâmbulo		18	34	283	ue/regulamentos/2026/32026R2630.md
+32026R2630	Artigo 1.º		38	40	47	ue/regulamentos/2026/32026R2630.md
+32026R2630	Artigo 2.º		42	64	160	ue/regulamentos/2026/32026R2630.md
+32026R2631	Preâmbulo		18	34	340	ue/regulamentos/2026/32026R2631.md
+32026R2631	Artigo 1.º		38	40	46	ue/regulamentos/2026/32026R2631.md
+32026R2631	Artigo 2.º		42	66	226	ue/regulamentos/2026/32026R2631.md
 32026R2632	Preâmbulo		18	44	496	ue/regulamentos/2026/32026R2632.md
 32026R2632	Artigo 1.º		48	50	31	ue/regulamentos/2026/32026R2632.md
 32026R2632	Artigo 2.º		52	70	232	ue/regulamentos/2026/32026R2632.md
 32026R2632	ANEXO		72	100	1812	ue/regulamentos/2026/32026R2632.md
-32026R2634	Preâmbulo		19	39	728	ue/regulamentos/2026/32026R2634.md
-32026R2634	Artigo 1.º		43	45	36	ue/regulamentos/2026/32026R2634.md
-32026R2634	Artigo 2.º		47	65	283	ue/regulamentos/2026/32026R2634.md
-32026R2634	ANEXO		67	79	611	ue/regulamentos/2026/32026R2634.md
+32026R2634	Preâmbulo		18	38	728	ue/regulamentos/2026/32026R2634.md
+32026R2634	Artigo 1.º		42	44	36	ue/regulamentos/2026/32026R2634.md
+32026R2634	Artigo 2.º		46	64	283	ue/regulamentos/2026/32026R2634.md
+32026R2634	ANEXO		66	78	611	ue/regulamentos/2026/32026R2634.md
 32026R2635	Preâmbulo		18	84	5072	ue/regulamentos/2026/32026R2635.md
 32026R2635	Artigo 1.º	Alteração do Regulamento de Execução (UE) 2023/594	88	90	50	ue/regulamentos/2026/32026R2635.md
 32026R2635	Artigo 2.º	Entrada em vigor	92	116	534	ue/regulamentos/2026/32026R2635.md
 32026R2635	ANEXO		118	122	24	ue/regulamentos/2026/32026R2635.md
 32026R2635	ANEXO I	ZONAS SUBMETIDAS A RESTRIÇÕES I, II E III	124	3584	41491	ue/regulamentos/2026/32026R2635.md
 32026R2635	ANEXO II	ÁREAS ESTABELECIDAS A NÍVEL DA UNIÃO COMO ZONAS INFETADAS OU COMO ZONAS SUBMETIDAS A RESTRIÇÕES, INCLUINDO ZONAS DE PROTEÇÃO E DE VIGILÂNCIA	3586	3596	132	ue/regulamentos/2026/32026R2635.md
-32026R2636	Preâmbulo		19	35	464	ue/regulamentos/2026/32026R2636.md
-32026R2636	Artigo 1.º		39	43	66	ue/regulamentos/2026/32026R2636.md
-32026R2636	Artigo 2.º		45	67	307	ue/regulamentos/2026/32026R2636.md
+32026R2636	Preâmbulo		18	34	464	ue/regulamentos/2026/32026R2636.md
+32026R2636	Artigo 1.º		38	42	66	ue/regulamentos/2026/32026R2636.md
+32026R2636	Artigo 2.º		44	66	307	ue/regulamentos/2026/32026R2636.md
 32026R2640	Preâmbulo		18	36	380	ue/regulamentos/2026/32026R2640.md
 32026R2640	Artigo 1.º	Proibições	40	42	131	ue/regulamentos/2026/32026R2640.md
 32026R2640	Artigo 2.º	Entrada em vigor	44	62	222	ue/regulamentos/2026/32026R2640.md
@@ -7302,17 +7299,17 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2644	Artigo 1.º	Autorização	45	47	73	ue/regulamentos/2026/32026R2644.md
 32026R2644	Artigo 2.º	Entrada em vigor	49	67	198	ue/regulamentos/2026/32026R2644.md
 32026R2644	ANEXO		69	76	972	ue/regulamentos/2026/32026R2644.md
-32026R2646	Preâmbulo		19	163	5403	ue/regulamentos/2026/32026R2646.md
-32026R2646	Artigo 1.º	Alteração do Regulamento (CEE) n.º 3491/88	167	169	40	ue/regulamentos/2026/32026R2646.md
-32026R2646	Artigo 2.º	Alteração do Regulamento (CEE) n.º 3565/88	171	173	40	ue/regulamentos/2026/32026R2646.md
-32026R2646	Artigo 3.º	Alteração do Regulamento (CEE) n.º 442/91	175	177	39	ue/regulamentos/2026/32026R2646.md
-32026R2646	Artigo 4.º	Alteração do Regulamento (CE) n.º 2184/97	179	181	39	ue/regulamentos/2026/32026R2646.md
-32026R2646	Artigo 5.º	Alteração do Regulamento (CE) n.º 1488/1999	183	185	40	ue/regulamentos/2026/32026R2646.md
-32026R2646	Artigo 6.º	Alteração do Regulamento (CE) n.º 710/2000	187	189	40	ue/regulamentos/2026/32026R2646.md
-32026R2646	Artigo 7.º	Alteração do Regulamento (CE) n.º 161/2007	191	193	40	ue/regulamentos/2026/32026R2646.md
-32026R2646	Artigo 8.º	Alteração do Regulamento (CE) n.º 1231/2007	195	197	43	ue/regulamentos/2026/32026R2646.md
-32026R2646	Artigo 9.º	Revogação	199	201	76	ue/regulamentos/2026/32026R2646.md
-32026R2646	Artigo 10.º		203	267	1433	ue/regulamentos/2026/32026R2646.md
+32026R2646	Preâmbulo		18	162	5403	ue/regulamentos/2026/32026R2646.md
+32026R2646	Artigo 1.º	Alteração do Regulamento (CEE) n.º 3491/88	166	168	40	ue/regulamentos/2026/32026R2646.md
+32026R2646	Artigo 2.º	Alteração do Regulamento (CEE) n.º 3565/88	170	172	40	ue/regulamentos/2026/32026R2646.md
+32026R2646	Artigo 3.º	Alteração do Regulamento (CEE) n.º 442/91	174	176	39	ue/regulamentos/2026/32026R2646.md
+32026R2646	Artigo 4.º	Alteração do Regulamento (CE) n.º 2184/97	178	180	39	ue/regulamentos/2026/32026R2646.md
+32026R2646	Artigo 5.º	Alteração do Regulamento (CE) n.º 1488/1999	182	184	40	ue/regulamentos/2026/32026R2646.md
+32026R2646	Artigo 6.º	Alteração do Regulamento (CE) n.º 710/2000	186	188	40	ue/regulamentos/2026/32026R2646.md
+32026R2646	Artigo 7.º	Alteração do Regulamento (CE) n.º 161/2007	190	192	40	ue/regulamentos/2026/32026R2646.md
+32026R2646	Artigo 8.º	Alteração do Regulamento (CE) n.º 1231/2007	194	196	43	ue/regulamentos/2026/32026R2646.md
+32026R2646	Artigo 9.º	Revogação	198	200	76	ue/regulamentos/2026/32026R2646.md
+32026R2646	Artigo 10.º		202	266	1433	ue/regulamentos/2026/32026R2646.md
 32026R2647	Preâmbulo		18	60	934	ue/regulamentos/2026/32026R2647.md
 32026R2647	Artigo 1.º		64	68	135	ue/regulamentos/2026/32026R2647.md
 32026R2647	Artigo 2.º		70	92	293	ue/regulamentos/2026/32026R2647.md
@@ -7519,15 +7516,15 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2650	ANEXO I	Outras empresas que colaboraram no inquérito anti-dumping e no inquérito antissubvenções	4075	4133	678	ue/regulamentos/2026/32026R2650.md
 32026R2650	ANEXO II	Outras empresas que colaboraram no inquérito anti-dumping mas não colaboraram no inquérito antissubvenções	4135	4144	110	ue/regulamentos/2026/32026R2650.md
 32026R2650	ANEXO III	Outras empresas que colaboraram no inquérito antissubvenções mas não colaboraram no inquérito anti-dumping	4146	4151	68	ue/regulamentos/2026/32026R2650.md
-32026R2651	Preâmbulo		19	41	527	ue/regulamentos/2026/32026R2651.md
-32026R2651	Artigo 1.º	Informações a fornecer com um pedido de autorização	45	53	275	ue/regulamentos/2026/32026R2651.md
-32026R2651	Artigo 2.º	Entrada em vigor e aplicação	55	77	450	ue/regulamentos/2026/32026R2651.md
-32026R2651	ANEXO I	Informações a fornecer pelos estabelecimentos SoHO importadores requerentes	79	149	1368	ue/regulamentos/2026/32026R2651.md
-32026R2651	ANEXO II	Informações a disponibilizar pelos estabelecimentos SoHO importadores requerentes a pedido das autoridades competentes SoHO	151	183	924	ue/regulamentos/2026/32026R2651.md
-32026R2652	Preâmbulo		19	47	817	ue/regulamentos/2026/32026R2652.md
-32026R2652	Artigo 1.º		51	53	34	ue/regulamentos/2026/32026R2652.md
-32026R2652	Artigo 2.º		55	75	334	ue/regulamentos/2026/32026R2652.md
-32026R2652	ANEXO	RESUMO DAS CARACTERÍSTICAS DO PRODUTO BIOCIDA (SPC BP)	77	629	9144	ue/regulamentos/2026/32026R2652.md
+32026R2651	Preâmbulo		18	40	527	ue/regulamentos/2026/32026R2651.md
+32026R2651	Artigo 1.º	Informações a fornecer com um pedido de autorização	44	52	275	ue/regulamentos/2026/32026R2651.md
+32026R2651	Artigo 2.º	Entrada em vigor e aplicação	54	76	450	ue/regulamentos/2026/32026R2651.md
+32026R2651	ANEXO I	Informações a fornecer pelos estabelecimentos SoHO importadores requerentes	78	148	1368	ue/regulamentos/2026/32026R2651.md
+32026R2651	ANEXO II	Informações a disponibilizar pelos estabelecimentos SoHO importadores requerentes a pedido das autoridades competentes SoHO	150	182	924	ue/regulamentos/2026/32026R2651.md
+32026R2652	Preâmbulo		18	46	817	ue/regulamentos/2026/32026R2652.md
+32026R2652	Artigo 1.º		50	52	34	ue/regulamentos/2026/32026R2652.md
+32026R2652	Artigo 2.º		54	74	334	ue/regulamentos/2026/32026R2652.md
+32026R2652	ANEXO	RESUMO DAS CARACTERÍSTICAS DO PRODUTO BIOCIDA (SPC BP)	76	628	9144	ue/regulamentos/2026/32026R2652.md
 32026R2656	Preâmbulo		18	778	36118	ue/regulamentos/2026/32026R2656.md
 32026R2656	Artigo 1.º		782	795	560	ue/regulamentos/2026/32026R2656.md
 32026R2656	Artigo 2.º		797	799	82	ue/regulamentos/2026/32026R2656.md
@@ -7589,14 +7586,14 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2683	Artigo 1.º	Autorização	45	47	74	ue/regulamentos/2026/32026R2683.md
 32026R2683	Artigo 2.º	Entrada em vigor	49	67	164	ue/regulamentos/2026/32026R2683.md
 32026R2683	ANEXO		69	76	596	ue/regulamentos/2026/32026R2683.md
-32026R2684	Preâmbulo		18	42	720	ue/regulamentos/2026/32026R2684.md
-32026R2684	Artigo 1.º		46	50	78	ue/regulamentos/2026/32026R2684.md
-32026R2684	Artigo 2.º		52	56	76	ue/regulamentos/2026/32026R2684.md
-32026R2684	Artigo 3.º		58	62	78	ue/regulamentos/2026/32026R2684.md
-32026R2684	Artigo 4.º		64	82	157	ue/regulamentos/2026/32026R2684.md
-32026R2684	ANEXO I	LABORATÓRIO DE REFERÊNCIA DA UE PARA A SAÚDE PÚBLICA NO DOMÍNIO DA CLOSTRIDIOIDES DIFFICILE, SUAS RESPONSABILIDADES E TAREFAS	84	148	1828	ue/regulamentos/2026/32026R2684.md
-32026R2684	ANEXO II	LABORATÓRIO DE REFERÊNCIA DA UE PARA A SAÚDE PÚBLICA NO DOMÍNIO DAS MICOBACTÉRIAS, SUAS RESPONSABILIDADES E TAREFAS	150	218	1820	ue/regulamentos/2026/32026R2684.md
-32026R2684	ANEXO III	LABORATÓRIO DE REFERÊNCIA DA UE PARA A SAÚDE PÚBLICA NO DOMÍNIO DAS BACTÉRIAS INVASIVAS, SUAS RESPONSABILIDADES E TAREFAS	220	290	1789	ue/regulamentos/2026/32026R2684.md
+32026R2684	Preâmbulo		21	45	720	ue/regulamentos/2026/32026R2684.md
+32026R2684	Artigo 1.º		49	53	78	ue/regulamentos/2026/32026R2684.md
+32026R2684	Artigo 2.º		55	59	76	ue/regulamentos/2026/32026R2684.md
+32026R2684	Artigo 3.º		61	65	78	ue/regulamentos/2026/32026R2684.md
+32026R2684	Artigo 4.º		67	85	157	ue/regulamentos/2026/32026R2684.md
+32026R2684	ANEXO I	LABORATÓRIO DE REFERÊNCIA DA UE PARA A SAÚDE PÚBLICA NO DOMÍNIO DA CLOSTRIDIOIDES DIFFICILE, SUAS RESPONSABILIDADES E TAREFAS	87	151	1828	ue/regulamentos/2026/32026R2684.md
+32026R2684	ANEXO II	LABORATÓRIO DE REFERÊNCIA DA UE PARA A SAÚDE PÚBLICA NO DOMÍNIO DAS MICOBACTÉRIAS, SUAS RESPONSABILIDADES E TAREFAS	153	221	1820	ue/regulamentos/2026/32026R2684.md
+32026R2684	ANEXO III	LABORATÓRIO DE REFERÊNCIA DA UE PARA A SAÚDE PÚBLICA NO DOMÍNIO DAS BACTÉRIAS INVASIVAS, SUAS RESPONSABILIDADES E TAREFAS	223	293	1789	ue/regulamentos/2026/32026R2684.md
 32026R2685	Preâmbulo		19	57	2117	ue/regulamentos/2026/32026R2685.md
 32026R2685	Artigo 1.º	Autorização	61	63	70	ue/regulamentos/2026/32026R2685.md
 32026R2685	Artigo 2.º	Retirada do mercado	65	67	71	ue/regulamentos/2026/32026R2685.md
@@ -7710,23 +7707,23 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2706	Artigo 2.º		53	55	50	ue/regulamentos/2026/32026R2706.md
 32026R2706	Artigo 3.º		57	73	184	ue/regulamentos/2026/32026R2706.md
 32026R2706	ANEXO	Transposição para uma moeda de apresentação de uma economia hiperinflacionária	75	159	3289	ue/regulamentos/2026/32026R2706.md
-32026R2707	Preâmbulo		18	80	6764	ue/regulamentos/2026/32026R2707.md
-32026R2707	Artigo 1.º	Objeto	86	88	50	ue/regulamentos/2026/32026R2707.md
-32026R2707	Artigo 2.º	Âmbito de aplicação	90	94	72	ue/regulamentos/2026/32026R2707.md
-32026R2707	Artigo 3.º	Definições	96	118	423	ue/regulamentos/2026/32026R2707.md
-32026R2707	Artigo 4.º	TAC, quotas e medidas funcionalmente ligadas	122	124	44	ue/regulamentos/2026/32026R2707.md
-32026R2707	Artigo 5.º	Disposições especiais sobre a repartição das possibilidades de pesca	126	144	397	ue/regulamentos/2026/32026R2707.md
-32026R2707	Artigo 6.º	Condições de desembarque das capturas e das capturas acessórias	146	148	115	ue/regulamentos/2026/32026R2707.md
-32026R2707	Artigo 7.º	Encerramentos para proteger a população reprodutora de bacalhau	150	174	798	ue/regulamentos/2026/32026R2707.md
-32026R2707	Artigo 8.º	Encerramentos para proteger a população reprodutora do arenque nas subdivisões 25, 26, 27, 28.2, 29, 30, 31 e 32	176	186	234	ue/regulamentos/2026/32026R2707.md
-32026R2707	Artigo 9.º	Medidas relativas à pesca recreativa de bacalhau nas subdivisões 22 a 32	188	192	100	ue/regulamentos/2026/32026R2707.md
-32026R2707	Artigo 10.º	Medidas relativas à pesca recreativa de salmão nas subdivisões 22 a 31	194	208	282	ue/regulamentos/2026/32026R2707.md
-32026R2707	Artigo 11.º	Medidas para a conservação das unidades populacionais de truta-marisca e salmão nas subdivisões 22 a 32	210	216	232	ue/regulamentos/2026/32026R2707.md
-32026R2707	Artigo 12.º	Códigos das unidades populacionais para a transmissão de dados	218	220	91	ue/regulamentos/2026/32026R2707.md
-32026R2707	Artigo 13.º	Alteração do Regulamento (UE) 2026/249	224	249	271	ue/regulamentos/2026/32026R2707.md
-32026R2707	Artigo 14.º	Entrada em vigor e aplicação	251	285	1115	ue/regulamentos/2026/32026R2707.md
-32026R2707	ANEXO I	TAC, QUOTAS E MEDIDAS FUNCIONALMENTE LIGADAS	287	441	2893	ue/regulamentos/2026/32026R2707.md
-32026R2707	ANEXO II		443	561	2370	ue/regulamentos/2026/32026R2707.md
+32026R2707	Preâmbulo		21	83	6764	ue/regulamentos/2026/32026R2707.md
+32026R2707	Artigo 1.º	Objeto	89	91	50	ue/regulamentos/2026/32026R2707.md
+32026R2707	Artigo 2.º	Âmbito de aplicação	93	97	72	ue/regulamentos/2026/32026R2707.md
+32026R2707	Artigo 3.º	Definições	99	121	423	ue/regulamentos/2026/32026R2707.md
+32026R2707	Artigo 4.º	TAC, quotas e medidas funcionalmente ligadas	125	127	44	ue/regulamentos/2026/32026R2707.md
+32026R2707	Artigo 5.º	Disposições especiais sobre a repartição das possibilidades de pesca	129	147	397	ue/regulamentos/2026/32026R2707.md
+32026R2707	Artigo 6.º	Condições de desembarque das capturas e das capturas acessórias	149	151	115	ue/regulamentos/2026/32026R2707.md
+32026R2707	Artigo 7.º	Encerramentos para proteger a população reprodutora de bacalhau	153	177	798	ue/regulamentos/2026/32026R2707.md
+32026R2707	Artigo 8.º	Encerramentos para proteger a população reprodutora do arenque nas subdivisões 25, 26, 27, 28.2, 29, 30, 31 e 32	179	189	234	ue/regulamentos/2026/32026R2707.md
+32026R2707	Artigo 9.º	Medidas relativas à pesca recreativa de bacalhau nas subdivisões 22 a 32	191	195	100	ue/regulamentos/2026/32026R2707.md
+32026R2707	Artigo 10.º	Medidas relativas à pesca recreativa de salmão nas subdivisões 22 a 31	197	211	282	ue/regulamentos/2026/32026R2707.md
+32026R2707	Artigo 11.º	Medidas para a conservação das unidades populacionais de truta-marisca e salmão nas subdivisões 22 a 32	213	219	232	ue/regulamentos/2026/32026R2707.md
+32026R2707	Artigo 12.º	Códigos das unidades populacionais para a transmissão de dados	221	223	91	ue/regulamentos/2026/32026R2707.md
+32026R2707	Artigo 13.º	Alteração do Regulamento (UE) 2026/249	227	252	271	ue/regulamentos/2026/32026R2707.md
+32026R2707	Artigo 14.º	Entrada em vigor e aplicação	254	288	1115	ue/regulamentos/2026/32026R2707.md
+32026R2707	ANEXO I	TAC, QUOTAS E MEDIDAS FUNCIONALMENTE LIGADAS	290	444	2893	ue/regulamentos/2026/32026R2707.md
+32026R2707	ANEXO II		446	564	2370	ue/regulamentos/2026/32026R2707.md
 32026R2709	Preâmbulo		19	57	1324	ue/regulamentos/2026/32026R2709.md
 32026R2709	Artigo 1.º	Aprovação da substância ativa	61	63	46	ue/regulamentos/2026/32026R2709.md
 32026R2709	Artigo 2.º	Alterações do Regulamento de Execução (UE) n.º 540/2011	65	67	48	ue/regulamentos/2026/32026R2709.md
@@ -7741,11 +7738,6 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2712	Artigo 1.º		51	53	34	ue/regulamentos/2026/32026R2712.md
 32026R2712	Artigo 2.º		55	75	349	ue/regulamentos/2026/32026R2712.md
 32026R2712	ANEXO	RESUMO DAS CARACTERÍSTICAS DO PRODUTO PARA UMA FAMÍLIA DE PRODUTOS BIOCIDAS (SPC BPF)	77	708	8326	ue/regulamentos/2026/32026R2712.md
-32026R2713	Preâmbulo		19	122	2991	ue/regulamentos/2026/32026R2713.md
-32026R2713	Artigo 1.º		126	140	625	ue/regulamentos/2026/32026R2713.md
-32026R2713	Artigo 2.º		142	146	109	ue/regulamentos/2026/32026R2713.md
-32026R2713	Artigo 3.º		148	152	113	ue/regulamentos/2026/32026R2713.md
-32026R2713	Artigo 4.º		154	208	1192	ue/regulamentos/2026/32026R2713.md
 32026R2714	Preâmbulo		19	45	1006	ue/regulamentos/2026/32026R2714.md
 32026R2714	Artigo 1.º	Alteração do Regulamento de Execução (UE) 2024/251	49	65	456	ue/regulamentos/2026/32026R2714.md
 32026R2714	Artigo 2.º	Medidas transitórias	67	69	96	ue/regulamentos/2026/32026R2714.md
@@ -7755,18 +7747,71 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2714	ANEXO III		113	122	590	ue/regulamentos/2026/32026R2714.md
 32026R2714	ANEXO IV		124	133	601	ue/regulamentos/2026/32026R2714.md
 32026R2714	ANEXO V		135	144	817	ue/regulamentos/2026/32026R2714.md
+32026R2715	Preâmbulo		19	57	1478	ue/regulamentos/2026/32026R2715.md
+32026R2715	Artigo 1.º		61	67	92	ue/regulamentos/2026/32026R2715.md
+32026R2715	Artigo 2.º		69	71	100	ue/regulamentos/2026/32026R2715.md
+32026R2715	Artigo 3.º		73	75	91	ue/regulamentos/2026/32026R2715.md
+32026R2715	Artigo 4.º		77	107	1188	ue/regulamentos/2026/32026R2715.md
+32026R2715	ANEXO		109	125	1012	ue/regulamentos/2026/32026R2715.md
 32026R2718	Preâmbulo		19	47	940	ue/regulamentos/2026/32026R2718.md
 32026R2718	Artigo 1.º		51	57	102	ue/regulamentos/2026/32026R2718.md
 32026R2718	Artigo 2.º		59	79	318	ue/regulamentos/2026/32026R2718.md
 32026R2718	ANEXO	RESUMO DAS CARACTERÍSTICAS DO PRODUTO PARA UMA FAMÍLIA DE PRODUTOS BIOCIDAS (SPC BPF)	81	1919	30194	ue/regulamentos/2026/32026R2718.md
-32026R2724	Preâmbulo		19	45	1047	ue/regulamentos/2026/32026R2724.md
-32026R2724	Artigo 1.º		49	53	85	ue/regulamentos/2026/32026R2724.md
-32026R2724	Artigo 2.º		55	85	362	ue/regulamentos/2026/32026R2724.md
-32026R2724	ANEXO	Mercadorias originárias da Noruega às quais é concedido acesso ilimitado à União, com isenção de direitos, de 1 de janeiro a 31 de dezembro de 2027	87	95	336	ue/regulamentos/2026/32026R2724.md
+32026R2719	Preâmbulo		18	38	678	ue/regulamentos/2026/32026R2719.md
+32026R2719	Artigo 1.º		42	44	82	ue/regulamentos/2026/32026R2719.md
+32026R2719	Artigo 2.º		46	64	263	ue/regulamentos/2026/32026R2719.md
+32026R2719	ANEXO I		66	84	306	ue/regulamentos/2026/32026R2719.md
+32026R2719	ANEXO II		86	96	177	ue/regulamentos/2026/32026R2719.md
+32026R2720	Preâmbulo		18	44	1162	ue/regulamentos/2026/32026R2720.md
+32026R2720	Artigo 1.º	Lista de produtos de alto risco e respetivo país terceiro de origem	48	56	254	ue/regulamentos/2026/32026R2720.md
+32026R2720	Artigo 2.º	Atualização da lista de produtos de alto risco e respetivo país terceiro de origem	58	60	102	ue/regulamentos/2026/32026R2720.md
+32026R2720	Artigo 3.º	Entrada em vigor e aplicação	62	82	406	ue/regulamentos/2026/32026R2720.md
+32026R2720	ANEXO	Lista de produtos biológicos e em conversão de alto risco originários de países terceiros e respetivas taxas de controlo	84	102	499	ue/regulamentos/2026/32026R2720.md
+32026R2721	Preâmbulo		19	37	292	ue/regulamentos/2026/32026R2721.md
+32026R2721	Artigo 1.º		41	43	32	ue/regulamentos/2026/32026R2721.md
+32026R2721	Artigo 2.º		45	61	186	ue/regulamentos/2026/32026R2721.md
+32026R2721	ANEXO		63	70	210	ue/regulamentos/2026/32026R2721.md
+32026R2722	Preâmbulo		19	55	2538	ue/regulamentos/2026/32026R2722.md
+32026R2722	Artigo 1.º	Autorização	59	61	72	ue/regulamentos/2026/32026R2722.md
+32026R2722	Artigo 2.º	Retirada do mercado	63	65	88	ue/regulamentos/2026/32026R2722.md
+32026R2722	Artigo 3.º	Medidas transitórias relacionadas com a autorização	67	75	486	ue/regulamentos/2026/32026R2722.md
+32026R2722	Artigo 4.º	Medidas transitórias relacionadas com a retirada do mercado	77	83	273	ue/regulamentos/2026/32026R2722.md
+32026R2722	Artigo 5.º	Entrada em vigor	85	103	187	ue/regulamentos/2026/32026R2722.md
+32026R2722	ANEXO		105	141	2557	ue/regulamentos/2026/32026R2722.md
+32026R2723	Preâmbulo		19	47	1223	ue/regulamentos/2026/32026R2723.md
+32026R2723	Artigo 1.º	Objeto	51	53	70	ue/regulamentos/2026/32026R2723.md
+32026R2723	Artigo 2.º	Definições	55	69	316	ue/regulamentos/2026/32026R2723.md
+32026R2723	Artigo 3.º	Conjuntos de dados	71	79	247	ue/regulamentos/2026/32026R2723.md
+32026R2723	Artigo 4.º	Metadados	81	85	115	ue/regulamentos/2026/32026R2723.md
+32026R2723	Artigo 5.º	Formato técnico para a transmissão de conjuntos de dados e de metadados	87	107	733	ue/regulamentos/2026/32026R2723.md
+32026R2723	Artigo 6.º	Entrada em vigor	109	411	2383	ue/regulamentos/2026/32026R2723.md
+32026R2723	ANEXO I	ESPECIFICAÇÕES TÉCNICAS DAS UNIDADES ESTATÍSTICAS	413	543	3248	ue/regulamentos/2026/32026R2723.md
+32026R2723	ANEXO II	ESPECIFICAÇÕES TÉCNICAS DAS VARIÁVEIS E RESPETIVAS DESAGREGAÇÕES	545	1927	22394	ue/regulamentos/2026/32026R2723.md
+32026R2723	ANEXO III	ESPECIFICAÇÕES TÉCNICAS DOS CONJUNTOS DE DADOS	1929	2117	5219	ue/regulamentos/2026/32026R2723.md
+32026R2723	ANEXO IV	ESTRUTURA E CONTEÚDOS DOS METADADOS	2119	2307	1488	ue/regulamentos/2026/32026R2723.md
+32026R2724	Preâmbulo		18	44	1047	ue/regulamentos/2026/32026R2724.md
+32026R2724	Artigo 1.º		48	52	85	ue/regulamentos/2026/32026R2724.md
+32026R2724	Artigo 2.º		54	84	362	ue/regulamentos/2026/32026R2724.md
+32026R2724	ANEXO	Mercadorias originárias da Noruega às quais é concedido acesso ilimitado à União, com isenção de direitos, de 1 de janeiro a 31 de dezembro de 2027	86	94	336	ue/regulamentos/2026/32026R2724.md
+32026R2726	Preâmbulo		19	65	2000	ue/regulamentos/2026/32026R2726.md
+32026R2726	Artigo 1.º		69	75	134	ue/regulamentos/2026/32026R2726.md
+32026R2726	Artigo 2.º		77	79	98	ue/regulamentos/2026/32026R2726.md
+32026R2726	Artigo 3.º		81	83	88	ue/regulamentos/2026/32026R2726.md
+32026R2726	Artigo 4.º		85	123	2112	ue/regulamentos/2026/32026R2726.md
+32026R2726	ANEXO		125	151	1753	ue/regulamentos/2026/32026R2726.md
 32026R2730	Preâmbulo		18	38	307	ue/regulamentos/2026/32026R2730.md
 32026R2730	Artigo 1.º		42	44	30	ue/regulamentos/2026/32026R2730.md
 32026R2730	Artigo 2.º		46	60	102	ue/regulamentos/2026/32026R2730.md
 32026R2730	ANEXO		62	86	4032	ue/regulamentos/2026/32026R2730.md
+32026R2732	Preâmbulo		19	59	1419	ue/regulamentos/2026/32026R2732.md
+32026R2732	Artigo 1.º		63	69	94	ue/regulamentos/2026/32026R2732.md
+32026R2732	Artigo 2.º		71	73	108	ue/regulamentos/2026/32026R2732.md
+32026R2732	Artigo 3.º		75	77	95	ue/regulamentos/2026/32026R2732.md
+32026R2732	Artigo 4.º		79	123	739	ue/regulamentos/2026/32026R2732.md
+32026R2732	ANEXO		125	140	1057	ue/regulamentos/2026/32026R2732.md
+32026R2733	Preâmbulo		18	38	668	ue/regulamentos/2026/32026R2733.md
+32026R2733	Artigo 1.º		42	46	53	ue/regulamentos/2026/32026R2733.md
+32026R2733	Artigo 2.º		48	72	476	ue/regulamentos/2026/32026R2733.md
 32026R2736	Preâmbulo		19	51	2008	ue/regulamentos/2026/32026R2736.md
 32026R2736	Artigo 1.º	Controlo ou capacidade de influenciar as decisões de uma empresa	55	81	819	ue/regulamentos/2026/32026R2736.md
 32026R2736	Artigo 2.º	Forte dependência de uma empresa ou de uma pessoa singular ou coletiva	83	113	331	ue/regulamentos/2026/32026R2736.md
@@ -7774,6 +7819,16 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2736	Artigo 4.º	Estratégias, operações ou processos coordenados e coerentes	127	143	370	ue/regulamentos/2026/32026R2736.md
 32026R2736	Artigo 5.º	Condições e critérios para avaliar a relevância das atividades de seguros e de resseguros transfronteiriças para o mercado do Estado-Membro de acolhimento	145	193	1158	ue/regulamentos/2026/32026R2736.md
 32026R2736	Artigo 6.º	Entrada em vigor	195	219	416	ue/regulamentos/2026/32026R2736.md
+32026R2737	Preâmbulo		19	57	2611	ue/regulamentos/2026/32026R2737.md
+32026R2737	Artigo 1.º	Âmbito de aplicação	61	63	74	ue/regulamentos/2026/32026R2737.md
+32026R2737	Artigo 2.º	Definições	65	111	1426	ue/regulamentos/2026/32026R2737.md
+32026R2737	Artigo 3.º	Fim do estatuto de resíduo	113	129	454	ue/regulamentos/2026/32026R2737.md
+32026R2737	Artigo 4.º	Declaração de conformidade	131	139	186	ue/regulamentos/2026/32026R2737.md
+32026R2737	Artigo 5.º	Sistema de gestão da qualidade	141	185	1037	ue/regulamentos/2026/32026R2737.md
+32026R2737	Artigo 6.º	Revisão	187	189	68	ue/regulamentos/2026/32026R2737.md
+32026R2737	Artigo 7.º	Entrada em vigor e aplicação	191	237	1371	ue/regulamentos/2026/32026R2737.md
+32026R2737	ANEXO I		239	264	4736	ue/regulamentos/2026/32026R2737.md
+32026R2737	ANEXO II		266	314	1107	ue/regulamentos/2026/32026R2737.md
 32026R2739	Preâmbulo		18	42	810	ue/regulamentos/2026/32026R2739.md
 32026R2739	Artigo 1.º		46	50	68	ue/regulamentos/2026/32026R2739.md
 32026R2739	Artigo 2.º		52	72	224	ue/regulamentos/2026/32026R2739.md
@@ -7781,29 +7836,273 @@ celex	unidade	epigrafe	linha_ini	linha_fim	tokens	ficheiro
 32026R2740	Artigo 1.º		42	44	30	ue/regulamentos/2026/32026R2740.md
 32026R2740	Artigo 2.º		46	66	288	ue/regulamentos/2026/32026R2740.md
 32026R2740	ANEXO		68	80	1693	ue/regulamentos/2026/32026R2740.md
-32026R2748	Preâmbulo		20	38	325	ue/regulamentos/2026/32026R2748.md
-32026R2748	Artigo 1.º		42	44	28	ue/regulamentos/2026/32026R2748.md
-32026R2748	Artigo 2.º		46	60	102	ue/regulamentos/2026/32026R2748.md
-32026R2748	ANEXO		62	78	1642	ue/regulamentos/2026/32026R2748.md
-32026R2765	Preâmbulo		20	42	350	ue/regulamentos/2026/32026R2765.md
-32026R2765	Artigo 1.º		46	48	30	ue/regulamentos/2026/32026R2765.md
-32026R2765	Artigo 2.º		50	64	101	ue/regulamentos/2026/32026R2765.md
-32026R2765	ANEXO		66	89	5806	ue/regulamentos/2026/32026R2765.md
-32026R2766	Preâmbulo		20	40	760	ue/regulamentos/2026/32026R2766.md
-32026R2766	Artigo 1.º		44	86	1034	ue/regulamentos/2026/32026R2766.md
-32026R2766	Artigo 2.º		88	114	458	ue/regulamentos/2026/32026R2766.md
+32026R2748	Preâmbulo		18	36	325	ue/regulamentos/2026/32026R2748.md
+32026R2748	Artigo 1.º		40	42	28	ue/regulamentos/2026/32026R2748.md
+32026R2748	Artigo 2.º		44	58	102	ue/regulamentos/2026/32026R2748.md
+32026R2748	ANEXO		60	76	1642	ue/regulamentos/2026/32026R2748.md
+32026R2749	Preâmbulo		19	61	1517	ue/regulamentos/2026/32026R2749.md
+32026R2749	Artigo 1.º		65	71	116	ue/regulamentos/2026/32026R2749.md
+32026R2749	Artigo 2.º		73	75	102	ue/regulamentos/2026/32026R2749.md
+32026R2749	Artigo 3.º		77	79	90	ue/regulamentos/2026/32026R2749.md
+32026R2749	Artigo 4.º		81	117	549	ue/regulamentos/2026/32026R2749.md
+32026R2749	ANEXO		119	134	1332	ue/regulamentos/2026/32026R2749.md
+32026R2750	Preâmbulo		18	332	9520	ue/regulamentos/2026/32026R2750.md
+32026R2750	Artigo 1.º		336	351	572	ue/regulamentos/2026/32026R2750.md
+32026R2750	Artigo 2.º		353	355	65	ue/regulamentos/2026/32026R2750.md
+32026R2750	Artigo 3.º		357	365	199	ue/regulamentos/2026/32026R2750.md
+32026R2750	Artigo 4.º		367	395	555	ue/regulamentos/2026/32026R2750.md
+32026R2750	ANEXO	Produtores-exportadores da República Popular da China que colaboraram no inquérito, não incluídos na amostra	397	410	243	ue/regulamentos/2026/32026R2750.md
+32026R2751	Preâmbulo		19	45	919	ue/regulamentos/2026/32026R2751.md
+32026R2751	Artigo 1.º	Emissões de referência de CO2	49	51	80	ue/regulamentos/2026/32026R2751.md
+32026R2751	Artigo 2.º	Emissões de referência de CO2 ajustadas	53	57	150	ue/regulamentos/2026/32026R2751.md
+32026R2751	Artigo 3.º	Especificação dos veículos representativos para i = 1	59	63	178	ue/regulamentos/2026/32026R2751.md
+32026R2751	Artigo 4.º	Entrada em vigor	65	83	239	ue/regulamentos/2026/32026R2751.md
+32026R2751	ANEXO		85	99	215	ue/regulamentos/2026/32026R2751.md
+32026R2753	Preâmbulo		19	47	1388	ue/regulamentos/2026/32026R2753.md
+32026R2753	Artigo 1.º	Renovação da autorização	51	53	92	ue/regulamentos/2026/32026R2753.md
+32026R2753	Artigo 2.º	Revogação do Regulamento (CE) n.º 721/2008	55	57	26	ue/regulamentos/2026/32026R2753.md
+32026R2753	Artigo 3.º	Medidas transitórias	59	63	208	ue/regulamentos/2026/32026R2753.md
+32026R2753	Artigo 4.º	Entrada em vigor	65	83	216	ue/regulamentos/2026/32026R2753.md
+32026R2753	ANEXO		85	92	966	ue/regulamentos/2026/32026R2753.md
+32026R2754	Preâmbulo		19	65	3740	ue/regulamentos/2026/32026R2754.md
+32026R2754	Artigo 1.º		69	71	32	ue/regulamentos/2026/32026R2754.md
+32026R2754	Artigo 2.º		73	113	858	ue/regulamentos/2026/32026R2754.md
+32026R2754	ANEXO		115	331	3818	ue/regulamentos/2026/32026R2754.md
+32026R2755	Preâmbulo		18	38	348	ue/regulamentos/2026/32026R2755.md
+32026R2755	Artigo 1.º		42	58	190	ue/regulamentos/2026/32026R2755.md
+32026R2755	Artigo 2.º		60	82	354	ue/regulamentos/2026/32026R2755.md
+32026R2755	ANEXO		84	86	3	ue/regulamentos/2026/32026R2755.md
+32026R2755	ANEXO XX	Lista referida no artigo 2.º-D	88	96	142	ue/regulamentos/2026/32026R2755.md
+32026R2756	Preâmbulo		18	1148	41480	ue/regulamentos/2026/32026R2756.md
+32026R2756	Artigo 1.º		1152	1193	1391	ue/regulamentos/2026/32026R2756.md
+32026R2756	Artigo 2.º		1195	1355	4282	ue/regulamentos/2026/32026R2756.md
+32026R2757	Preâmbulo		19	41	1125	ue/regulamentos/2026/32026R2757.md
+32026R2757	Artigo 1.º	Autorização	45	47	70	ue/regulamentos/2026/32026R2757.md
+32026R2757	Artigo 2.º	Entrada em vigor	49	67	200	ue/regulamentos/2026/32026R2757.md
+32026R2757	ANEXO		69	76	1213	ue/regulamentos/2026/32026R2757.md
+32026R2758	Preâmbulo		19	79	3281	ue/regulamentos/2026/32026R2758.md
+32026R2758	Artigo 1.º	Alterações do Regulamento (UE) n.º 965/2012	83	104	290	ue/regulamentos/2026/32026R2758.md
+32026R2758	«Artigo 4.º	Inspeções na plataforma de estacionamento	106	131	496	ue/regulamentos/2026/32026R2758.md
+32026R2758	«Artigo 9.º-C	Disposições transitórias aplicáveis à formação e qualificação do pessoal de controlo das operações	133	135	127	ue/regulamentos/2026/32026R2758.md
+32026R2758	Artigo 9.º-D	Disposições transitórias aplicáveis à utilização de certificados de operador aéreo (COA) e de formulários de especificações operacionais	137	163	459	ue/regulamentos/2026/32026R2758.md
+32026R2758	Artigo 2.º	Entrada em vigor e data de aplicação	165	195	557	ue/regulamentos/2026/32026R2758.md
+32026R2758	ANEXO I		197	255	1170	ue/regulamentos/2026/32026R2758.md
+32026R2758	ANEXO II		257	570	7396	ue/regulamentos/2026/32026R2758.md
+32026R2758	Apêndice I		572	592	975	ue/regulamentos/2026/32026R2758.md
+32026R2758	Apêndice II		594	633	2198	ue/regulamentos/2026/32026R2758.md
+32026R2758	ANEXO III		635	950	7352	ue/regulamentos/2026/32026R2758.md
+32026R2758	ANEXO IV		952	1208	5758	ue/regulamentos/2026/32026R2758.md
+32026R2758	ANEXO V		1210	1450	4597	ue/regulamentos/2026/32026R2758.md
+32026R2758	ANEXO VI		1452	1553	2425	ue/regulamentos/2026/32026R2758.md
+32026R2758	ANEXO VII		1555	1622	1555	ue/regulamentos/2026/32026R2758.md
+32026R2758	ANEXO VIII		1624	1782	2912	ue/regulamentos/2026/32026R2758.md
+32026R2759	Preâmbulo		19	43	485	ue/regulamentos/2026/32026R2759.md
+32026R2759	Artigo 1.º	Alteração do Regulamento de Execução (UE) 2026/155	47	53	104	ue/regulamentos/2026/32026R2759.md
+32026R2759	Artigo 2.º	Medida transitória	55	57	78	ue/regulamentos/2026/32026R2759.md
+32026R2759	Artigo 3.º	Entrada em vigor	59	79	237	ue/regulamentos/2026/32026R2759.md
+32026R2760	Preâmbulo		19	47	1374	ue/regulamentos/2026/32026R2760.md
+32026R2760	Artigo 1.º	Renovação da autorização	51	53	70	ue/regulamentos/2026/32026R2760.md
+32026R2760	Artigo 2.º	Revogação	55	57	20	ue/regulamentos/2026/32026R2760.md
+32026R2760	Artigo 3.º	Medidas transitórias	59	65	389	ue/regulamentos/2026/32026R2760.md
+32026R2760	Artigo 4.º	Entrada em vigor	67	89	362	ue/regulamentos/2026/32026R2760.md
+32026R2760	ANEXO		91	101	771	ue/regulamentos/2026/32026R2760.md
+32026R2761	Preâmbulo		19	51	1518	ue/regulamentos/2026/32026R2761.md
+32026R2761	Artigo 1.º		55	75	298	ue/regulamentos/2026/32026R2761.md
+32026R2761	Artigo 2.º		77	79	130	ue/regulamentos/2026/32026R2761.md
+32026R2761	Artigo 3.º		81	115	622	ue/regulamentos/2026/32026R2761.md
+32026R2762	Preâmbulo		19	83	1036	ue/regulamentos/2026/32026R2762.md
+32026R2762	Artigo 1.º		87	89	43	ue/regulamentos/2026/32026R2762.md
+32026R2762	Artigo 2.º		91	95	44	ue/regulamentos/2026/32026R2762.md
+32026R2762	Artigo 3.º		97	113	228	ue/regulamentos/2026/32026R2762.md
+32026R2762	ANEXO		115	439	4654	ue/regulamentos/2026/32026R2762.md
+32026R2763	Preâmbulo		19	45	1492	ue/regulamentos/2026/32026R2763.md
+32026R2763	Artigo 1.º		49	125	1907	ue/regulamentos/2026/32026R2763.md
+32026R2763	Artigo 2.º		127	149	303	ue/regulamentos/2026/32026R2763.md
+32026R2764	Preâmbulo		19	47	1246	ue/regulamentos/2026/32026R2764.md
+32026R2764	Artigo 1.º	Alteração do Regulamento de Execução (UE) 2021/1411	51	53	42	ue/regulamentos/2026/32026R2764.md
+32026R2764	Artigo 2.º	Medidas transitórias	55	59	273	ue/regulamentos/2026/32026R2764.md
+32026R2764	Artigo 3.º	Entrada em vigor	61	85	486	ue/regulamentos/2026/32026R2764.md
+32026R2764	ANEXO		87	95	764	ue/regulamentos/2026/32026R2764.md
+32026R2765	Preâmbulo		18	40	350	ue/regulamentos/2026/32026R2765.md
+32026R2765	Artigo 1.º		44	46	30	ue/regulamentos/2026/32026R2765.md
+32026R2765	Artigo 2.º		48	62	101	ue/regulamentos/2026/32026R2765.md
+32026R2765	ANEXO		64	87	5806	ue/regulamentos/2026/32026R2765.md
+32026R2766	Preâmbulo		18	38	760	ue/regulamentos/2026/32026R2766.md
+32026R2766	Artigo 1.º		42	84	1034	ue/regulamentos/2026/32026R2766.md
+32026R2766	Artigo 2.º		86	112	458	ue/regulamentos/2026/32026R2766.md
+32026R2769	Preâmbulo		18	1095	42502	ue/regulamentos/2026/32026R2769.md
+32026R2769	Artigo 1.º		1099	1125	904	ue/regulamentos/2026/32026R2769.md
+32026R2769	Artigo 2.º		1127	1299	3974	ue/regulamentos/2026/32026R2769.md
+32026R2769	ANEXO	Produtores-exportadores chineses que colaboraram no inquérito, não incluídos na amostra	1301	1305	59	ue/regulamentos/2026/32026R2769.md
+32026R2776	Preâmbulo		18	44	930	ue/regulamentos/2026/32026R2776.md
+32026R2776	Artigo 1.º	Alteração	48	50	30	ue/regulamentos/2026/32026R2776.md
+32026R2776	«Artigo 24.º-A	Artigo 495.º-E do Regulamento (UE) n.º 575/2013: disposições transitórias aplicáveis às notações das instituições atribuídas por ECAI	52	54	106	ue/regulamentos/2026/32026R2776.md
+32026R2776	Artigo 2.º	Entrada em vigor	56	80	363	ue/regulamentos/2026/32026R2776.md
+32026R2778	Preâmbulo		19	45	1038	ue/regulamentos/2026/32026R2778.md
+32026R2778	Artigo 1.º		49	51	32	ue/regulamentos/2026/32026R2778.md
+32026R2778	Artigo 2.º		53	73	343	ue/regulamentos/2026/32026R2778.md
+32026R2778	ANEXO	RESUMO DAS CARACTERÍSTICAS DO PRODUTO PARA UMA FAMÍLIA DE PRODUTOS BIOCIDAS (SPC BPF)	75	1057	13838	ue/regulamentos/2026/32026R2778.md
 32026R2779	Preâmbulo		18	66	2528	ue/regulamentos/2026/32026R2779.md
 32026R2779	Artigo 1.º		70	72	36	ue/regulamentos/2026/32026R2779.md
 32026R2779	Artigo 2.º		74	96	464	ue/regulamentos/2026/32026R2779.md
 32026R2779	ANEXO		98	388	5602	ue/regulamentos/2026/32026R2779.md
-32026R2791	Preâmbulo		19	201	8304	ue/regulamentos/2026/32026R2791.md
-32026R2791	Artigo 1.º		205	211	58	ue/regulamentos/2026/32026R2791.md
-32026R2791	Artigo 2.º		213	259	1496	ue/regulamentos/2026/32026R2791.md
-32026R2791	ANEXO I		261	263	4	ue/regulamentos/2026/32026R2791.md
-32026R2791	ANEXO A	LISTA DAS TRANSPORTADORAS AÉREAS OBJETO DE UMA PROIBIÇÃO DE OPERAÇÃO NA UNIÃO, COM EXCEÇÕES [^1]	265	434	3023	ue/regulamentos/2026/32026R2791.md
-32026R2791	ANEXO II		436	438	4	ue/regulamentos/2026/32026R2791.md
-32026R2791	ANEXO B		440	451	316	ue/regulamentos/2026/32026R2791.md
-32026R2807	Preâmbulo		20	40	336	ue/regulamentos/2026/32026R2807.md
-32026R2807	Artigo 1.º		44	46	30	ue/regulamentos/2026/32026R2807.md
-32026R2807	Artigo 2.º		48	66	193	ue/regulamentos/2026/32026R2807.md
-32026R2807	ANEXO		68	73	336	ue/regulamentos/2026/32026R2807.md
+32026R2780	Preâmbulo		19	61	1786	ue/regulamentos/2026/32026R2780.md
+32026R2780	Artigo 1.º	Âmbito de aplicação	65	67	44	ue/regulamentos/2026/32026R2780.md
+32026R2780	Artigo 2.º	Especificações técnicas e outros requisitos do sistema informático descentralizado	69	71	85	ue/regulamentos/2026/32026R2780.md
+32026R2780	Artigo 3.º	Normas processuais digitais	73	75	52	ue/regulamentos/2026/32026R2780.md
+32026R2780	Artigo 4.º	Entrada em vigor	77	101	599	ue/regulamentos/2026/32026R2780.md
+32026R2780	ANEXO I	ESPECIFICAÇÕES TÉCNICAS, MEDIDAS E OBJETIVOS DO SISTEMA INFORMÁTICO DESCENTRALIZADO	103	220	3703	ue/regulamentos/2026/32026R2780.md
+32026R2780	ANEXO II	NORMAS PROCESSUAIS DIGITAIS	222	356	3282	ue/regulamentos/2026/32026R2780.md
+32026R2781	Preâmbulo		18	128	11514	ue/regulamentos/2026/32026R2781.md
+32026R2781	Artigo 1.º		132	134	33	ue/regulamentos/2026/32026R2781.md
+32026R2781	Artigo 2.º		136	204	2673	ue/regulamentos/2026/32026R2781.md
+32026R2781	ANEXO		206	250	723	ue/regulamentos/2026/32026R2781.md
+32026R2782	Preâmbulo		19	49	1315	ue/regulamentos/2026/32026R2782.md
+32026R2782	Artigo 1.º	Renovação da autorização	53	55	73	ue/regulamentos/2026/32026R2782.md
+32026R2782	Artigo 2.º	Revogação	57	59	21	ue/regulamentos/2026/32026R2782.md
+32026R2782	Artigo 3.º	Medidas transitórias	61	67	384	ue/regulamentos/2026/32026R2782.md
+32026R2782	Artigo 4.º	Entrada em vigor	69	89	311	ue/regulamentos/2026/32026R2782.md
+32026R2782	ANEXO		91	119	2444	ue/regulamentos/2026/32026R2782.md
+32026R2784	Preâmbulo		18	36	242	ue/regulamentos/2026/32026R2784.md
+32026R2784	Artigo 1.º		40	42	29	ue/regulamentos/2026/32026R2784.md
+32026R2784	Artigo 2.º		44	58	104	ue/regulamentos/2026/32026R2784.md
+32026R2784	ANEXO		60	792	204164	ue/regulamentos/2026/32026R2784.md
+32026R2787	Preâmbulo		19	49	1393	ue/regulamentos/2026/32026R2787.md
+32026R2787	Artigo 1.º	Renovação da autorização	53	55	68	ue/regulamentos/2026/32026R2787.md
+32026R2787	Artigo 2.º	Revogação do Regulamento de Execução (UE) n.º 1065/2012	57	59	33	ue/regulamentos/2026/32026R2787.md
+32026R2787	Artigo 3.º	Revogação do Regulamento de Execução (UE) n.º 96/2013	61	63	32	ue/regulamentos/2026/32026R2787.md
+32026R2787	Artigo 4.º	Medidas transitórias	65	67	144	ue/regulamentos/2026/32026R2787.md
+32026R2787	Artigo 5.º	Entrada em vigor	69	95	505	ue/regulamentos/2026/32026R2787.md
+32026R2787	ANEXO		97	111	1540	ue/regulamentos/2026/32026R2787.md
+32026R2790	Preâmbulo		18	36	369	ue/regulamentos/2026/32026R2790.md
+32026R2790	Artigo 1.º	Proibições	40	42	119	ue/regulamentos/2026/32026R2790.md
+32026R2790	Artigo 2.º	Entrada em vigor	44	62	222	ue/regulamentos/2026/32026R2790.md
+32026R2790	ANEXO		64	72	71	ue/regulamentos/2026/32026R2790.md
+32026R2791	Preâmbulo		18	200	8304	ue/regulamentos/2026/32026R2791.md
+32026R2791	Artigo 1.º		204	210	58	ue/regulamentos/2026/32026R2791.md
+32026R2791	Artigo 2.º		212	258	1496	ue/regulamentos/2026/32026R2791.md
+32026R2791	ANEXO I		260	262	4	ue/regulamentos/2026/32026R2791.md
+32026R2791	ANEXO A	LISTA DAS TRANSPORTADORAS AÉREAS OBJETO DE UMA PROIBIÇÃO DE OPERAÇÃO NA UNIÃO, COM EXCEÇÕES [^1]	264	433	3023	ue/regulamentos/2026/32026R2791.md
+32026R2791	ANEXO II		435	437	4	ue/regulamentos/2026/32026R2791.md
+32026R2791	ANEXO B		439	450	316	ue/regulamentos/2026/32026R2791.md
+32026R2792	Preâmbulo		19	35	301	ue/regulamentos/2026/32026R2792.md
+32026R2792	Artigo 1.º		39	41	54	ue/regulamentos/2026/32026R2792.md
+32026R2792	Artigo 2.º		43	65	160	ue/regulamentos/2026/32026R2792.md
+32026R2793	Preâmbulo		18	60	1350	ue/regulamentos/2026/32026R2793.md
+32026R2793	Artigo 1.º		64	68	448	ue/regulamentos/2026/32026R2793.md
+32026R2793	Artigo 2.º		70	96	382	ue/regulamentos/2026/32026R2793.md
+32026R2795	Preâmbulo		19	73	1956	ue/regulamentos/2026/32026R2795.md
+32026R2795	Artigo 1.º	Renovação da aprovação da substância ativa	77	79	54	ue/regulamentos/2026/32026R2795.md
+32026R2795	Artigo 2.º	Alterações do Regulamento de Execução (UE) n.º 540/2011	81	83	48	ue/regulamentos/2026/32026R2795.md
+32026R2795	Artigo 3.º	Entrada em vigor e data de aplicação	85	117	1066	ue/regulamentos/2026/32026R2795.md
+32026R2795	ANEXO I		119	124	722	ue/regulamentos/2026/32026R2795.md
+32026R2795	ANEXO II		126	137	780	ue/regulamentos/2026/32026R2795.md
+32026R2796	Preâmbulo		18	58	1943	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 1.º		62	142	1767	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 2.º		144	162	470	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 3.º		164	184	420	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 4.º		186	200	492	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 5.º		202	220	632	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 6.º		222	230	262	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 7.º		232	242	309	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 8.º		244	266	662	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 9.º		268	284	862	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 10.º		286	304	475	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 11.º		306	310	203	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 12.º		312	322	359	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 13.º		324	332	188	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 14.º		334	344	289	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 15.º		346	348	157	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 16.º		350	356	203	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 17.º		358	374	413	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 18.º		376	382	201	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 19.º		384	386	47	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 20.º		388	400	155	ue/regulamentos/2026/32026R2796.md
+32026R2796	Artigo 21.º		402	432	890	ue/regulamentos/2026/32026R2796.md
+32026R2796	ANEXO I	Lista de pessoas singulares e coletivas, grupos, entidades e organismos a que se refere o artigo 3.º	434	438	48	ue/regulamentos/2026/32026R2796.md
+32026R2796	ANEXO II	Sítios Internet para as informações sobre as autoridades competentes e endereço da Comissão Europeia para o envio de notificações	440	561	689	ue/regulamentos/2026/32026R2796.md
+32026R2802	Preâmbulo		18	46	1446	ue/regulamentos/2026/32026R2802.md
+32026R2802	Artigo 1.º		50	62	137	ue/regulamentos/2026/32026R2802.md
+32026R2802	Artigo 2.º		64	84	214	ue/regulamentos/2026/32026R2802.md
+32026R2807	Preâmbulo		18	38	336	ue/regulamentos/2026/32026R2807.md
+32026R2807	Artigo 1.º		42	44	30	ue/regulamentos/2026/32026R2807.md
+32026R2807	Artigo 2.º		46	64	193	ue/regulamentos/2026/32026R2807.md
+32026R2807	ANEXO		66	71	336	ue/regulamentos/2026/32026R2807.md
+32026R2809	Preâmbulo		18	349	17497	ue/regulamentos/2026/32026R2809.md
+32026R2809	Artigo 1.º		353	364	193	ue/regulamentos/2026/32026R2809.md
+32026R2809	Artigo 2.º		366	368	48	ue/regulamentos/2026/32026R2809.md
+32026R2809	Artigo 3.º		370	402	513	ue/regulamentos/2026/32026R2809.md
+32026R2812	Preâmbulo		18	54	1536	ue/regulamentos/2026/32026R2812.md
+32026R2812	Artigo 1.º		58	60	30	ue/regulamentos/2026/32026R2812.md
+32026R2812	Artigo 2.º		62	88	501	ue/regulamentos/2026/32026R2812.md
+32026R2812	ANEXO		90	169	2704	ue/regulamentos/2026/32026R2812.md
+32026R2819	Preâmbulo		18	66	2933	ue/regulamentos/2026/32026R2819.md
+32026R2819	Artigo 1.º		70	72	90	ue/regulamentos/2026/32026R2819.md
+32026R2819	Artigo 2.º		74	76	70	ue/regulamentos/2026/32026R2819.md
+32026R2819	Artigo 3.º		78	84	536	ue/regulamentos/2026/32026R2819.md
+32026R2819	Artigo 4.º		86	90	97	ue/regulamentos/2026/32026R2819.md
+32026R2819	Artigo 5.º		92	94	47	ue/regulamentos/2026/32026R2819.md
+32026R2819	Artigo 6.º		96	98	23	ue/regulamentos/2026/32026R2819.md
+32026R2819	Artigo 7.º		100	102	17	ue/regulamentos/2026/32026R2819.md
+32026R2819	Artigo 8.º		104	140	987	ue/regulamentos/2026/32026R2819.md
+32026R2819	ANEXO I	Volumes dos contingentes pautais	142	438	14800	ue/regulamentos/2026/32026R2819.md
+32026R2819	ANEXO II		440	537	2804	ue/regulamentos/2026/32026R2819.md
+32026R2820	Preâmbulo		19	91	3572	ue/regulamentos/2026/32026R2820.md
+32026R2820	Artigo 1.º	Alterações do Regulamento de Execução (UE) 2019/2072	95	97	54	ue/regulamentos/2026/32026R2820.md
+32026R2820	Artigo 2.º	Alteração do Regulamento de Execução (UE) 2022/1941	99	101	46	ue/regulamentos/2026/32026R2820.md
+32026R2820	Artigo 3.º	Entrada em vigor e aplicação	103	141	729	ue/regulamentos/2026/32026R2820.md
+32026R2820	ANEXO		143	218	3985	ue/regulamentos/2026/32026R2820.md
+32026R2823	Preâmbulo		18	36	372	ue/regulamentos/2026/32026R2823.md
+32026R2823	Artigo 1.º	Proibições	40	42	123	ue/regulamentos/2026/32026R2823.md
+32026R2823	Artigo 2.º	Entrada em vigor	44	62	222	ue/regulamentos/2026/32026R2823.md
+32026R2823	ANEXO		64	72	76	ue/regulamentos/2026/32026R2823.md
+32026R2825	Preâmbulo		18	66	2412	ue/regulamentos/2026/32026R2825.md
+32026R2825	Artigo 1.º	Alteração do Regulamento (UE) 2024/1787	70	150	1746	ue/regulamentos/2026/32026R2825.md
+32026R2825	«Artigo 29.º-A	Petróleo bruto, gás natural e carvão de países terceiros sujeitos a medidas restritivas e ao Regulamento (UE) 2026/261	152	182	812	ue/regulamentos/2026/32026R2825.md
+32026R2825	Artigo 2.º	Entrada em vigor	184	214	328	ue/regulamentos/2026/32026R2825.md
+32026R2828	Preâmbulo		18	56	1659	ue/regulamentos/2026/32026R2828.md
+32026R2828	Artigo 1.º		60	80	344	ue/regulamentos/2026/32026R2828.md
+32026R2828	«Artigo 4.º		82	119	826	ue/regulamentos/2026/32026R2828.md
+32026R2828	«Artigo 6.º-H		121	129	413	ue/regulamentos/2026/32026R2828.md
+32026R2828	«Artigo 6.º-GA		131	137	69	ue/regulamentos/2026/32026R2828.md
+32026R2828	«Artigo 11.º-C		139	151	490	ue/regulamentos/2026/32026R2828.md
+32026R2828	Artigo 2.º		153	177	378	ue/regulamentos/2026/32026R2828.md
+32026R2829	Preâmbulo		18	40	571	ue/regulamentos/2026/32026R2829.md
+32026R2829	Artigo 1.º		44	46	31	ue/regulamentos/2026/32026R2829.md
+32026R2829	Artigo 2.º		48	62	101	ue/regulamentos/2026/32026R2829.md
+32026R2829	ANEXO		64	237	52633	ue/regulamentos/2026/32026R2829.md
+32026R2843	Preâmbulo		18	36	245	ue/regulamentos/2026/32026R2843.md
+32026R2843	Artigo 1.º		40	42	31	ue/regulamentos/2026/32026R2843.md
+32026R2843	Artigo 2.º		44	58	101	ue/regulamentos/2026/32026R2843.md
+32026R2843	ANEXO		60	78	903	ue/regulamentos/2026/32026R2843.md
+32026R2845	Preâmbulo		18	54	1680	ue/regulamentos/2026/32026R2845.md
+32026R2845	Artigo 1.º		58	91	481	ue/regulamentos/2026/32026R2845.md
+32026R2845	«Artigo 1.º-TA		93	101	270	ue/regulamentos/2026/32026R2845.md
+32026R2845	Artigo 1.º-TB		103	127	384	ue/regulamentos/2026/32026R2845.md
+32026R2845	Artigo 2.º		129	149	336	ue/regulamentos/2026/32026R2845.md
+32026R2845	ANEXO		151	217	1985	ue/regulamentos/2026/32026R2845.md
+32026R2846	Preâmbulo		18	106	7977	ue/regulamentos/2026/32026R2846.md
+32026R2846	Artigo 1.º		110	135	217	ue/regulamentos/2026/32026R2846.md
+32026R2846	«Artigo 3.º-DA		137	143	156	ue/regulamentos/2026/32026R2846.md
+32026R2846	Artigo 3.º-DB		145	298	2888	ue/regulamentos/2026/32026R2846.md
+32026R2846	«Artigo 3.º-T		300	424	3237	ue/regulamentos/2026/32026R2846.md
+32026R2846	«Artigo 5.º-AI		426	460	782	ue/regulamentos/2026/32026R2846.md
+32026R2846	«Artigo 5.º-BD		462	518	1342	ue/regulamentos/2026/32026R2846.md
+32026R2846	«Artigo 5.º-X		520	534	402	ue/regulamentos/2026/32026R2846.md
+32026R2846	Artigo 5.º-Y		536	544	252	ue/regulamentos/2026/32026R2846.md
+32026R2846	Artigo 5.º-Z		546	556	186	ue/regulamentos/2026/32026R2846.md
+32026R2846	«Artigo 11.º-C		558	590	1347	ue/regulamentos/2026/32026R2846.md
+32026R2846	«Artigo 12.º-I		592	620	627	ue/regulamentos/2026/32026R2846.md
+32026R2846	Artigo 2.º		622	646	451	ue/regulamentos/2026/32026R2846.md
+32026R2846	ANEXO I		648	672	1886	ue/regulamentos/2026/32026R2846.md
+32026R2846	ANEXO II		674	742	1309	ue/regulamentos/2026/32026R2846.md
+32026R2846	ANEXO III		744	812	668	ue/regulamentos/2026/32026R2846.md
+32026R2846	ANEXO IV		814	821	60	ue/regulamentos/2026/32026R2846.md
+32026R2846	ANEXO V		823	837	202	ue/regulamentos/2026/32026R2846.md
+32026R2846	ANEXO VI		839	922	8414	ue/regulamentos/2026/32026R2846.md
+32026R2846	ANEXO VII		924	941	256	ue/regulamentos/2026/32026R2846.md
+32026R2846	ANEXO VIII		943	1039	1896	ue/regulamentos/2026/32026R2846.md
+32026R2846	ANEXO IX		1041	1053	77	ue/regulamentos/2026/32026R2846.md
+32026R2846	ANEXO X		1055	1075	512	ue/regulamentos/2026/32026R2846.md
+32026R2846	ANEXO XI		1077	1086	162	ue/regulamentos/2026/32026R2846.md
+32026R2846	ANEXO XII		1088	1094	50	ue/regulamentos/2026/32026R2846.md

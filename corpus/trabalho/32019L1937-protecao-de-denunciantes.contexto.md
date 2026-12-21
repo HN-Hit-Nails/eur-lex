@@ -1,7 +1,7 @@
 ---
 celex: 32019L1937
 parte: contexto
-obtido_em: '2026-12-14'
+obtido_em: '2026-12-21'
 ---
 
 # Diretiva 32019L1937 — Proteção de denunciantes — contexto
