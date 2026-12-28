@@ -1,7 +1,7 @@
 ---
 celex: 32013L0011
 parte: contexto
-obtido_em: '2026-12-21'
+obtido_em: '2026-12-28'
 ---
 
 # Diretiva 32013L0011 — Resolução alternativa de litígios de consumo — contexto

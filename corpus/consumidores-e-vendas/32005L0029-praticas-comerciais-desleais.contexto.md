@@ -1,7 +1,7 @@
 ---
 celex: 32005L0029
 parte: contexto
-obtido_em: '2026-12-21'
+obtido_em: '2026-12-28'
 ---
 
 # Diretiva 32005L0029 — Práticas comerciais desleais — contexto

@@ -2,7 +2,7 @@
 
 Diplomas que Portugal comunicou à Comissão Europeia como transpondo as diretivas do corpus (dados do Cellar), com o texto obtido no Diário da República Eletrónico. Gerado por `python3 ferramentas/dre.py tudo`.
 
-Estado: 127 consolidado (DRE); 119 original (DRE); 51 excluída; 19 revogado (texto não incluído).
+Estado: 128 consolidado (DRE); 118 original (DRE); 51 excluída; 19 revogado (texto não incluído).
 
 ## [31985L0374](../corpus/produtos-e-cosmeticos/) Responsabilidade por produtos defeituosos (antiga)
 
@@ -47,7 +47,7 @@ Estado: 127 consolidado (DRE); 119 original (DRE); 51 excluída; 19 revogado (te
 
 ## [32001L0029](../corpus/propriedade-intelectual/) Direitos de autor na sociedade da informação
 
-- [Lei n.º 50/2004](lei-50-2004.md) — original (DRE) — Transpõe para a ordem jurídica nacional a Directiva n.º 2001/29/CE, do Parlamento Europeu e do Conselho, de 22 de Maio, relativa à harmonização de certos aspectos do direito de autor e dos direitos co
+- [Lei n.º 50/2004](lei-50-2004.md) — consolidado (DRE), consolidado a 2015-06-05 — Transpõe para a ordem jurídica nacional a Directiva n.º 2001/29/CE, do Parlamento Europeu e do Conselho, de 22 de Maio, relativa à harmonização de certos aspectos do direito de autor e dos direitos co
 
 ## [32002L0058](../corpus/dados-e-privacidade/) Diretiva ePrivacy (cookies e comunicações eletrónicas)
 
@@ -239,7 +239,7 @@ Estado: 127 consolidado (DRE); 119 original (DRE); 51 excluída; 19 revogado (te
 - [Decreto-Lei n.º 263-A/2007](decreto-lei-263-a-2007.md) — consolidado (DRE), consolidado a 2013-08-30 — Cria o procedimento especial de transmissão, oneração e registo imediato de prédio urbano em atendimento presencial único e altera o Código do Registo Predial, aprovado pelo Decreto-Lei n.º 224/84, de
 - [Lei n.º 16/2007](lei-16-2007.md) — consolidado (DRE), consolidado a 2016-02-29 — Exclusão da ilicitude nos casos de interrupção voluntária da gravidez
 - [Decreto-Lei n.º 8/2007](decreto-lei-8-2007.md) — consolidado (DRE), consolidado a 2025-03-27 — Altera o regime jurídico da redução do capital social de entidades comerciais, eliminando a intervenção judicial obrigatória e promovendo a simplificação global do regime, cria a Informação Empresaria
-- [Decreto-Lei n.º 237-A/2006](decreto-lei-237-a-2006.md) — consolidado (DRE), consolidado a 2025-07-23 — Aprova o Regulamento da Nacionalidade Portuguesa e introduz alterações no Regulamento Emolumentar dos Registos e Notariado, aprovado pelo Decreto-Lei n.º 322-A/2001, de 14 de Dezembro
+- [Decreto-Lei n.º 237-A/2006](decreto-lei-237-a-2006.md) — consolidado (DRE), consolidado a 2026-12-18 — Aprova o Regulamento da Nacionalidade Portuguesa e introduz alterações no Regulamento Emolumentar dos Registos e Notariado, aprovado pelo Decreto-Lei n.º 322-A/2001, de 14 de Dezembro
 - [Decreto-Lei n.º 125/2006](decreto-lei-125-2006.md) — consolidado (DRE), consolidado a 2024-04-03 — Cria a «empresa on-line», através de um regime especial de constituição on-line de sociedades comerciais e civis sob forma comercial, e cria a «marca na hora», alterando o regime do Registo Nacional d
 - [Decreto-Lei n.º 85/2006](decreto-lei-85-2006.md) — original (DRE) — Estende a aplicação do projecto «Documento único automóvel» às Regiões Autónomas dos Açores e da Madeira, alterando os Decretos-Leis n.os 178-A/2005, de 28 de Outubro, e 54/75, de 12 de Fevereiro, bem
 - [Decreto-Lei n.º 76-A/2006](decreto-lei-76-a-2006.md) — consolidado (DRE), consolidado a 2012-11-23 — Actualiza e flexibiliza os modelos de governo das sociedades anónimas, adopta medidas de simplificação e eliminação de actos e procedimentos notariais e registrais e aprova o novo regime jurídico da d
@@ -379,7 +379,7 @@ Estado: 127 consolidado (DRE); 119 original (DRE); 51 excluída; 19 revogado (te
 - [Lei n.º 107/2009](lei-107-2009.md) — consolidado (DRE), consolidado a 2023-05-29 — Aprova o regime processual aplicável às contra-ordenações laborais e de segurança social
 - [Lei n.º 7/2009](lei-7-2009.md) — consolidado (DRE), consolidado a 2025-03-27 — Aprova a revisão do Código do Trabalho
 - [Decreto-Lei n.º 480/99](decreto-lei-480-1999.md) — consolidado (DRE), consolidado a 2024-11-07 — Aprova o Código de Processo do Trabalho
-- [Decreto-Lei n.º 47344](decreto-lei-47344-1966.md) — consolidado (DRE), consolidado a 2026-06-23 — Aprova o Código Civil e regula a sua aplicação - Revoga, a partir da data da entrada em vigor do novo Código Civil, toda a legislação civil relativa às matérias que o mesmo abrange
+- [Decreto-Lei n.º 47344](decreto-lei-47344-1966.md) — consolidado (DRE), consolidado a 2026-12-18 — Aprova o Código Civil e regula a sua aplicação - Revoga, a partir da data da entrada em vigor do novo Código Civil, toda a legislação civil relativa às matérias que o mesmo abrange
 - Code CRP — excluída: código sem correspondência (CRP)
 - Medidas administrativas 13/2023 — excluída: declaração de retificação (registada no Cellar como Medidas administrativas)
 
@@ -397,7 +397,7 @@ Estado: 127 consolidado (DRE); 119 original (DRE); 51 excluída; 19 revogado (te
 - [Decreto-Lei n.º 91/2009](decreto-lei-91-2009.md) — consolidado (DRE), consolidado a 2026-08-13 — Estabelece o regime jurídico de protecção social na parentalidade no âmbito do sistema previdencial e no subsistema de solidariedade e revoga o Decreto-Lei n.º 154/88, de 29 de Abril, e o Decreto-Lei 
 - [Lei n.º 7/2009](lei-7-2009.md) — consolidado (DRE), consolidado a 2025-03-27 — Aprova a revisão do Código do Trabalho
 - [Lei n.º 74/98](lei-74-1998.md) — consolidado (DRE), consolidado a 2014-07-11 — Publicação, identificação e formulário dos diplomas
-- [Decreto-Lei n.º 47344](decreto-lei-47344-1966.md) — consolidado (DRE), consolidado a 2026-06-23 — Aprova o Código Civil e regula a sua aplicação - Revoga, a partir da data da entrada em vigor do novo Código Civil, toda a legislação civil relativa às matérias que o mesmo abrange
+- [Decreto-Lei n.º 47344](decreto-lei-47344-1966.md) — consolidado (DRE), consolidado a 2026-12-18 — Aprova o Código Civil e regula a sua aplicação - Revoga, a partir da data da entrada em vigor do novo Código Civil, toda a legislação civil relativa às matérias que o mesmo abrange
 - Code CRP — excluída: código sem correspondência (CRP)
 - Code CRP — excluída: código sem correspondência (CRP)
 - Medidas administrativas 13/2023 — excluída: declaração de retificação (registada no Cellar como Medidas administrativas)

@@ -1,7 +1,7 @@
 ---
 celex: 32019R1020
 parte: contexto
-obtido_em: '2026-12-21'
+obtido_em: '2026-12-28'
 ---
 
 # Regulamento 32019R1020 — Fiscalização do mercado — contexto

@@ -10,14 +10,6 @@ entrada_em_vigor:
 - '2026-08-12'
 - '2029-02-12'
 texto: original (JO)
-rectificacoes_nao_incorporadas:
-- 32025R0040R(01)
-- 32025R0040R(02)
-- 32025R0040R(03)
-- 32025R0040R(04)
-- 32025R0040R(05)
-- 32025R0040R(06)
-- 32025R0040R(07)
 eli: http://data.europa.eu/eli/reg/2025/40/oj
 repertorio:
 - 13.30.99 Outros setores de aproximação das legislações
@@ -25,7 +17,7 @@ repertorio:
 url_eurlex: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32025R0040
 lingua: pt
 fonte: cellar:application/xhtml+xml
-obtido_em: '2026-12-21'
+obtido_em: '2026-12-28'
 ---
 
 # Regulamento 32025R0040 — Regulamento Embalagens (PPWR)
@@ -33,8 +25,6 @@ obtido_em: '2026-12-21'
 **Título oficial:** Regulamento (UE) 2025/40 do Parlamento Europeu e do Conselho, de 19 de dezembro de 2024, relativo a embalagens e resíduos de embalagens, que altera o Regulamento (UE) 2019/1020 e a Diretiva (UE) 2019/904 e que revoga a Diretiva 94/62/CE (Texto relevante para efeitos do EEE)
 
 **Texto:** versão original publicada no Jornal Oficial.
-
-**Nota:** há rectificações publicadas no JO que este texto original não incorpora (32025R0040R(01), 32025R0040R(02), 32025R0040R(03), 32025R0040R(04), 32025R0040R(05), 32025R0040R(06), 32025R0040R(07)). Muitas rectificações dizem respeito só a algumas versões linguísticas; não foi verificado se alguma altera o texto português. Confirmar no EUR-Lex antes de citar um passo decisivo.
 
 **Considerandos (preâmbulo):** ficheiro `32025R0040-regulamento-embalagens-ppwr.considerandos.md`.
 

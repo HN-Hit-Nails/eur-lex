@@ -11,7 +11,7 @@ transpoe:
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34436675
 eli: https://data.dre.pt/eli/dec-lei/355/1985/p/cons/19991211/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-12-21'
+obtido_em: '2026-12-28'
 ---
 
 # Decreto-Lei n.º 355/85

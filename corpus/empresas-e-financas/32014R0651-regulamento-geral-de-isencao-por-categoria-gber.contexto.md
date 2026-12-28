@@ -1,7 +1,7 @@
 ---
 celex: 32014R0651
 parte: contexto
-obtido_em: '2026-12-21'
+obtido_em: '2026-12-28'
 ---
 
 # Regulamento 32014R0651 — Regulamento Geral de Isenção por Categoria (GBER) — contexto

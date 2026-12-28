@@ -1,7 +1,7 @@
 ---
 celex: 32011R0282
 parte: contexto
-obtido_em: '2026-12-21'
+obtido_em: '2026-12-28'
 ---
 
 # Regulamento 32011R0282 — Regulamento de Execução IVA — contexto

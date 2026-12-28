@@ -1,7 +1,7 @@
 ---
 celex: 32019L0790
 parte: contexto
-obtido_em: '2026-12-21'
+obtido_em: '2026-12-28'
 ---
 
 # Diretiva 32019L0790 — Direitos de autor no mercado único digital — contexto

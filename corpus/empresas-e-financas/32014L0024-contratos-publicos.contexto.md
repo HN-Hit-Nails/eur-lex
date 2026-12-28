@@ -1,7 +1,7 @@
 ---
 celex: 32014L0024
 parte: contexto
-obtido_em: '2026-12-21'
+obtido_em: '2026-12-28'
 ---
 
 # Diretiva 32014L0024 — Contratos públicos — contexto

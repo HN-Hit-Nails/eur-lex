@@ -5,14 +5,14 @@ numero: 47344/1966
 data_publicacao: '1966-11-25'
 sumario: Aprova o Código Civil e regula a sua aplicação - Revoga, a partir da data da entrada em vigor do novo Código Civil, toda a legislação civil relativa às matérias que o mesmo abrange
 texto: consolidado (DRE)
-versao_consolidada_de: '2026-06-23'
+versao_consolidada_de: '2026-12-18'
 transpoe:
 - 32019L1158
 - 32019L1152
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075
-eli: https://data.dre.pt/eli/dec-lei/47344/1966/p/cons/20260623/pt/html
+eli: https://data.dre.pt/eli/dec-lei/47344/1966/p/cons/20261218/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-12-21'
+obtido_em: '2026-12-28'
 ---
 
 # Decreto-Lei n.º 47344
@@ -21,7 +21,7 @@ obtido_em: '2026-12-21'
 
 **Comunicado à Comissão Europeia como transpondo:** 32019L1158 (Conciliação vida profissional e familiar); 32019L1152 (Condições de trabalho transparentes e previsíveis).
 
-**Texto:** versão consolidada do DRE, última alteração considerada em 2026-06-23. As linhas `> Alterado pelo/a …` indicam a origem de cada redacção.
+**Texto:** versão consolidada do DRE, última alteração considerada em 2026-12-18. As linhas `> Alterado pelo/a …` indicam a origem de cada redacção.
 
 > Aviso do DRE: a edição eletrónica do Diário da República faz fé plena; o texto consolidado é produzido pela INCM "ainda que sem valor legal". Para efeitos legais, confirmar no ato original e nos diplomas que o alteraram.
 
@@ -12999,17 +12999,9 @@ d) A estipulação da comunicabilidade dos bens enumerados no artigo 1733.º
 
 ### Artigo 1700.º — (Disposições por morte consideradas lícitas)
 
-1. A convenção antenupcial pode conter:
+1. A convenção antenupcial pode conter: a) A instituição de herdeiro ou a nomeação de legatário em favor de qualquer dos esposados, feita pelo outro esposado ou por terceiro nos termos prescritos nos lugares respectivos; b) A instituição de herdeiro ou a nomeação de legatário em favor de terceiro, feita por qualquer dos esposados. c) A renúncia recíproca à condição de herdeiro legal do outro cônjuge. 2. São também admitidas na convenção antenupcial cláusulas de reversão ou fideicomissárias relativas às liberalidades aí efectuadas, sem prejuízo das limitações a que genèricamente estão sujeitas essas cláusulas. 3 - A estipulação referida na alínea c) do n.º 1 apenas é admitida caso o regime de bens, convencional ou imperativo, seja o da separação.
 
-a) A instituição de herdeiro ou a nomeação de legatário em favor de qualquer dos esposados, feita pelo outro esposado ou por terceiro nos termos prescritos nos lugares respectivos;
-
-b) A instituição de herdeiro ou a nomeação de legatário em favor de terceiro, feita por qualquer dos esposados.
-
-c) A renúncia recíproca à condição de herdeiro legitimário do outro cônjuge.
-
-2. São também admitidas na convenção antenupcial cláusulas de reversão ou fideicomissárias relativas às liberalidades aí efectuadas, sem prejuízo das limitações a que genèricamente estão sujeitas essas cláusulas.
-
-3 - A estipulação referida na alínea c) do n.º 1 apenas é admitida caso o regime de bens, convencional ou imperativo, seja o da separação.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 > Alterado pelo/a Artigo 2.º do/a Lei n.º 48/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14, em vigor a partir de 2018-09-01
 
@@ -16681,9 +16673,9 @@ A representação tem lugar, ainda que todos os membros das várias estirpes est
 
 ### Artigo 2046.º — (Noção)
 
-1 - Diz-se jacente a herança aberta, mas ainda não aceita nem declarada vaga para o Estado.
+1 - Diz-se jacente a herança aberta, mas ainda não aceita nem declarada vaga para o Estado. 2 - (Revogado.)
 
-2 - Existindo consentimento para a possibilidade de inseminação post mortem, nos termos da lei, a herança do progenitor falecido mantém-se jacente durante o prazo de três anos após a sua morte, o qual é prorrogado até ao nascimento completo e com vida do nascituro caso esteja pendente a realização dos procedimentos de inseminação permitidos nos termos da lei.
+> Alterado pelo/a Artigo 10.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18 .
 
 > Alterado pelo/a Artigo 4.º do/a Lei n.º 72/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12, em vigor a partir de 2021-11-13.
 
@@ -16773,9 +16765,9 @@ A aceitação a benefício de inventário faz-se requerendo inventário, nos ter
 
 ### Artigo 2059.º — (Caducidade)
 
-1. O direito de aceitar a herança caduca ao fim de dez anos, contados desde que o sucessível tem conhecimento de haver sido a ela chamado.
+1 - O direito de aceitar a herança caduca ao fim de dois anos, contados desde que o sucessível tem o conhecimento de haver sido a ela chamado. 2 - No caso de instituição sob condição suspensiva, o prazo conta-se a partir do conhecimento da verificação da condição; no caso de substituição fideicomissária, a partir do conhecimento da morte do fiduciário ou da extinção da pessoa colectiva.
 
-2. No caso de instituição sob condição suspensiva, o prazo conta-se a partir do conhecimento da verificação da condição; no caso de substituição fideicomissária, a partir do conhecimento da morte do fiduciário ou da extinção da pessoa colectiva.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 ### Artigo 2060.º — (Anulação por dolo ou coacção)
 
@@ -16907,21 +16899,9 @@ A administração da herança, até à sua liquidação e partilha, pertence ao 
 
 ### Artigo 2080.º — (A quem incumbe o cargo)
 
-1. O cargo de cabeça-de-casal defere-se pela ordem seguinte:
+1. O cargo de cabeça-de-casal defere-se pela ordem seguinte: a) Ao testamenteiro com poderes de partilha da herança; b) Ao cônjuge sobrevivo, não separado judicialmente de pessoas e bens, se for herdeiro ou tiver meação nos bens do casal; c) Ao testamenteiro, salvo declaração do testador em contrário; d) Aos parentes que sejam herdeiros legais; e) Aos herdeiros testamentários. 2. De entre os parentes que sejam herdeiros legais, preferem os mais próximos em grau. 3. De entre os herdeiros legais do mesmo grau de parentesco, ou de entre os herdeiros testamentários, preferem os que viviam com o falecido há pelo menos um ano à data da morte. 4. Em igualdade de circunstâncias, prefere o herdeiro mais velho. 5 - Havendo bens comuns por efeito do regime matrimonial, o deferimento prioritário do cargo ao testamenteiro com poderes de partilha implica a autorização prévia e específica do cônjuge meeiro, prestada por forma autêntica, perante notário, ou no próprio testamento, da qual deve constar a identificação do testamenteiro. 6 - A autorização do cônjuge meeiro, independentemente da forma por que foi prestada, é revogável, por forma autêntica, perante notário, devendo ser comunicada ao testador, quando realizada em vida do mesmo. 7 - A revogação referida no número anterior, quando realizada depois da morte do testador, deve ser fundamentada e comunicada ao testamenteiro, produzindo efeitos imediatos.
 
-a) Ao cônjuge sobrevivo, não separado judicialmente de pessoas e bens, se for herdeiro ou tiver meação nos bens do casal;
-
-b) Ao testamenteiro, salvo declaração do testador em contrário;
-
-c) Aos parentes que sejam herdeiros legais;
-
-d) Aos herdeiros testamentários.
-
-2. De entre os parentes que sejam herdeiros legais, preferem os mais próximos em grau.
-
-3. De entre os herdeiros legais do mesmo grau de parentesco, ou de entre os herdeiros testamentários, preferem os que viviam com o falecido há pelo menos um ano à data da morte.
-
-4. Em igualdade de circunstâncias, prefere o herdeiro mais velho.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 > Alterado pelo/a Artigo 132.º do/a Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25, em vigor a partir de 1978-04-01
 
@@ -16951,7 +16931,9 @@ Se todas as pessoas referidas nos artigos anteriores se escusarem ou forem remov
 
 ### Artigo 2084.º — (Designação por acordo)
 
-Por acordo de todos os interessados pode entregar-se a administração da herança e o exercício das funções de cabeça de casal a qualquer outra pessoa.
+1 - Por acordo de todos os interessados, pode entregar-se a administração da herança e o exercício das funções de cabeça-de-casal a qualquer outra pessoa, salvo o caso em que o cargo tenha sido deferido ao testamenteiro. 2 - Sempre que o cargo não seja deferido ao cônjuge sobrevivo ou ao testamenteiro, pode, por acordo da maioria dos interessados, entregar-se a administração da herança e o exercício das funções de cabeça-de-casal a qualquer outra pessoa. 3 - O acordo referido no número anterior está sujeito a forma escrita e deve ser imediatamente comunicado ao cabeça-de-casal anteriormente designado.
+
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 > Alterado pelo/a Artigo 3.º do/a Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05, em vigor a partir de 2013-09-02
 
@@ -16979,17 +16961,9 @@ d) Se o exercício das funções de cabeça-de-casal for incompatível com o des
 
 ### Artigo 2086.º — (Remoção do cabeça=de=casal)
 
-1 - O cabeça-de-casal pode ser removido, sem prejuízo das demais sanções que no caso couberem:
+1 - O cabeça-de-casal pode ser removido, sem prejuízo das demais sanções que no caso couberem: a) Se dolosamente ocultou a existência de bens pertencentes à herança ou de doações feitas pelo falecido, ou se, também dolosamente, denunciou doações ou encargos inexistentes; b) Se não administrar o património hereditário com prudência e zelo; c) Se não cumpriu no inventário os deveres que a lei lhe impuser; d) Se revelar incompetência para o exercício do cargo. e) Por acordo dos interessados, nos termos do artigo 2084.º 2 - Tem legitimidade para pedir a remoção qualquer interessado.
 
-a) Se dolosamente ocultou a existência de bens pertencentes à herança ou de doações feitas pelo falecido, ou se, também dolosamente, denunciou doações ou encargos inexistentes;
-
-b) Se não administrar o património hereditário com prudência e zelo;
-
-c) Se não cumpriu no inventário os deveres que a lei lhe impuser;
-
-d) Se revelar incompetência para o exercício do cargo.
-
-2 - Tem legitimidade para pedir a remoção qualquer interessado.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 > Alterado pelo/a Artigo 3.º do/a Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05, em vigor a partir de 2013-09-02
 
@@ -17011,21 +16985,23 @@ d) Se revelar incompetência para o exercício do cargo.
 
 2. O exercício das acções possessórias cabe igualmente aos herdeiros ou a terceiro contra o cabeça-de-casal.
 
-### Artigo 2089.º — (Cobrança de dívidas)
+### Artigo 2089.º — Cobrança de créditos
 
-O cabeça-de-casal pode cobrar as dívidas activas da herança, quando a cobrança possa perigar com a demora ou o pagamento seja feito espontâneamente.
+O cabeça-de-casal pode exigir o cumprimento dos créditos da herança.
 
-### Artigo 2090.º — (Venda de bens e satisfação de encargos)
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
-1. O cabeça-de-casal deve vender os frutos ou outros bens deterioráveis, podendo aplicar o produto na satisfação das despesas do funeral e sufrágios, bem como no cumprimento dos encargos da administração.
+### Artigo 2090.º — Administração da herança
 
-2. Para satisfazer as despesas do funeral e sufrágios, bem como os encargos da administração, pode o cabeça-de-casal vender os frutos não deterioráveis, na medida do que for necessário.
+1 - O cabeça-de-casal tem o dever de administração ordinária, devendo atuar com a diligência de um bom pai de família. 2 - O cabeça-de-casal deve vender os frutos ou outros bens deterioráveis. 3 - Para satisfazer as despesas do funeral e sufrágios, bem como os encargos da administração, pode o cabeça-de-casal vender os frutos não deterioráveis, na medida do que for necessário.
+
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 ### Artigo 2091.º — (Exercício de outros direitos)
 
-1. Fora dos casos declarados nos artigos anteriores, e sem prejuízo do disposto no artigo 2078.º, os direitos relativos à herança só podem ser exercidos conjuntamente por todos os herdeiros ou contra todos os herdeiros.
+1 - Fora dos casos declarados nos artigos anteriores, e sem prejuízo do disposto nos artigos 2078.º e 2328.º-C, os direitos relativos à herança só podem ser exercidos conjuntamente por todos os herdeiros ou contra todos os herdeiros. 2 - [Revogado.]
 
-2. O disposto no número anterior não prejudica os direitos que tenham sido atribuídos pelo testador ao testamenteiro nos termos dos artigos 2327.º e 2328.º, sendo o testamenteiro cabeça-de-casal.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 ### Artigo 2092.º — (Entrega de rendimentos)
 
@@ -17083,21 +17059,15 @@ Se existirem direitos de terceiro, de natureza remível, sobre determinados bens
 
 ### Artigo 2101.º — (Direito de exigir partilha)
 
-1. Qualquer co-herdeiro ou o cônjuge meeiro tem o direito de exigir partilha quando lhe aprouver.
+1- Qualquer co-herdeiro ou o cônjuge meeiro tem o direito de exigir partilha quando lhe aprouver. 2 - Não pode renunciar-se ao direito de partilhar, mas pode convencionar-se, por documento particular autenticado, que o património hereditário se conserve indiviso por certo prazo, que não exceda os cinco anos; é lícito renovar este prazo, uma ou mais vezes, por nova convenção. 3 - Na ausência do acordo a que se refere o número anterior: a) Qualquer herdeiro tem o direito a exigir a venda das coisas imóveis integradas na herança, nos termos da lei processual; b) O cabeça-de-casal, decorridos cinco anos a contar da abertura da sucessão ou dois anos sobre a caducidade do acordo de indivisão, deve promover a partilha por acordo ou requerer o processo de inventário. 4 - O direito à partilha não pode ser exercido: a) Até ao nascimento completo e com vida do nascituro a quem tenha sido deixada herança; b) Em caso de herança deixada a conceturo, durante o prazo de indivisão fixado pelo autor da sucessão, que não pode ser superior a cinco anos, contados a partir do momento da abertura da sucessão; c) Existindo consentimento para inseminação post mortem, durante os três anos seguintes à abertura da sucessão ou até ao nascimento completo e com vida do nascituro, estando pendente a realização dos procedimentos de inseminação permitidos nos termos da lei. 5 - Caso o nascimento do nascituro ocorra depois da partilha, o herdeiro pode exigir que a sua parte na herança lhe seja composta em dinheiro.
 
-2. Não pode renunciar-se ao direito de partilhar, mas pode convencionar-se que o património se conserve indiviso por certo prazo, que não exceda cinco anos; é lícito renovar este prazo, uma ou mais vezes, por nova convenção.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
-### Artigo 2102.º — (Forma)
+### Artigo 2102.º — Modalidades de partilha
 
-1 - Havendo acordo dos interessados, a partilha é realizada nas conservatórias ou por via notarial, e, em qualquer outro caso, por meio de inventário, nos termos previstos em lei especial.
+1 - A partilha é realizada por acordo, em processo de inventário ou por testamenteiro com poderes de partilha, observando, sempre que existam, as indicações do autor da sucessão quanto à composição dos quinhões hereditários. 2 - Havendo acordo das partes, a partilha é realizada por contrato, celebrado por escritura pública ou por documento particular autenticado, sempre que a herança integre bens cuja transmissão exija forma especial, ou nas conservatórias, nos termos da lei. 3 - Procede-se à partilha por inventário: a) Quando não houver acordo de todos os interessados na partilha; b) Quando o Ministério Público entenda que o interesse do incapaz implica a partilha por meio de inventário; c) Nos casos em que algum dos herdeiros não possa, por motivo de ausência em parte incerta ou de incapacidade de facto permanente, intervir em partilha realizada por acordo. 4 - Tendo sido designado testamenteiro com poderes de partilha, não é admissível a partilha por inventário, exceto nos casos em que, por determinação legal, a partilha deva ser realizada por inventário judicial.
 
-2 - Procede-se à partilha por inventário:
-
-a) Quando não houver acordo de todos os interessados na partilha;
-
-b) Quando o Ministério Público entenda que o interesse do incapaz a quem a herança é deferida implica aceitação beneficiária;
-
-c) Nos casos em que algum dos herdeiros não possa, por motivo de ausência em parte incerta ou de incapacidade de facto permanente, intervir em partilha realizada por acordo.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 > Alterado pelo/a Artigo 3.º do/a Lei n.º 23/2013 - Diário da República n.º 45/2013, Série I de 2013-03-05, em vigor a partir de 2013-09-02
 
@@ -17529,9 +17499,11 @@ Os descendentes do segundo grau e seguintes têm direito à legítima que caberi
 
 2. Não é atendido para o cálculo da legítima o valor dos bens que, nos termos do artigo 2112.º, não são objecto de colação.
 
-### Artigo 2163.º — (Proibição de encargos)
+### Artigo 2163.º — Encargos
 
-O testador não pode impor encargos sobre a legítima, nem designar os bens que a devem preencher, contra a vontade do herdeiro.
+1 - O testador, sempre que a lei expressamente o autorize, pode impor encargos sobre a legítima ou designar os bens que a devem preencher, sem o consentimento do herdeiro. 2 - O testador, através de testamento, pode: a) Indicar aos herdeiros, de forma vinculativa, os bens que, na partilha, devem preencher as suas legítimas; b) Conferir ao testamenteiro com poderes de partilha, no testamento, indicações vinculativas sobre os bens que, na partilha, devem integrar a legítima dos herdeiros.
+
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 ### Artigo 2164.º — (Cautela sociniana)
 
@@ -17643,15 +17615,9 @@ Não podem testar no mesmo acto duas ou mais pessoas, quer em proveito recíproc
 
 ### Artigo 2182.º — (Carácter pessoal do testamento)
 
-1. O testamento é acto pessoal, insusceptível de ser feito por meio de representante ou de ficar dependente do arbítrio de outrem, quer pelo que toca à instituição de herdeiros ou nomeação de legatários, quer pelo que respeita ao objecto da herança ou do legado, quer pelo que pertence ao cumprimento ou não cumprimento das suas disposições.
+1. O testamento é acto pessoal, insusceptível de ser feito por meio de representante ou de ficar dependente do arbítrio de outrem, quer pelo que toca à instituição de herdeiros ou nomeação de legatários, quer pelo que respeita ao objecto da herança ou do legado, quer pelo que pertence ao cumprimento ou não cumprimento das suas disposições. 2. O testador pode, todavia, cometer a terceiro: a) A repartição da herança ou do legado, quando institua ou nomeie uma generalidade de pessoas; b) A nomeação do legatário de entre pessoas por aquele determinadas. c) A repartição da sua herança, designando um testamenteiro com poderes de partilha. 3. Nos casos previstos no número antecedente, qualquer interessado tem a faculdade de requerer ao tribunal a fixação de um prazo para a repartição da herança ou do legado ou nomeação do legatário, sob a cominação, no primeiro caso, de a repartição pertencer à pessoa designada para o efeito pelo tribunal e, no segundo, de a distribuição do legado ser feita por igual pelas pessoas que o testador tenha determinado.
 
-2. O testador pode, todavia, cometer a terceiro:
-
-a) A repartição da herança ou do legado, quando institua ou nomeie uma generalidade de pessoas;
-
-b) A nomeação do legatário de entre pessoas por aquele determinadas.
-
-3. Nos casos previstos no número antecedente, qualquer interessado tem a faculdade de requerer ao tribunal a fixação de um prazo para a repartição da herança ou do legado ou nomeação do legatário, sob a cominação, no primeiro caso, de a repartição pertencer à pessoa designada para o efeito pelo tribunal e, no segundo, de a distribuição do legado ser feita por igual pelas pessoas que o testador tenha determinado.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 ### Artigo 2183.º — (Escolha do legado pelo onerado, pelo legatário ou por terceiro)
 
@@ -17934,6 +17900,12 @@ Se o testador designar certos sucessores individualmente e outros colectivamente
 ### Artigo 2228.º — (Designação de certa pessoa e seus filhos)
 
 Se o testador chamar à sucessão certa pessoa e seus filhos, entende-se que são todos designados simultâneamente, nos termos do artigo anterior, e não sucessivamente.
+
+### Artigo 2228.º-A — Arbitragem determinada por disposição testamentária
+
+1 - O autor da sucessão, por disposição unilateral incluída em testamento, pode submeter à decisão de árbitros os litígios que tenham por objeto a sua sucessão respeitantes a interesses de natureza patrimonial: a) Entre os herdeiros, legitimários, legítimos ou voluntários, e os legatários; b) Entre os herdeiros ou legatários e o testamenteiro. 2 - A disposição testamentária prevista no número anterior não prejudica o recurso ao processo de inventário, nos termos da lei, nem determina que este seja conduzido por árbitros.
+
+> Aditado pelo/a Artigo 5.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 ## Secção II — Disposições condicionais, a termo e modais
 
@@ -18391,7 +18363,9 @@ Não pode prevalecer-se da nulidade ou anulabilidade do testamento ou da disposi
 
 ### Artigo 2310.º — (Inadmissibilidade da proibição de impugnar o testamento)
 
-O testador não pode proibir que seja impugnado o seu testamento nos casos em que haja nulidade ou anulabilidade.
+O testador não pode proibir que seja impugnado o seu testamento nos casos em que haja nulidade ou anulabilidade, seja por via judicial ou arbitral.
+
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 ## Secção II — Revogação e caducidade
 
@@ -18467,7 +18441,9 @@ e) Se o chamado à sucessão repudiar a herança ou o legado, salvo havendo repr
 
 ### Artigo 2320.º — (Noção)
 
-O testador pode nomear uma ou mais pessoas que fiquem encarregadas de vigiar o cumprimento do seu testamento ou de o executar, no todo ou em parte: é o que se chama testamentaria.
+O testador pode nomear uma ou mais pessoas que fiquem encarregadas de vigiar o cumprimento do seu testamento, de o executar, no todo ou em parte, de administrar a herança, de a liquidar ou de a partilhar: é o que se chama testamentaria.
+
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 ### Artigo 2321.º — (Quem pode ser nomeado testamenteiro)
 
@@ -18481,9 +18457,9 @@ O nomeado pode aceitar ou recusar a testamentaria.
 
 ### Artigo 2323.º — (Aceitação)
 
-1. A aceitação da testamentaria pode ser expressa ou tácita.
+1 - A aceitação da testamentaria faz-se por meio de declaração perante o notário ou na habilitação de herdeiros. 2. A testamentaria não pode ser aceita sob condição, nem a termo, nem só em parte.
 
-2. A testamentaria não pode ser aceita sob condição, nem a termo, nem só em parte.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 ### Artigo 2324.º — (Recusa)
 
@@ -18495,13 +18471,9 @@ O testamenteiro tem as atribuições que o testador lhe conferir, dentro dos lim
 
 ### Artigo 2326.º — (Disposição supletiva)
 
-Se o testador não especificar as atribuições do testamenteiro, competirá a este:
+Se o testador não especificar as atribuições do testamenteiro, competirá a este: a) Cuidar do funeral do testador e pagar as despesas e sufrágios respectivos, conforme o que for estabelecido no testamento ou, se nada se estabelecer, consoante os usos da terra; b) Vigiar a execução das disposições testamentárias e sustentar, se for necessário, a sua validade em juízo; c) Exercer as funções de cabeça-de-casal, nos termos da alínea c) do n.º 1 do artigo 2080.º
 
-a) Cuidar do funeral do testador e pagar as despesas e sufrágios respectivos, conforme o que for estabelecido no testamento ou, se nada se estabelecer, consoante os usos da terra;
-
-b) Vigiar a execução das disposições testamentárias e sustentar, se for necessário, a sua validade em juízo;
-
-c) Exercer as funções de cabeça-de-casal, nos termos da alínea b) do n.º 1 do artigo 2080.º
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 ### Artigo 2327.º — (Cumprimento de legados e outros encargos)
 
@@ -18510,6 +18482,24 @@ O testador pode encarregar o testamenteiro do cumprimento dos legados e dos dema
 ### Artigo 2328.º — (Venda de bens)
 
 Para efeitos do disposto no artigo anterior, pode o testamenteiro ser autorizado pelo testador a vender quaisquer bens da herança, móveis ou imóveis, ou os que forem designados no testamento.
+
+### Artigo 2328.º-A — Testamenteiro com poderes de partilha
+
+1 - A concessão ao testamenteiro dos poderes de partilha da herança confere-lhe as funções de cabeça-de-casal e o poder para cumprir os legados e demais encargos da herança. 2 - Para efeitos de satisfação dos encargos da herança e partilha de acordo com as indicações do testador, o testamenteiro pode vender quaisquer bens da herança, sem prejuízo da indicação, no testamento, de que o pagamento das dívidas da herança ou o cumprimento dos legados se deva fazer à custa de certos bens. 3 - Designado um testamenteiro com poderes de partilha, os herdeiros não podem alienar ou dispor sobre os bens da herança sob administração do testamenteiro, sem prejuízo da possibilidade de alienação da herança ou de quinhão hereditário. 4 - O testamenteiro deve permitir aos herdeiros o uso dos bens da herança, mantendo o tipo de uso ou destinação que o autor da sucessão lhes conferia, sempre que a tal não se oponham as exigências impostas pelo dever de administração. 5 - Caso o cônjuge meeiro não tenha consentido na atribuição da administração e dos poderes de partilha ao testamenteiro, nos termos do n.º 5 do artigo 2080.º, o testamenteiro apenas pode partilhar os bens próprios do autor da sucessão e a sua meação nos bens comuns ou os bens que a componham em resultado de partilha.
+
+> Aditado pelo/a Artigo 5.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
+
+### Artigo 2328.º-B — Partilha da herança
+
+1 - Relacionados e avaliados os bens da herança, com a cooperação dos herdeiros, e cumpridos os encargos da herança, o testamenteiro deve, depois de ouvidos os herdeiros, elaborar um mapa vinculativo da partilha. 2 - O mapa da partilha, elaborado de acordo com o critério do testamenteiro, deve observar as regras legais imperativas, a composição dos quinhões e outras indicações do autor da sucessão para a partilha, conferidas no testamento, e qualquer acordo celebrado entre o testamenteiro e os herdeiros relativamente aos termos de realização e composição da partilha. 3 - O testamenteiro deve, sempre que possível, compor lotes com bens móveis e imóveis da mesma natureza e qualidade, de acordo com a proporção das quotas dos herdeiros. 4 - Existindo bens imóveis indivisíveis cujo valor ou natureza dificulte ou obste à partilha e não havendo acordo relativamente à sua adjudicação ou eventuais tornas, o testamenteiro deve promover a sua venda através do processo especial de venda de coisa imóvel integrada em herança indivisa. 5 - Compostos os lotes, o testamenteiro pode optar por sortear os de igual valor e atribuir os de valor desigual. 6 - Elaborado o mapa da partilha, o testamenteiro, antes de o executar, deve permitir que os herdeiros, dentro do prazo fixado, se pronunciem sobre os termos da partilha. 7 - Atenta a natureza dos bens, a urgência da divisão, os interesses dos herdeiros ou outras circunstâncias do caso, o testamenteiro pode realizar a partilha da herança através de divisões parciais dos bens da herança, sempre com o acordo específico de todos os herdeiros para cada um dos atos. 8 - A partilha é outorgada pelo testamenteiro através de escritura pública.
+
+> Aditado pelo/a Artigo 5.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
+
+### Artigo 2328.º-C — Representação, vinculação e exercício de direitos
+
+1 - O testamenteiro, dentro dos poderes que lhe foram conferidos, representa e vincula a herança. 2 - Em juízo, no âmbito dos poderes referidos no número anterior, todos os direitos devem ser exercidos pelo testamenteiro, ou contra o testamenteiro e os herdeiros, em representação da herança.
+
+> Aditado pelo/a Artigo 5.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 ### Artigo 2329.º — (Pluralidade de testamenteiros)
 
@@ -18537,9 +18527,9 @@ O nomeado que aceitou a testamentaria só pode ser dela escusado nos casos previ
 
 ### Artigo 2333.º — (Remuneração)
 
-1. O cargo de testamenteiro é gratuito, excepto se lhe for assinada pelo testador alguma retribuição.
+2 - O cargo de testamenteiro com poderes de partilha da herança é remunerado. 3 - A remuneração é fixada pelo autor da sucessão, no testamento, ou por acordo com o designado, sem prejuízo da determinação ou do acordo quanto à gratuitidade do cargo. 4 - Na ausência de critério para a determinação da remuneração, esta é fixada segundo juízos de equidade. 5 - O testamenteiro não tem direito à retribuição assinada, ainda que atribuída sob a forma de legado, se não aceitar a testamentaria ou for dela removido; se a testamentaria caducar por qualquer outra causa, cabe-lhe apenas uma parte da retribuição proporcional ao tempo em que exerceu as funções.
 
-2. O testamenteiro não tem direito à retribuição assinada, ainda que atribuída sob a forma de legado, se não aceitar a testamentaria ou for dela removido; se a testamentaria caducar por qualquer outra causa, cabe-lhe apenas uma parte da retribuição proporcional ao tempo em que exerceu as funções.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18, em vigor a partir de 2027-01-01.
 
 ### Artigo 2334.º — (Intransmissibilidade)
 

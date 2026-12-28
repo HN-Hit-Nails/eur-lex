@@ -1,7 +1,7 @@
 ---
 celex: 12016P/TXT
 parte: contexto
-obtido_em: '2026-12-21'
+obtido_em: '2026-12-28'
 ---
 
 # Tratado 12016P/TXT — Carta dos Direitos Fundamentais — contexto

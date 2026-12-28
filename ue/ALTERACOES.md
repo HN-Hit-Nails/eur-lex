@@ -2569,3 +2569,113 @@
 - OK: 798 actos em vigor por confirmar no Cellar: 31962H0623(04), 31992H0241, 31992H0441, 31998H0257, 32001H0483, 32005H0292, 32005H0309, 32005H0601, 32006H0525(01), 32008H0103
 - OK: consolidado_ate do catálogo coincide com as versões consolidadas em todos os actos
 - OK: 15 títulos de regulamentos/diretivas/decisões desde 2015 sem o número do acto (limite 50): 32015D1890, 32019D0485, 32019D1355, 32019D1721, 32019D2174
+
+## 2026-12-28
+
+- 96 actos novos ou com nova versão consolidada
+- 0 ficheiros removidos (actos que deixaram de estar em vigor)
+  - actualizado: 22026D2860
+  - actualizado: 32008R0213
+  - actualizado: 32008R0839
+  - actualizado: 32009L0065
+  - actualizado: 32011R1169
+  - actualizado: 32014D0233
+  - actualizado: 32014L0051
+  - actualizado: 32014L0068
+  - actualizado: 32014R0536
+  - actualizado: 32014R0909
+  - actualizado: 32015O0035
+  - actualizado: 32018D0485
+  - actualizado: 32019D2247
+  - actualizado: 32021D1075
+  - actualizado: 32021R0404
+  - actualizado: 32022R0922
+  - actualizado: 32023D0740
+  - actualizado: 32023R2854
+  - actualizado: 32024D1641
+  - actualizado: 32025D1540
+  - actualizado: 32025M11771
+  - actualizado: 32025R0040
+  - actualizado: 32025R0202
+  - actualizado: 32025R1919
+  - actualizado: 32025R2347
+  - actualizado: 32026D0569
+  - actualizado: 32026D06639
+  - actualizado: 32026D06641
+  - actualizado: 32026D06645
+  - actualizado: 32026D06665
+  - actualizado: 32026D2559
+  - actualizado: 32026D2561
+  - actualizado: 32026D2564
+  - actualizado: 32026D2567
+  - actualizado: 32026D2572
+  - actualizado: 32026D2585
+  - actualizado: 32026D2587
+  - actualizado: 32026D2639
+  - actualizado: 32026D2645
+  - actualizado: 32026D2673
+  - actualizado: 32026D2674
+  - actualizado: 32026D2680
+  - actualizado: 32026D2690
+  - actualizado: 32026D2717
+  - actualizado: 32026D2771
+  - actualizado: 32026D2800
+  - actualizado: 32026D2806
+  - actualizado: 32026D2815
+  - actualizado: 32026D2816
+  - actualizado: 32026D2821
+  - actualizado: 32026D2833
+  - actualizado: 32026D2834
+  - actualizado: 32026D2837
+  - actualizado: 32026D2838
+  - actualizado: 32026D2840
+  - actualizado: 32026D2850
+  - actualizado: 32026D2851
+  - actualizado: 32026D2857
+  - actualizado: 32026D2858
+  - actualizado: 32026D2862
+  - actualizado: 32026L2154
+  - actualizado: 32026L2649
+  - actualizado: 32026L2671
+  - actualizado: 32026L2824
+  - actualizado: 32026M12667
+  - actualizado: 32026M12682
+  - actualizado: 32026R1738
+  - actualizado: 32026R2058
+  - actualizado: 32026R2068
+  - actualizado: 32026R2330
+  - actualizado: 32026R2560
+  - actualizado: 32026R2562
+  - actualizado: 32026R2563
+  - actualizado: 32026R2641
+  - actualizado: 32026R2643
+  - actualizado: 32026R2644
+  - actualizado: 32026R2648
+  - actualizado: 32026R2663
+  - actualizado: 32026R2668
+  - actualizado: 32026R2669
+  - actualizado: 32026R2684
+  - actualizado: 32026R2694
+  - actualizado: 32026R2699
+  - actualizado: 32026R2707
+  - actualizado: 32026R2725
+  - actualizado: 32026R2804
+  - actualizado: 32026R2817
+  - actualizado: 32026R2822
+  - actualizado: 32026R2836
+  - actualizado: 32026R2839
+  - actualizado: 32026R2841
+  - actualizado: 32026R2849
+  - actualizado: 32026R2859
+  - actualizado: 32026R2861
+  - actualizado: 32026R2864
+  - actualizado: 32026R2870
+
+### Verificação automática (2026-12-28)
+
+- **Aviso:** 4 actos 'em vigor (por confirmar)' há mais de 30 dias sem o Cellar os marcar: 32026D2585, 32026D2587, 32026L0806, 32026R2699
+- OK: 65727 actos em ue/INDICE.tsv, todos com ficheiro, e nenhum ficheiro sem linha
+- OK: número de actos: 65687 no último commit, 65727 agora
+- OK: 812 actos em vigor por confirmar no Cellar: 22026D2860, 31962H0623(04), 31992H0241, 31992H0441, 31998H0257, 32001H0483, 32005H0292, 32005H0309, 32005H0601, 32006H0525(01)
+- OK: consolidado_ate do catálogo coincide com as versões consolidadas em todos os actos
+- OK: 15 títulos de regulamentos/diretivas/decisões desde 2015 sem o número do acto (limite 50): 32015D1890, 32019D0485, 32019D1355, 32019D1721, 32019D2174

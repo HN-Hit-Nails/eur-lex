@@ -1,7 +1,7 @@
 ---
 celex: 32015L2366
 parte: contexto
-obtido_em: '2026-12-21'
+obtido_em: '2026-12-28'
 ---
 
 # Diretiva 32015L2366 — Serviços de pagamento (PSD2) — contexto

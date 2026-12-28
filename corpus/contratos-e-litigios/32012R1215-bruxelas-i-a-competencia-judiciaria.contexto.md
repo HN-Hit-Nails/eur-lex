@@ -1,7 +1,7 @@
 ---
 celex: 32012R1215
 parte: contexto
-obtido_em: '2026-12-21'
+obtido_em: '2026-12-28'
 ---
 
 # Regulamento 32012R1215 — Bruxelas I-A (competência judiciária) — contexto

@@ -11,7 +11,7 @@ transpoe:
 url_consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1986-34443975
 eli: https://data.dre.pt/eli/dec-lei/262/1986/p/cons/20260826/pt/html
 fonte: Diário da República Eletrónico (INCM) — diariodarepublica.pt
-obtido_em: '2026-12-21'
+obtido_em: '2026-12-28'
 ---
 
 # Decreto-Lei n.º 262/86
@@ -632,7 +632,7 @@ e) No caso de ações sem valor nominal, declarar se os valores encontrados atin
 
 7 - O disposto no presente artigo não se aplica no âmbito de instrumentos, poderes e mecanismos de resolução.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 49/2010 - Diário da República n.º 97/2010, Série I de 2010-05-19, em vigor a partir de 2010-05-24
 
@@ -752,7 +752,7 @@ a) No âmbito de instrumentos, poderes e mecanismos de resolução;
 
 b) Durante a pendência de qualquer processo de reestruturação de empresas previsto no Código da Insolvência e da Recuperação de Empresas.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Alterado pelo/a Artigo 3.º do/a Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11, em vigor a partir de 2022-04-11.
 
@@ -1500,7 +1500,7 @@ a) No âmbito de instrumentos, poderes e mecanismos de resolução;
 
 b) Durante a pendência de qualquer processo de reestruturação de empresas previsto no Código da Insolvência e da Recuperação de Empresas.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Alterado pelo/a Artigo 3.º do/a Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11, em vigor a partir de 2022-04-11.
 
@@ -1636,7 +1636,7 @@ a) No âmbito de instrumentos, poderes e mecanismos de resolução;
 
 b) Durante a pendência de qualquer processo de reestruturação de empresas previsto no Código da Insolvência e da Recuperação de Empresas.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Alterado pelo/a Artigo 3.º do/a Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11, em vigor a partir de 2022-04-11.
 
@@ -1646,7 +1646,7 @@ b) Durante a pendência de qualquer processo de reestruturação de empresas pre
 
 ## Secção I — Fusão interna
 
-> Alterado pelo/a Artigo 10.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 10.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Aditado pelo/a Artigo 28.º do/a Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12, em vigor a partir de 2009-06-11
 
@@ -1666,7 +1666,7 @@ b) Mediante a constituição de uma nova sociedade, para a qual se transferem gl
 
 5 - Além das partes, acções ou quotas da sociedade incorporante ou da nova sociedade referidas no número anterior, podem ser atribuídas aos sócios da sociedade incorporada ou das sociedades fundidas quantias em dinheiro que não excedam 10% do valor nominal das participações que lhes forem atribuídas.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29, em vigor a partir de 2006-06-30
 
@@ -1718,7 +1718,7 @@ c) O balanço do primeiro semestre do exercício em curso à data do projeto de 
 
 5 - Quando a atribuição de valores mobiliários, por ocasião de uma fusão, seja qualificada como oferta pública, o conteúdo do projeto de fusão deve ainda obedecer ao disposto no Regulamento (CE) n.º 809/2004, da Comissão, de 29 de Abril, ou, em alternativa, conter informações consideradas pela CMVM equivalentes às de um prospecto, para efeitos do disposto na alínea a) do n.º 2 do artigo 134.º do Código dos Valores Mobiliários.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 53/2011 - Diário da República n.º 73/2011, Série I de 2011-04-13, em vigor a partir de 2006-06-30
 
@@ -1754,7 +1754,7 @@ d) A descrição das dificuldades especiais de avaliação eventualmente encontr
 
 7 - Não são exigidos o exame do projeto de fusão referido no n.º 2 e os relatórios previstos no n.º 4 se todos os sócios e portadores de outros títulos que confiram direito de voto de todas as sociedades que participam na fusão os dispensarem.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Alterado pelo/a Artigo 27.º do/a Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12, em vigor a partir de 2009-06-11
 
@@ -1780,7 +1780,7 @@ c) A data designada para a reunião da assembleia geral.
 
 6 - O disposto nos n.ºs 2 e 3 não obsta à utilização de outras formas de comunicação aos sócios, nos termos previstos para cada tipo de sociedade, bem como à tomada da deliberação nos termos previstos no artigo 54.º
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 53/2011 - Diário da República n.º 73/2011, Série I de 2011-04-13, em vigor a partir de 2011-06-30
 
@@ -1826,7 +1826,7 @@ c) Contas, relatórios dos órgãos de administração, relatórios e pareceres 
 
 No prazo de três meses após a publicação do registo do projeto, os credores das sociedades participantes cujos créditos sejam anteriores a essa publicação podem deduzir oposição judicial à fusão, com fundamento no prejuízo que dela derive para a realização dos seus direitos, desde que tenham solicitado à sociedade a satisfação do seu crédito ou a prestação de garantia adequada, há pelo menos 15 dias, sem que o seu pedido tenha sido atendido.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Alterado pelo/a Artigo 3.º do/a Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12, em vigor a partir de 2009-08-17, produz efeitos a partir de 2009-09-15
 
@@ -2086,7 +2086,7 @@ d) Nos 15 dias seguintes à publicação do registo do projecto de fusão não t
 
 ## Secção II — Fusão transfronteiriça
 
-> Alterado pelo/a Artigo 10.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 10.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Aditado pelo/a Artigo 28.º do/a Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12, em vigor a partir de 2009-06-11
 
@@ -2106,7 +2106,7 @@ b) Às sociedades que se encontrarem em liquidação e tiverem iniciado a distri
 
 c) Às sociedades que sejam objeto de instrumentos, poderes e mecanismos de resolução previstos no título IV da Diretiva n.º 2014/59/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, e nas correspondentes disposições da legislação que a transpôs para a ordem jurídica interna ou no título V do Regulamento (UE) n.º 2021/23, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2020.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Aditado pelo/a Artigo 28.º do/a Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12, em vigor a partir de 2009-06-11
 
@@ -2116,7 +2116,7 @@ c) Às sociedades que sejam objeto de instrumentos, poderes e mecanismos de reso
 
 2 - Para o efeito previsto no número anterior, as garantias prestadas aos credores por sociedade participante num processo de fusão transfronteiriça, nos termos do n.º 1 do artigo 101.º-B, estão sujeitas à condição de a fusão produzir efeitos nos termos do artigo 117.º-H.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Aditado pelo/a Artigo 28.º do/a Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12, em vigor a partir de 2009-06-11
 
@@ -2170,7 +2170,7 @@ c) De que forma os fatores previstos nas alíneas anteriores afetam as filiais d
 
 12 - O disposto nos números anteriores não prejudica o exercício pelos interessados dos respetivos direitos de informação e de consulta legalmente previstos.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Aditado pelo/a Artigo 28.º do/a Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12, em vigor a partir de 2009-06-11
 
@@ -2186,7 +2186,7 @@ c) De que forma os fatores previstos nas alíneas anteriores afetam as filiais d
 
 5 - Não é exigido o exame do projeto comum de fusão por revisor oficial de contas ou por sociedade de revisores, a que se refere o n.º 2, se todos os sócios e portadores de outros títulos que confiram direito de voto de todas as sociedades que participam na fusão o dispensarem.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Aditado pelo/a Artigo 28.º do/a Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12, em vigor a partir de 2009-06-11
 
@@ -2232,7 +2232,7 @@ c) O incumprimento dos requisitos legais nas informações prestadas relativamen
 
 12 - O exercício dos direitos a que se referem os n.ºs 7 a 11 não impede a inscrição definitiva da fusão no registo comercial, com os efeitos previstos no artigo 117.º-H.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Aditado pelo/a Artigo 28.º do/a Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12, em vigor a partir de 2009-06-11
 
@@ -2276,7 +2276,7 @@ b) Fixação das disposições relativas à participação dos trabalhadores, em
 
 13 - Para efeitos do controlo referido na alínea b) do n.º 2, o pedido de registo da fusão transfronteiriça deve ser apresentado ao serviço do registo comercial pelas sociedades participantes, acompanhado do certificado referido na alínea a) do mesmo número e do projeto comum de fusão transfronteiriça aprovado pela assembleia geral, no prazo de seis meses após a emissão do certificado.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Aditado pelo/a Artigo 28.º do/a Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12, em vigor a partir de 2009-06-11
 
@@ -2304,7 +2304,7 @@ c) O relatório da administração destinado aos sócios e aos trabalhadores, pr
 
 d) O relatório do revisor ou das sociedades de revisores oficiais de contas, previsto no n.º 2 do artigo 117.º-D e no n.º 4 do artigo 99.º
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Aditado pelo/a Artigo 28.º do/a Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12, em vigor a partir de 2009-06-11
 
@@ -6152,7 +6152,7 @@ b) Se para a amortização de ações inteiramente liberadas forem unicamente ut
 
 8 - O disposto no presente artigo não se aplica no âmbito de instrumentos, poderes e mecanismos de resolução.
 
-> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 > Alterado pelo/a Artigo 2.º do/a Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29, em vigor a partir de 2006-06-30
 
@@ -8532,7 +8532,7 @@ b) Se forem extintas acções inteiramente liberadas, adquiridas depois da delib
 
 O disposto no presente capítulo não se aplica no âmbito de instrumentos, poderes e mecanismos de resolução.
 
-> Aditado pelo/a Artigo 7.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04 00:00:00.
+> Aditado pelo/a Artigo 7.º do/a Decreto-Lei n.º 114-D/2023 - Diário da República n.º 234/2023, 3º Suplemento, Série I de 2023-12-05, em vigor a partir de 2024-01-04.
 
 ## Capítulo X — Dissolução da sociedade
 
